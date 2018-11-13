@@ -1,4 +1,6 @@
-Welcome to Tiger project!
+Welcome to Tiger project! 
+
+This is the project Agile plan page.
 
 <b>Epic1: Patient Resource End2End</b>
 * Sprint1: Basic framework of patient resource End2End (Done) <br>
