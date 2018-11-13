@@ -32,11 +32,11 @@
 1. Drop frt-fhir-rest.war to C:\apache-tomcat-9.0.12\webapps
 
 ### Smoke Test
-    Install a free HTTP client<br>
-1. Create a patient resource<br>
+1. Install a free HTTP client<br>
+2. Create a patient resource<br>
    Content-Type: application/json<br>
    Accept: application/json<br>
-   POST http://localhost:8080/frt-fhir-rest/1.0/Patient<br>   
+   POST http://localhost:8080/frt-fhir-rest/1.0/Patient<br>
    Body: tiger\frt-fhir\fhir-rest\src\test\data\general-patient-example.json<br>
-2. Retrieve the newly created patient resource<br>  
+3. Retrieve the newly created patient resource<br>
    GET http://localhost:8080/frt-fhir-rest/1.0/Patient/10000<br>
