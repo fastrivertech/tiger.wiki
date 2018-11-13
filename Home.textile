@@ -3,9 +3,28 @@ Welcome to Tiger project wiki!
 Epic1: Patient Resource End2End
 * Sprint1: Basic Framework of Patient Resource End2End (Done) <br>
 * Sprint2: Read and Create Operation FHIR Compliance
-&emsp;&emsp;&emsp;Story1: ReadResourceOperation FHIR Compliance 
-&emsp;&emsp;&emsp;Story2: CreateResourceOpertaion FHIR Compliance
-* Sprint3: Support all elements of Patient Resource     
+&emsp;&emsp;&emsp;&emsp;&diams; Story1: ReadResourceOperation FHIR Compliance 
+&emsp;&emsp;&emsp;&emsp;&diams; Story2: CreateResourceOpertaion FHIR Compliance
+* Sprint3: Support all elements of Patient Resource with array and object serialization and deserialization
+&emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read flat attributes 
+&emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read patient_identifier
+&emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read patient_humanname
+&emsp;&emsp;&emsp;&emsp;&diams; Story4: Persist and read patient_contactpoint
+&emsp;&emsp;&emsp;&emsp;&diams; Story5: Persist and read patient_address
+&emsp;&emsp;&emsp;&emsp;&diams; Story6: Persist and read patient_codeableconcept
+&emsp;&emsp;&emsp;&emsp;&diams; Story7: Persist and read patient_attachment
+&emsp;&emsp;&emsp;&emsp;&diams; Story8: Persist and read patient_contact
+&emsp;&emsp;&emsp;&emsp;&diams; Story9: Persist and read patient_animal
+&emsp;&emsp;&emsp;&emsp;&diams; Story10: Persist and read patient_communication
+&emsp;&emsp;&emsp;&emsp;&diams; Story11: Persist and read patient_reference
+&emsp;&emsp;&emsp;&emsp;&diams; Story12: Persist and read patient_link
 * Sprint4: Support resource, system resource and domain resource tables   
+&emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read resource table
+&emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read system resource table
+&emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read domain resource table
 * Sprint5: Support extensions of resource and element
+&emsp;&emsp;&emsp;&emsp;&diams; Story1:  Extend patient resource and patient child objects
+&emsp;&emsp;&emsp;&emsp;&diams; Story2:  Extend each attribute of patient resource and patient child objects
 * Sprint6: Setup Splice Machine Enterprise Edition 
+&emsp;&emsp;&emsp;&emsp;&diams; Story1:  Install and setup Splice Machine Enterprise Edition
+&emsp;&emsp;&emsp;&emsp;&diams; Story2:  Create the fhir schema 
