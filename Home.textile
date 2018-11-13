@@ -1,6 +1,6 @@
-Welcome to Tiger project wiki!
+Welcome to Tiger project!
 
-Epic1: Patient Resource End2End
+<b>Epic1: Patient Resource End2End</b>
 * Sprint1: Basic Framework of Patient Resource End2End (Done) <br>
 * Sprint2: Read and Create Operation FHIR Compliance
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: ReadResourceOperation FHIR Compliance 
@@ -29,7 +29,7 @@ Epic1: Patient Resource End2End
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Install and setup Splice Machine Enterprise Edition
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Create the fhir schema 
 
-Epic2: FHIR Connectathon 2019 May Profiles
+<b>Epic2: FHIR Connectathon 2019 May Profiles</b>
 
-Epic3: FHIR Stream Flow
+<b>Epic3: FHIR Stream Flow</b>
 
