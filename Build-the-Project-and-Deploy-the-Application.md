@@ -27,3 +27,16 @@
    Execute C:\apache-tomcat-9.0.12\bin\catlina start<br>
 3. Start Apache tomcat Admin Console<br>
    http://localhost:8080 with user/passwrd - admin/admin
+
+### Deploy
+1. Drop frt-fhir-rest.war to C:\apache-tomcat-9.0.12\webapps
+
+### Smoke Test
+    Install a free HTTP client<br>
+1. Create a patient resource<br>
+   Content-Type: application/json<br>
+   Accept: application/json<br>
+   POST http://localhost:8080/frt-fhir-rest/1.0/Patient<br>   
+   Body: tiger\frt-fhir\fhir-rest\src\test\data\general-patient-example.json<br>
+2. Retrieve the newly created patient resource<br>  
+   GET http://localhost:8080/frt-fhir-rest/1.0/Patient/10000<br>
