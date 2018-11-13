@@ -23,6 +23,9 @@ https://www.cloudera.com/documentation/enterprise/5-14-x/topics/installation.htm
 **Kafka**<br>
 https://kafka.apache.org/<br>
 
+**Apache Spark 2**<br>
+https://spark.apache.org/releases/spark-release-2-0-0.html<br>
+
 **Apache CXF**<br>
 http://cxf.apache.org/<br>
 
