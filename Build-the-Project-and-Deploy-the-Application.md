@@ -40,3 +40,10 @@
    Body: tiger\frt-fhir\fhir-rest\src\test\data\general-patient-example.json<br>
 3. Retrieve the newly created patient resource<br>
    GET http://localhost:8080/frt-fhir-rest/1.0/Patient/10000<br>
+
+### Database Connection Configuration
+The splice-machine default connection configuration is defined in
+tiger\frt-service\src\main\resources\config\application.properties.
+You need to rebuild and redeploy the application if you change the configuration.
+
+
