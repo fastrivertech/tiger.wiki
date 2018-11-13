@@ -2,4 +2,10 @@ Welcome to Tiger project wiki!
 
 Epic1: Patient Resource End2End
 * Sprint1: Basic Framework of Patient Resource End2End (Done) <br>
-* Sprint2:   
+* Sprint2: Read and Create Operation FHIR Compliance
+&emsp;&emsp;&emsp;Story1: ReadResourceOperation FHIR Compliance 
+&emsp;&emsp;&emsp;Story2: CreateResourceOpertaion FHIR Compliance
+* Sprint3: Support all elements of Patient Resource     
+* Sprint4: Support resource, system resource and domain resource tables   
+* Sprint5: Support extensions of resource and element
+* Sprint6: Setup Splice Machine Enterprise Edition 
