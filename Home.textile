@@ -28,3 +28,8 @@ Epic1: Patient Resource End2End
 * Sprint6: Setup Splice Machine Enterprise Edition 
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Install and setup Splice Machine Enterprise Edition
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Create the fhir schema 
+
+Epic2: FHIR Connectathon 2019 May Profiles
+
+Epic3: FHIR Stream Flow
+
