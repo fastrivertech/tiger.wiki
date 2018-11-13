@@ -5,8 +5,9 @@
 3. Execute env.bat<br>
 4. Execute mvn clean install -Dmaven.test.skip=true (false for enabling JUnit tests)<br>
 5. The built artifacts locate in tiger\frt-fhir\fhir-rest\target\frt-fhir-rest.war<br>
+6. Install Eclipse IDE for Java Developers Oxygen.3a Release (4.7.3a) to open any project 
 
-### Deploy 
+### Setup and Start Apache Tomcat 
 1. Setup Apache Tomcat 9.0.12
    1.1 Download and unzip Apache tomcat 9.0.12 from https://tomcat.appache.org<br>
    2.2 Set the environment variables<br>
@@ -24,5 +25,5 @@
 &emsp;&ensp;&lt;user username="admin" password="admin" roles="admin-gui,admin-script,manager-gui,manager-status,manager-script,manager-jmx"/&gt;<br>
 2. Start Apache tomcat<br>
    Execute C:\apache-tomcat-9.0.12\bin\catlina start<br>
-
-
+3. Start Apache tomcat Admin Console<br>
+   http://localhost:8080 with user/passwrd - admin/admin
