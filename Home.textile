@@ -1,10 +1,10 @@
 Welcome to Tiger project!
 
 <b>Epic1: Patient Resource End2End</b>
-* Sprint1: Basic Framework of Patient Resource End2End (Done) <br>
-* Sprint2: Read and Create Operation FHIR Compliance
-&emsp;&emsp;&emsp;&emsp;&diams; Story1: ReadResourceOperation FHIR Compliance 
-&emsp;&emsp;&emsp;&emsp;&diams; Story2: CreateResourceOpertaion FHIR Compliance
+* Sprint1: Basic framework of patient resource End2End (Done) <br>
+* Sprint2: Read and create operation FHIR compliance
+&emsp;&emsp;&emsp;&emsp;&diams; Story1: ReadResourceOperation FHIR compliance 
+&emsp;&emsp;&emsp;&emsp;&diams; Story2: CreateResourceOpertaion FHIR compliance
 * Sprint3: Support all elements of Patient Resource with array and object serialization and deserialization
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read flat attributes 
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read patient_identifier
