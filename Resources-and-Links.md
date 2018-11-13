@@ -1,15 +1,28 @@
-**Splice Manchine**
+**Splice Manchine**<br>
 https://doc.splicemachine.com/tutorials_intro.html
 
-**FHIR 3.0.1**
+**FHIR 3.0.1**<br>
 https://www.hl7.org/fhir/overview.html
 
-**Tomcat**
+**HAPI FHIR**<br>
+http://hapifhir.io/<br>
+
+**Tomcat**<br>
 https://tomcat.apache.org/
 
-**Jersey**
+**Jersey**<br>
 https://jersey.github.io/documentation/2.27/
 
-**Spring Framework**
-https://spring.io/projects/spring-data-jdbc/
-https://spring.io/projects/spring-boot
+**Spring Framework**<br>
+https://spring.io/projects/spring-data-jdbc/<br>
+https://spring.io/projects/spring-boot<br>
+
+**Cloudera**<br>
+https://www.cloudera.com/documentation/enterprise/5-14-x/topics/installation.html<br>
+
+**Kafka**<br>
+https://kafka.apache.org/<br>
+
+
+
+
