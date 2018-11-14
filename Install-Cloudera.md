@@ -22,3 +22,12 @@ https://www.cloudera.com/documentation/enterprise/5-14-x/topics/cm_ig_non_produc
 * Reboot
 * Execute getenforce<br>
 &emsp;Return 'Disabled' 
+
+### Install Python 2.6/2.7
+* Python 2.7 installed by default
+* Copy epel-release-latest-7.noarch from windows to EC2 VM<br>
+  Execute scp -i tiger.pem ..\splice-machine\epel-release-latest-7.noarch.rpm ec2-user@host:~/software
+* Execute sudo rpm -ivh epel-release-latest-7.noarch.rpm	
+* Execute sudo yum install python-psycopg2
+
+
