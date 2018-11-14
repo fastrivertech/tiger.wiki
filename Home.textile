@@ -2,9 +2,15 @@ Welcome to Tiger project!
 
 This is the project Agile plan page.
 
-<b>Epic1: Patient Resource End2End</b>
-* Sprint1: Basic framework of patient resource End2End  (status: done) <br>
-* Sprint2: Read and create operation FHIR compliance
+
+<b>Epic1: High-Level Design (status: done)</b>
+
+<b>Epic2: Patient Resource End2End</b>
+* Sprint1: Setup Splice Machine community edition (status: done) <br>
+&emsp;&emsp;&emsp;&emsp;&diams; Story1:  Install and setup Splice Machine community edition
+&emsp;&emsp;&emsp;&emsp;&diams; Story2:  Create the fhir schema 
+* Sprint2: Basic framework of patient resource End2End  (status: done) <br>
+* Sprint3: Read and create operation FHIR compliance
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: ReadResourceOperation FHIR compliance 
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: CreateResourceOpertaion FHIR compliance
 * Sprint3: Support all elements of Patient Resource with array and object serialization and deserialization
@@ -27,22 +33,22 @@ This is the project Agile plan page.
 * Sprint5: Support extensions of resource and element
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Extend patient resource and patient child objects
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Extend each attribute of patient resource and patient child objects
-* Sprint6: Setup Splice Machine Enterprise Edition 
+* Sprint6: Setup Splice Machine Enterprise Edition (status: in progress) 
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Install and setup Splice Machine Enterprise Edition
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Create the fhir schema 
 
-<b>Epic2: FHIR Connectathon 2019 May Profiles</b>
+<b>Epic3: FHIR Connectathon 2019 May Profiles</b>
 * TBD<br>
 
-<b>Epic3: FHIR Stream Flow</b>
+<b>Epic4: FHIR Stream Flow</b>
 * TBD<br>
 
-<b>Epic4: UI and Monitoring</b>
+<b>Epic5: UI and Monitoring</b>
 * TBD<br>
 
-<b>Epic5: Data Lake Service</b>
+<b>Epic6: Data Lake Service</b>
 * TBD<br>
 
-<b>Epic6: Analytics API</b>
+<b>Epic7: Analytics API</b>
 * TBD<br>
 
