@@ -4,3 +4,4 @@
 * Microservices Architecture
 * Big Data Architecture/Distributed and Parallel
 * RESTful
+* Single-Page UX
