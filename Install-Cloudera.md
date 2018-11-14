@@ -20,5 +20,5 @@ https://www.cloudera.com/documentation/enterprise/5-14-x/topics/cm_ig_non_produc
 * Excute sudo vi /etc/selinux/config<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;SELINUX=disabled
 * Reboot
-* Execute getenforce
-
+* Execute getenforce<br>
+&emsp;Return 'Disabled' 
