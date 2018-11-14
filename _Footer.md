@@ -1,1 +1,1 @@
-Fast River Technologies Inc. 
+Copyright(c) 2018 Fast River Technologies Inc. All Rights Reserved.
