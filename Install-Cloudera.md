@@ -15,4 +15,10 @@ https://www.cloudera.com/documentation/enterprise/5-14-x/topics/cm_ig_non_produc
 * Edit .bash_profile JAVA_HOME=/usr/java/jdk1.8.0_191-amd64<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;export JAVA_HOME
 
+### Settings
+* Execute sudo passwd ec2-user admin
+* Excute sudo vi /etc/selinux/config<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;SELINUX=disabled
+* Reboot
+* Execute getenforce
 
