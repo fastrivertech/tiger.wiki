@@ -1,11 +1,12 @@
 
-**Refer** https://www.cloudera.com/documentation/enterprise/5-14-x/topics/cm_ig_non_production.html#run-cms-installer
+### Refer 
+https://www.cloudera.com/documentation/enterprise/5-14-x/topics/cm_ig_non_production.html#run-cms-installer
 
-**Create VM Instance**
+### Create EC2 VM Instance
 * Choose Red Hat Enterprise Linux 7.5 (HVM) 
 * Choose c4.4xlarge 16 vCPUs and 30 GiB Memory 100 Gib Storage
 
-**Install JDK 8u191+**
+### Install JDK 8u191+
 * PuttY connect to EC2 VM console
 * Create /home/ec2-user/software
 * Copy jdk installation file from window to EC2 VM<br> 
