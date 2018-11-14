@@ -37,3 +37,12 @@ This is the project Agile plan page.
 <b>Epic3: FHIR Stream Flow</b>
 * TBD<br>
 
+<b>Epic4: UI and Monitoring</b>
+* TBD<br>
+
+<b>Epic5: Data Lake Service</b>
+* TBD<br>
+
+<b>Epic6: Analytics API</b>
+* TBD<br>
+
