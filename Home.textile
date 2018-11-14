@@ -5,7 +5,7 @@ This is the project Agile plan page.
 
 <b>Epic1: High-Level Design (status: done)</b>
 
-<b>Epic2: Patient Resource End2End</b>
+<b>Epic2: Patient Resource End2End (status: in progress)</b>
 * Sprint1: Setup Splice Machine community edition (status: done) <br>
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Install and setup Splice Machine community edition
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Create the fhir schema 
