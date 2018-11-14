@@ -32,7 +32,7 @@ This is the project Agile plan page.
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Create the fhir schema 
 
 <b>Epic2: FHIR Connectathon 2019 May Profiles</b>
-* TBD
+* TBD<br>
 <b>Epic3: FHIR Stream Flow</b>
-* TBD
+* TBD<br>
 
