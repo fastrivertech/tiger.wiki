@@ -13,7 +13,7 @@ This is the project Agile plan page.
 * Sprint3: Read and create operation FHIR compliance
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: ReadResourceOperation FHIR compliance 
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: CreateResourceOpertaion FHIR compliance
-* Sprint3: Support all elements of Patient Resource with array and object serialization and deserialization
+* Sprint4: Support all elements of Patient Resource with array and object serialization and deserialization
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read flat attributes 
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read patient_identifier
 &emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read patient_humanname
@@ -26,14 +26,14 @@ This is the project Agile plan page.
 &emsp;&emsp;&emsp;&emsp;&diams; Story10: Persist and read patient_communication
 &emsp;&emsp;&emsp;&emsp;&diams; Story11: Persist and read patient_reference
 &emsp;&emsp;&emsp;&emsp;&diams; Story12: Persist and read patient_link
-* Sprint4: Support resource, system resource and domain resource tables   
+* Sprint5: Support resource, system resource and domain resource tables   
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read resource table
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read system resource table
 &emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read domain resource table
-* Sprint5: Support extensions of resource and element
+* Sprint6: Support extensions of resource and element
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Extend patient resource and patient child objects
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Extend each attribute of patient resource and patient child objects
-* Sprint6: Setup Splice Machine Enterprise Edition (status: in progress) 
+* Sprint7: Setup Splice Machine Enterprise Edition (status: in progress) 
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Install and setup Splice Machine Enterprise Edition
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Create the fhir schema 
 
