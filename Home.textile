@@ -3,7 +3,7 @@ Welcome to Tiger project!
 This is the project Agile plan page.
 
 <b>Epic1: Patient Resource End2End</b>
-* Sprint1: Basic framework of patient resource End2End (Status: done) <br>
+* Sprint1: Basic framework of patient resource End2End  (status: done) <br>
 * Sprint2: Read and create operation FHIR compliance
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: ReadResourceOperation FHIR compliance 
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: CreateResourceOpertaion FHIR compliance
