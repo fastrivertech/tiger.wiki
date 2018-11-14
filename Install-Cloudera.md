@@ -1,1 +1,17 @@
-TBD
+
+**Refer** https://www.cloudera.com/documentation/enterprise/5-14-x/topics/cm_ig_non_production.html#run-cms-installer
+
+**Create VM Instance**
+* Choose Red Hat Enterprise Linux 7.5 (HVM) 
+* Choose c4.4xlarge 16 vCPUs and 30 GiB Memory 100 Gib Storage
+
+**Install JDK 8u191+**
+* PuttY connect to EC2 VM console
+* Create /home/ec2-user/software
+* Copy jdk installation file from window to EC2 VM<br> 
+  Execute scp -i tiger.pem ..\splice-machine\jdk-8u191-linux-x64.rpm ec2-user@host:~/software
+* Execute sudo rpm -ivh jdk-8u191-linux-x64.rpm	
+* Edit .bash_profile JAVA_HOME=/usr/java/jdk1.8.0_191-amd64<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;export JAVA_HOME
+
+
