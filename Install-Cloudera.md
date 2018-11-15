@@ -49,6 +49,10 @@ https://www.cloudera.com/documentation/enterprise/5-14-x/topics/cm_ig_non_produc
 * Enter ec2-user in Another User entry on Enter Login Credentials page
 * Select All hosts accepts same private key
 * Enter tiger.ppk in Private Key File entry
+* Select Custom Services on Select Services page
+  HBase, HDFS, Hive, YARN, and ZooKeeper
+* Select HBase REST Server and Activity Monitor on Assign Roles page
+
 
 
 
