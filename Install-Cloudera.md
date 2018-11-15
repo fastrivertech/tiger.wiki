@@ -39,6 +39,15 @@ https://www.cloudera.com/documentation/enterprise/5-14-x/topics/cm_ig_non_produc
 * Execute sudo ./cloudera-manager-installer.bin
 * Execute sudo tail -f /var/log/cloudera-scm-server/cloudera-scm-server.log
 
+### Launch CLoudera Manager
+* http://host:7180 w user/passwd =  admin/admin
+* Use public DNS to search for hostnames and IP addresses from Specify hosts page
+* Click <b><i>More Options</i></b> from Choose Method on Select Repository page
+* Enter https://archive.cloudera.com/cdh5/parcels/5.13.3/ to Remote Parcel Repository URLS on Parcel Repository Settings page
+* Choose CHD-5.13.3-1.cdh5.13.3.p02 version
+
+
+
 
 
 
