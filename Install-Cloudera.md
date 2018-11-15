@@ -31,9 +31,9 @@ https://www.cloudera.com/documentation/enterprise/5-14-x/topics/cm_ig_non_produc
 * Execute sudo yum install python-psycopg2
 
 ### Download Cloudera 5.13.3 Installer
-* Execute yum install wget
-* Execute wget https://archive.cloudera.com/cm5/installer/5.13.3/
-* Execute cmod u+x cloudera-manager-installer.bin
+* Execute sudo yum install wget
+* Execute sudo wget https://archive.cloudera.com/cm5/installer/5.13.3/cloudera-manager-installer.bin
+* Execute sudo chmod u+x cloudera-manager-installer.bin
 
 
 
