@@ -18,7 +18,7 @@ Execute scp -i tiger.pem C:\splice-machine\SPLICEMACHINE-2.7.0.1843.cdh5.13.3.p0
 ### Install Splice Machine Parcel
 * Cloudera Manager > Hosts > Parcels > Configurations<br> 
 Add https://s3.amazonaws.com/splice-releases/2.7.0.1843/cluster/parcel/cdh5.13.3/ to Remote Parcel Respostory URLs
-* Download, Distribute on Parcels page
+* Download, Distribute and Activate on Parcels page
 
 
 
