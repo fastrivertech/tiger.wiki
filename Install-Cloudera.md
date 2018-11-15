@@ -64,10 +64,10 @@ https://www.cloudera.com/documentation/enterprise/5-14-x/topics/cm_ig_non_produc
 * Execute sudo service cloudera-scm-server restart
 
 ### Install Spark 2 (2.2 Release)
-* scp -i tiger.pem ..\splice-machine\SPARK2-2.2.0.cloudera4-1.cdh5.13.3.p0.603055-el7.parcel{.sha1} ec2-user@host:~/software				
-* cp them to /opt/cloudera/csd
-* sudo chown cloudera-scm:cloudera-scm SPARK2-2.2.0.cloudera4-1.cdh5.13.3.p0.603055-el7.parcel{.sha1}
-* sudo service cloudera-scm-server restart
+* Execute scp -i tiger.pem ..\splice-machine\SPARK2-2.2.0.cloudera4-1.cdh5.13.3.p0.603055-el7.parcel{.sha1} ec2-user@host:~/software				
+* Execute cp them to /opt/cloudera/csd
+* Execute sudo chown cloudera-scm:cloudera-scm SPARK2-2.2.0.cloudera4-1.cdh5.13.3.p0.603055-el7.parcel{.sha1}
+* Execute sudo service cloudera-scm-server restart
 
 
 
