@@ -35,6 +35,11 @@ https://www.cloudera.com/documentation/enterprise/5-14-x/topics/cm_ig_non_produc
 * Execute sudo wget https://archive.cloudera.com/cm5/installer/5.13.3/cloudera-manager-installer.bin
 * Execute sudo chmod u+x cloudera-manager-installer.bin
 
+### Install Cloudera 5.13.3
+* Execute sudo ./cloudera-manager-installer.bin
+* Execute tail -f /var/log/cloudera-scm-server/cloudera-scm-server.log
+
+
 
 
 
