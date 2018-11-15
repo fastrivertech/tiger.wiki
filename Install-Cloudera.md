@@ -39,7 +39,7 @@ https://www.cloudera.com/documentation/enterprise/5-14-x/topics/cm_ig_non_produc
 * Execute sudo ./cloudera-manager-installer.bin
 * Execute sudo tail -f /var/log/cloudera-scm-server/cloudera-scm-server.log
 
-### Launch CLoudera Manager
+### Launch Cloudera Manager
 * http://host:7180 w user/passwd =  admin/admin
 * Use public DNS to search for hostnames and IP addresses from Specify hosts page
 * Click <b><i>More Options</i></b> from Choose Method on Select Repository page
@@ -53,6 +53,10 @@ https://www.cloudera.com/documentation/enterprise/5-14-x/topics/cm_ig_non_produc
 &emsp;HBase, HDFS, Hive, YARN, and ZooKeeper
 * Select HBase REST Server and Activity Monitor on Assign Roles page
 * Select PostgreSQL database on Setup Database page
+
+### Change Replication
+* Cloudera Manager -> HDFS -> Configuration -> Replication -> Replication Factor -> 1
+* Execute sudo -u hdfs hadoop fs -setrep -R -w 1 -R /
 
 
 
