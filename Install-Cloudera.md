@@ -59,6 +59,9 @@ https://www.cloudera.com/documentation/enterprise/5-14-x/topics/cm_ig_non_produc
 * Execute sudo -u hdfs hadoop fs -setrep -R -w 1 -R /
 * Execute sudo service cloudera-scm-server restart
 
+### Increase Java Heap Size of NameNode and Secondary NameNode
+* Cloudera Manager -> HDFS -> Configuration -> NameNode/SecondaryNameNode -> Java Heap Size = 4 GiB
+
 
 
 
