@@ -37,7 +37,7 @@ https://www.cloudera.com/documentation/enterprise/5-14-x/topics/cm_ig_non_produc
 
 ### Install Cloudera 5.13.3
 * Execute sudo ./cloudera-manager-installer.bin
-* Execute tail -f /var/log/cloudera-scm-server/cloudera-scm-server.log
+* Execute sudo tail -f /var/log/cloudera-scm-server/cloudera-scm-server.log
 
 
 
