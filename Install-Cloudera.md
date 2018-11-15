@@ -57,6 +57,8 @@ https://www.cloudera.com/documentation/enterprise/5-14-x/topics/cm_ig_non_produc
 ### Change Replication
 * Cloudera Manager -> HDFS -> Configuration -> Replication -> Replication Factor -> 1
 * Execute sudo -u hdfs hadoop fs -setrep -R -w 1 -R /
+* Execute sudo service cloudera-scm-server restart
+
 
 
 
