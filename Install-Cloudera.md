@@ -45,6 +45,13 @@ https://www.cloudera.com/documentation/enterprise/5-14-x/topics/cm_ig_non_produc
 * Click <b><i>More Options</i></b> from Choose Method on Select Repository page
 * Enter https://archive.cloudera.com/cdh5/parcels/5.13.3/ to Remote Parcel Repository URLS on Parcel Repository Settings page
 * Choose CHD-5.13.3-1.cdh5.13.3.p02 version
+* Do not select Enable Single User Mode on Single User Mode page
+* Enter ec2-user in Another User entry on Enter Login Credentials page
+* Select All hosts accepts same private key
+* Enter tiger.ppk in Private Key File entry
+
+
+
 
 
 
