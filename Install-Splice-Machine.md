@@ -19,7 +19,34 @@ Execute scp -i tiger.pem C:\splice-machine\SPLICEMACHINE-2.7.0.1843.cdh5.13.3.p0
 * Cloudera Manager > Hosts > Parcels > Configurations<br> 
 Add https://s3.amazonaws.com/splice-releases/2.7.0.1843/cluster/parcel/cdh5.13.3/ to Remote Parcel Respostory URLs
 * Download, Distribute and Activate on Parcels page
+* Redeploy Client Changes
 * Execute sudo service cloudera-scm-server restart
+
+### Follow 
+https://github.com/splicemachine/spliceengine/blob/branch-2.7/platforms/cdh5.13.3/docs/CDH-installation.md
+* Stop Hadoop Services
+* Configure Hadoop Services
+* Configure and Restart Management Service
+* Configure ZooKeeper
+* Configure HDFS<br>
+$emps;$emps;Replication Factor = 1<br>
+* Confgure YARN<br>
+$emps;$emps;Container Memory = 15 GiB<br>
+$emps;$emps;Container Memory Maximum = 15 GiB<br>
+$emps;$emps;Container Virtual CPU Cores = 9 <br>
+$emps;$emps;Container Virtual CPU Cores Maximum = 9 <br>
+* Configure HBASE<br>
+$emps;$emps;Java Heap Size of HBse Master in Bytes = 2.5 GiB <br>
+$emps;$emps;Java Heap Size of HBase RegionServer in Bytes = 12 Gib <br>
+* SKip Optional Configuration Modifications
+* Deploy the Client Configuration
+* Restart the Cluster
+ 
+
+
+
+
+
 
 
 
