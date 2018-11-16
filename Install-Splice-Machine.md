@@ -37,7 +37,7 @@ https://github.com/splicemachine/spliceengine/blob/branch-2.7/platforms/cdh5.13.
   Container Virtual CPU Cores Maximum = 9 <br>
 * Configure HBASE<br>
   Java Heap Size of HBse Master in Bytes = 2.5 GiB <br>
-  Java Heap Size of HBase RegionServer in Bytes = 12 Gib <br>
+  Java Heap Size of HBase RegionServer in Bytes = 12 GiB <br>
 * SKip Optional Configuration Modifications
 * Deploy the Client Configuration
 * Restart the Cluster
