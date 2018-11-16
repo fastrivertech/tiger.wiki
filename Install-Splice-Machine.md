@@ -42,6 +42,20 @@ $emps;$emps;Java Heap Size of HBase RegionServer in Bytes = 12 Gib <br>
 * Deploy the Client Configuration
 * Restart the Cluster
  
+### Change Java to JDK 1.8 
+*  Cloudera Manager > Hosts > Hosts Configuration > Java Home Directory = /usr/java/jdk1.8.0_191-amd64
+*  Restart the Cluster
+
+### Manual Copy SPARK2 
+* Unzip SPARK2-2.2.0.cloudera4-1.cdh5.13.3.p0.603055.zip to SPARK2
+* Copy SPARK2 to /opt/cloudera/parcels
+*  Restart the Cluster
+
+
+
+
+
+
 
 
 
