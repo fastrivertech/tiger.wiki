@@ -51,6 +51,8 @@ https://github.com/splicemachine/spliceengine/blob/branch-2.7/platforms/cdh5.13.
 * Copy SPARK2 to /opt/cloudera/parcels
 *  Restart the Cluster
 
+* Change HBase Web UI Port to 18087
+* ZooKeeper Server Session Timeout to 120000
 
 
 
