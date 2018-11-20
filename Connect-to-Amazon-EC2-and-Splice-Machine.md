@@ -33,7 +33,8 @@ Click "Advanced..." to further provide secure login private key (e.g. located at
 ### Connect to Splice Machine Using JDBC Client (e.g. SQUIRREL)
 1. Install Squirrel JDBC Client (http://squirrel-sql.sourceforge.net)
 2. Launch Squirrel JDBC Client
-3. Add Splice Machine JDBC Client Driver (class name: com.splicemachine.db.jdbc.Client)
+3. Add Splice Machine JDBC Client Driver (class name: com.splicemachine.db.jdbc.Client):
+![Add SP DB driver](images/add_sp_db_driver.jpg)
 4. Create Splice Machine DB Session (Alias: SP_EC2_DB) Using JDBC Driver created in step 3
 5. Connect ..., Select SP_EC2_DB, Refresh, All Schemas will show up, SQLJ, SYS, SYSCAT, ... YOURUSERID,...
 6. Expand node YOURUSERID, Expand sub-node TABLE, There you can browse, query and manipulate seeded FHIR tables.
