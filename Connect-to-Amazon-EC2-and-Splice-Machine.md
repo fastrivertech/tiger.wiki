@@ -1,3 +1,4 @@
+![IMAGES](images/winscp_ssh_auth_set_privatekey.jpg)
 ### Connect to Amazon EC2 VM
 1. Refer to https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html
 2. Launch PuTTy
