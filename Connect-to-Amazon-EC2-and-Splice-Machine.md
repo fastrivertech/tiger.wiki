@@ -13,7 +13,7 @@
    Click "Advanced..." to further provide secure login private key (e.g. located at D:\FHIR_TIGER\EC2\tiger.ppk on the local machine), as shown below:
 ![IMAGES](images/winscp_ssh_auth_set_privatekey.jpg)
 3. Select the newly created site and click login, after displaying connecting and authenticating progress, you'll see an explorer like view of local and remote host hierarchies:
-
+![Explorer like view of local host and EC2 host](images/winscp_ec2_view.jpg)
 ### Connect to Splice Machine
 1. Launch SP client console
 2. CD /home/ec2-user/standalone/bin
