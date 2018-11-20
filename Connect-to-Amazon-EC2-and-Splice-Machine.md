@@ -8,7 +8,7 @@
 Connect to Splice Machine
 1. Launch SP client console
 2. CD /home/ec2-user/standalone/bin
-3. Execute ./sqlshalle.sh
+3. Execute ./sqlshell.sh
 4. Connect to the schema: splice>connect 'jdbc:splice://localhost:1527/splicedb;user=YourUserId;password=YourPassword';
 5. Drop patient tables: splice>run '/home/ec2-user/frt/drop_patient_tables.sql';
 6. Create patient tables: splice>run '/home/ec2-user/frt/create_patient_tables.sql';
