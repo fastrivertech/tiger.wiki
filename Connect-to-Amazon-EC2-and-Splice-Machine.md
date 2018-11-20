@@ -40,6 +40,7 @@ Click "Advanced..." to further provide secure login private key (e.g. located at
 5. Connect ..., Select SP_EC2_DB, Refresh, All Schemas will show up, SQLJ, SYS, SYSCAT, ... YOURUSERID,...
 6. Expand node YOURUSERID, Expand sub-node TABLE, There you can browse, query and manipulate seeded FHIR tables.
 ![Splice Machine DB View](images/jdbc_client_SP_DB.jpg)
+7. Select Schema YOURUSERID, on the right panel, use "Object" TAB to browse Tables, Views, Procedures, use "SQL" TAB to write SQL statements and execute it...
 
 
 
