@@ -13,6 +13,16 @@
 * Protocol: SFTP
 * Port: 22
 
+### Amazon EC2 VM Connection Public/Private Key
+Before you use the key, you need to update its permissions. Otherwise, you will get 
+"Permissions for 'tiger-nc.pem' are too open.
+ It is required that your private key files are NOT accessible by others.
+ This private key will be ignored.
+ Load key "tiger-nc.pem": bad permissions"
+
+* Download the key from Amazon EC2
+* Windows 10, go to File -> Properties -> Security (tab) and remove all users and groups except for your active user
+
 ![Fill in login info](images/winscp_configure_login.jpg)
 
 Click "Advanced..." to further provide secure login private key (e.g. located at D:\FHIR_TIGER\EC2\tiger.ppk on the local machine), as shown below:
