@@ -4,6 +4,17 @@
 3. Load tiger.ppk
    PuTTY: Connection/SSH/Auth/load/(Display, Attempt authentication, Attempt TIS SSH+1)
 4. use SSH to connect to ec2-user@ec2-54-202-187-87.us-west-2.compute.amazonaws.com
+
+### Amazon EC2 VM Connection Public/Private Key
+Before you use the key, you need to update its permissions. Otherwise, you will get 
+"Permissions for 'tiger-nc.pem' are too open.
+ It is required that your private key files are NOT accessible by others.
+ This private key will be ignored.
+ Load key "tiger-nc.pem": bad permissions"
+* Download the key from Amazon EC2
+* Windows 10, go to File -> Properties -> Security (tab) and remove all users and groups except for your active user
+
+
 ### Connect to EC2 Instance Using WinSCP
 1. Install WinSCP on your machine (https://winscp.net/eng/download.php)
 2. Launch WinSCP, provide login info to EC2 host:
@@ -12,16 +23,6 @@
 * Password: (left blank)
 * Protocol: SFTP
 * Port: 22
-
-### Amazon EC2 VM Connection Public/Private Key
-Before you use the key, you need to update its permissions. Otherwise, you will get 
-"Permissions for 'tiger-nc.pem' are too open.
- It is required that your private key files are NOT accessible by others.
- This private key will be ignored.
- Load key "tiger-nc.pem": bad permissions"
-
-* Download the key from Amazon EC2
-* Windows 10, go to File -> Properties -> Security (tab) and remove all users and groups except for your active user
 
 ![Fill in login info](images/winscp_configure_login.jpg)
 
