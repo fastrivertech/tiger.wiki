@@ -4,6 +4,14 @@
 3. Load tiger.ppk
    PuTTY: Connection/SSH/Auth/load/(Display, Attempt authentication, Attempt TIS SSH+1)
 4. use SSH to connect to ec2-user@ec2-54-202-187-87.us-west-2.compute.amazonaws.com
+### Connect to EC2 Instance Using WinSCP
+1. Install WinSCP on your machine (https://winscp.net/eng/download.php)
+2. Launch WinSCP, provide login info to EC2 host:
+   Host Name: ec2-54-202-187-87.us-west-2.compute.amazonaws.com (this might change if instance restarted)
+   User: ec2-user Password: (left blank)
+   Protocol: SFTP Port: 22
+   Click "Advanced..." to further provide secure login private key (e.g. located at D:\FHIR_TIGER\EC2\tiger.ppk on the local machine), as shown below:
+3. Select the newly created site and click login, after displaying connecting and authenticating progress, you'll see an explorer like view of local and remote host hierarchies:
 
 ### Connect to Splice Machine
 1. Launch SP client console
@@ -16,6 +24,14 @@
 8. Delete the patient resources:
    delete from patient where patient_id = 10000;
    delete from patient_humanname where patient_id = 10000;
+### Connect to Splice Machine Using JDBC Client (e.g. SQUIRREL)
+1. Install Squirrel JDBC Client (http://squirrel-sql.sourceforge.net)
+2. Launch Squirrel JDBC Client
+3. Add Splice Machine JDBC Client Driver (class name: com.splicemachine.db.jdbc.Client)
+4. Create Splice Machine DB Session (Alias: SP_EC2_DB) Using JDBC Driver created in step 3
+5. Connect ..., Select SP_EC2_DB, Refresh, All Schemas will show up, SQLJ, SYS, SYSCAT, ... YOURUSERID,...
+6. Expand node YOURUSERID, Expand sub-node TABLE, There you can browse, query and manipulate seeded FHIR tables.
+
 
 
 
