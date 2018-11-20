@@ -1,4 +1,3 @@
-![IMAGES](images/winscp_ssh_auth_set_privatekey.jpg)
 ### Connect to Amazon EC2 VM
 1. Refer to https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html
 2. Launch PuTTy
@@ -12,7 +11,7 @@
    User: ec2-user Password: (left blank)
    Protocol: SFTP Port: 22
    Click "Advanced..." to further provide secure login private key (e.g. located at D:\FHIR_TIGER\EC2\tiger.ppk on the local machine), as shown below:
-[images/winscp_ssh_auth_set_privatekey.jpg[Provide private key for login]]
+![IMAGES](images/winscp_ssh_auth_set_privatekey.jpg)
 3. Select the newly created site and click login, after displaying connecting and authenticating progress, you'll see an explorer like view of local and remote host hierarchies:
 
 ### Connect to Splice Machine
