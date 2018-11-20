@@ -5,7 +5,7 @@
    PuTTY: Connection/SSH/Auth/load/(Display, Attempt authentication, Attempt TIS SSH+1)
 4. use SSH to connect to ec2-user@ec2-54-202-187-87.us-west-2.compute.amazonaws.com
 
-Connect to Splice Machine
+### Connect to Splice Machine
 1. Launch SP client console
 2. CD /home/ec2-user/standalone/bin
 3. Execute ./sqlshell.sh
