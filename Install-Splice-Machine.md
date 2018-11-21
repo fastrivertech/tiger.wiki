@@ -10,8 +10,8 @@ https://github.com/splicemachine/spliceengine/blob/branch-2.7/platforms/cdh5.13.
 * Copy it to VM
 Execute scp -i tiger.pem C:\splice-machine\SPLICEMACHINE-2.7.0.1843.cdh5.13.3.p0.170-el7.parcel ec2-user@host:~/software
 * Execute sha1sum SPLICEMACHINE-2.7.0.1843.cdh5.13.3.p0.170-el7.parcel | awk '{ print $1 }' > SPLICEMACHINE-2.7.0.1843.cdh5.13.3.p0.170-el7.parcel.sha1
-* Execute sudo chown SPLICEMACHINE-2.7.0.1843.cdh5.13.3.p0.170-el7.parcel
-* Execute sudo chown SPLICEMACHINE-2.7.0.1843.cdh5.13.3.p0.170-el7.parcel.sha1
+* Execute sudo chown cloudera-scm:cloudera-scm SPLICEMACHINE-2.7.0.1843.cdh5.13.3.p0.170-el7.parcel
+* Execute sudo chown cloudera-scm:cloudera-scm SPLICEMACHINE-2.7.0.1843.cdh5.13.3.p0.170-el7.parcel.sha1
 * Execute sudo cp them to /opt/cloudera/parcel-repo
 * Execute sudo service cloudera-scm-server restart	
 
