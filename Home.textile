@@ -16,7 +16,7 @@ This is the project Agile plan page.
 * Sprint4: Support all elements of Patient Resource with array and object serialization and deserialization
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read flat attributes -> Owner: Jim Fu
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read patient_identifier -> Owner: Jim Fu
-&emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read patient_humanname
+&emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read patient_humanname -> Owner: Charles Ye
 &emsp;&emsp;&emsp;&emsp;&diams; Story4: Persist and read patient_contactpoint
 &emsp;&emsp;&emsp;&emsp;&diams; Story5: Persist and read patient_address
 &emsp;&emsp;&emsp;&emsp;&diams; Story6: Persist and read patient_codeableconcept
@@ -33,7 +33,7 @@ This is the project Agile plan page.
 * Sprint6: Support extensions of resource and element
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Extend patient resource and patient child objects
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Extend each attribute of patient resource and patient child objects
-* Sprint7: Setup Splice Machine Enterprise Edition (status: in progress) 
+* Sprint7: Setup Splice Machine Enterprise Edition (status: in progress) -> Owner: Charles Ye
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Install and setup Splice Machine Enterprise Edition
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Create the fhir schema 
 
