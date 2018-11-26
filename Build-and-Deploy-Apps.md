@@ -35,41 +35,13 @@
 
 ### Run FHIR application as Spring Boot
 1. cd tiger and run .\run_springboot.bat
-2. the Spring Boot FHIR application will start with embedded tomcat ready to process request at port: 8080
-`  .   ____          _            __ _ _
- /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
-( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
- \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
-  '  |____| .__|_| |_|_| |_\__, | / / / /
- =========|_|==============|___/=/_/_/_/
- :: Spring Boot ::        (v2.1.0.RELEASE)
-
-2018-11-26 14:06:59.909  INFO 504 --- [           main] c.f.f.springboot.rest.FHIRApplication    : Starting FHIRApplicat
-ion v1.0.0-SNAPSHOT on EAGLE-PC with PID 504 (D:\FHIR_TIGER\tiger\frt-fhir\fhir-springboot\target\frt-fhir-springboot.ja
-...........
-2018-11-26 14:07:04.841  INFO 504 --- [           main] o.s.web.context.ContextLoader            : Root WebApplicationCo
-ntext: initialization completed in 4808 ms
-2018-11-26 14:07:04.904  INFO 504 --- [           main] o.s.b.w.servlet.ServletRegistrationBean  : Servlet dispatcherSer
-vlet mapped to [/]
-2018-11-26 14:07:04.919  INFO 504 --- [           main] o.s.b.w.servlet.FilterRegistrationBean   : Mapping filter: 'char
-acterEncodingFilter' to: [/*]
-2018-11-26 14:07:04.919  INFO 504 --- [           main] o.s.b.w.servlet.FilterRegistrationBean   : Mapping filter: 'hidd
-enHttpMethodFilter' to: [/*]
-2018-11-26 14:07:04.919  INFO 504 --- [           main] o.s.b.w.servlet.FilterRegistrationBean   : Mapping filter: 'form
-ContentFilter' to: [/*]
-2018-11-26 14:07:04.919  INFO 504 --- [           main] o.s.b.w.servlet.FilterRegistrationBean   : Mapping filter: 'requ
-estContextFilter' to: [/*]
-2018-11-26 14:07:05.122  INFO 504 --- [           main] ca.uhn.fhir.util.VersionUtil             : HAPI FHIR version is:
- 3.4.0
-2018-11-26 14:07:05.122  INFO 504 --- [           main] ca.uhn.fhir.context.FhirContext          : Creating new FHIR con
-text for FHIR version [DSTU3]
-2018-11-26 14:07:05.559  INFO 504 --- [           main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing Executor
-Service 'applicationTaskExecutor'
+2. the Spring Boot FHIR application will start (with embedded tomcat) ready to process request at port: 8080
+when seeing below message on the console:<br>
 2018-11-26 14:07:06.199  INFO 504 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on por
-t(s): 8080 (http) with context path ''
+t(s): 8080 (http) with context path ''<br>
 2018-11-26 14:07:06.199  INFO 504 --- [           main] c.f.f.springboot.rest.FHIRApplication    : Started FHIRApplicati
-on in 7.351 seconds (JVM running for 8.208)
-`
+on in 7.351 seconds (JVM running for 8.208)<br>
+
 ### Smoke Test
 1. Install a free HTTP client<br>
 2. Create a patient resource<br>
