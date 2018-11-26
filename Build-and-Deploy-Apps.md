@@ -37,10 +37,11 @@
 1. cd tiger and run .\run_springboot.bat
 2. the Spring Boot FHIR application will start (with embedded tomcat) ready to process request at port: 8080
 when seeing below message on the console:<br>
-2018-11-26 14:07:06.199  INFO 504 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on por
-t(s): 8080 (http) with context path ''<br>
-2018-11-26 14:07:06.199  INFO 504 --- [           main] c.f.f.springboot.rest.FHIRApplication    : Started FHIRApplicati
-on in 7.351 seconds (JVM running for 8.208)<br>
+****....<br>****
+****2018-11-26 14:07:06.199  INFO 504 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on por****
+****t(s): 8080 (http) with context path ''<br>****
+****2018-11-26 14:07:06.199  INFO 504 --- [           main] c.f.f.springboot.rest.FHIRApplication    : Started FHIRApplicati****
+****on in 7.351 seconds (JVM running for 8.208)<br>****
 
 ### Smoke Test
 1. Install a free HTTP client<br>
