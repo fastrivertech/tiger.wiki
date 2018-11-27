@@ -46,10 +46,12 @@ when seeing below message on the console:<br>
 ### Debug FHIR application (Spring Boot) in Eclipse
 1. Launch Eclipse Oxygen
 2. Import FHIR into Eclipse - Select File->Import->Maven->Existing Maven Project, browse to root dir .\tiger
-3. Wait all modules resolved and built, select 'frt-fhir-springboot'
+3. Wait all modules resolved and built, then select 'frt-fhir-springboot'
 4. Select Run->Debug Configuration...->Add FHIRApplication (with main() method) as Java Application
 5. Select module 'frt-fhir-springboot', Click debug button pull-down list and choose FHIRApplication
+![Eclipse select maven module to debug](images/select_module_to_debug.jpg)
 6. Eclipse switch to debug view as shown below:
+![Eclipse debug view: Spring Boot Rest App started and ready to serve](images/observe_console_until_fhir_app_started.jpg)
 7. Observe console output until FHIRApplication has been started
 8. Now set break points and send requests from any http client
 
