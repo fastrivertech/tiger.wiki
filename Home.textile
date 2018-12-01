@@ -18,13 +18,13 @@ This is the project Agile plan page.
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read patient_identifier -> Owner: Jim Fu
 &emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read patient_humanname -> Owner: Charles Ye
 &emsp;&emsp;&emsp;&emsp;&diams; Story4: Persist and read patient_contactpoint
-&emsp;&emsp;&emsp;&emsp;&diams; Story5: Persist and read patient_address
-&emsp;&emsp;&emsp;&emsp;&diams; Story6: Persist and read patient_codeableconcept
+&emsp;&emsp;&emsp;&emsp;&diams; Story5: Persist and read patient_address -> Jim Fu
+&emsp;&emsp;&emsp;&emsp;&diams; Story6: Persist and read patient_codeableconcept -> Jim Fu
 &emsp;&emsp;&emsp;&emsp;&diams; Story7: Persist and read patient_attachment
 &emsp;&emsp;&emsp;&emsp;&diams; Story8: Persist and read patient_contact -> Shawn Zhou
 &emsp;&emsp;&emsp;&emsp;&diams; Story9: Persist and read patient_animal
 &emsp;&emsp;&emsp;&emsp;&diams; Story10: Persist and read patient_communication
-&emsp;&emsp;&emsp;&emsp;&diams; Story11: Persist and read patient_reference
+&emsp;&emsp;&emsp;&emsp;&diams; Story11: Persist and read patient_reference -> Jim Fu
 &emsp;&emsp;&emsp;&emsp;&diams; Story12: Persist and read patient_link
 &emsp;&emsp;&emsp;&emsp;&diams; Story13: EclipseLink/TopLink framework -> Charles Ye
 * Sprint5: Support resource, system resource and domain resource tables   
