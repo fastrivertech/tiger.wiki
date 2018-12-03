@@ -5,8 +5,8 @@ This is the project Agile plan page.
 <b>Definition of Story Done:</b>
 * Describe requirements
 * Highlight design and implementation   
-* Test Cases 
-* Junit Tests
+* Highligh test cases 
+* Junit tests
 * Open issues    
 
 <b>Epic1: High-Level Design (status: done)</b>
