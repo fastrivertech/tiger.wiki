@@ -33,28 +33,6 @@
 ### Deploy FHIR application as webapp
 1. Drop frt-fhir-rest.war to C:\apache-tomcat-9.0.12\webapps
 
-### Run FHIR application as Spring Boot Application
-1. cd tiger and run .\run_springboot.bat
-2. the Spring Boot FHIR application will start (with embedded tomcat) ready to process request at port: 8080
-when seeing below message on the console:<br>
-****....<br>****
-****2018-11-26 14:07:06.199  INFO 504 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on por****
-****t(s): 8080 (http) with context path ''<br>****
-****2018-11-26 14:07:06.199  INFO 504 --- [           main] c.f.f.springboot.rest.FHIRApplication    : Started FHIRApplicati****
-****on in 7.351 seconds (JVM running for 8.208)<br>****
-
-### Debug FHIR application (Spring Boot) in Eclipse
-1. Launch Eclipse Oxygen
-2. Import FHIR into Eclipse - Select File->Import->Maven->Existing Maven Project, browse to root dir .\tiger
-3. Wait all modules resolved and built, then select 'frt-fhir-springboot'
-4. Select Run->Debug Configuration...->Add FHIRApplication (with main() method) as Java Application
-5. Select module 'frt-fhir-springboot', Click debug button pull-down list and choose FHIRApplication
-![Eclipse select maven module to debug](images/select_module_to_debug.jpg)
-6. Eclipse switch to debug view as shown below:
-![Eclipse debug view: Spring Boot Rest App started and ready to serve](images/observe_console_until_fhir_app_started.jpg)
-7. Observe console output until FHIRApplication has been started
-8. Now set break points and send requests from any http client
-
 ### Smoke Test
 1. Install a free HTTP client<br>
 2. Create a patient resource<br>
