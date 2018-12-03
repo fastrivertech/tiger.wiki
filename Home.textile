@@ -3,7 +3,7 @@ Welcome to Tiger project!
 This is the project Agile plan page.
 
 <b>Definition of Story Done:</b>
-* Describe requirements
+* Highlight requirements
 * Highlight design and implementation   
 * Highligh test cases 
 * Junit tests
