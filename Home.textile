@@ -21,7 +21,7 @@ This is the project Agile plan page.
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: CreateResourceOpertaion FHIR compliance
 * Sprint4: Support all elements of Patient Resource with array and object serialization and deserialization (status: in progress)
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read flat attributes -> Owner: Jim Fu (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read patient_identifier -> Owner: Jim Fu &emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read patient_humanname -> Owner: Charles Ye
+&emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read patient_identifier -> Owner: Jim Fu [[&emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read patient_humanname -> Owner: Charles Ye
 &emsp;&emsp;&emsp;&emsp;&diams; Story4: Persist and read patient_contactpoint
 &emsp;&emsp;&emsp;&emsp;&diams; Story5: Persist and read patient_address -> Jim Fu
 &emsp;&emsp;&emsp;&emsp;&diams; Story6: Persist and read patient_codeableconcept -> Jim Fu
