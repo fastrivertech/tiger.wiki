@@ -6,7 +6,7 @@ This is the project Agile plan page.
 * Describe requirements
 * Highlight design and implementation   
 * Test Cases 
-* Junit Test
+* Junit Tests
 * Open issues    
 
 <b>Epic1: High-Level Design (status: done)</b>
