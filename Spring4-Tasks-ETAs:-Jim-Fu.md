@@ -6,7 +6,7 @@
     - [X] Patient.Identifier FRT Clob <--> HAPI Type marshall & Unmarshall
     - [X] Schema Changes
   - Debugging
-    - [ ] Debug Patient with Identifier(s) POST/GET === ETA: EOB 12/03/2018
+    - [ ] Debug Patient with Identifier(s) POST/GET <b>[ETA: EOB 12/03/2018]</b>
   - Test Cases
     - [ ] Junit Tests================================== ETA: EOB 12/04/2018  
 * Story5: Persist and read patient_address → Jim Fu
