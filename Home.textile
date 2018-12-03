@@ -2,6 +2,12 @@ Welcome to Tiger project!
 
 This is the project Agile plan page.
 
+Definition of Story Done:
+* Describe requirements
+* Highlight design and implementation   
+* Test Cases 
+* Junit Test
+* Open issues    
 
 <b>Epic1: High-Level Design (status: done)</b>
 
