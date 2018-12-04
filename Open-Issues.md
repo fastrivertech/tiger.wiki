@@ -40,7 +40,8 @@ Caused by: com.splicemachine.db.client.am.SqlException: Java exception: ': java.
 		preparedStatement.executeUpdate();
 `
 Same code works on MySQL, posted on Splice Machine forum.
-FYI: Submitted Request To Splice Machine:
+<b>
+** FYI: Submitted Request To Splice Machine:
 Request Details
-Request #3447 JDBC insert CLOB
-
+Request #3447 JDBC insert CLOB **
+</b>
