@@ -4,4 +4,40 @@ EclipseLink creates a SEQUENCE table automatically for any database that support
 
 A global SEQUENCE table for all sequences is the solution of EclipseLink, this is not an efficient solution for massive insertions, many locks and unlocks will be required. Even, EclipseLink provides a way to tune sequence connection pools. This is still not a good solution. We need a better solution.
 
+### 2. JDBC insert row with Clob throws Exception
+java.sql.SQLException: Splice Engine exception: unexpected exception
+	at com.splicemachine.db.client.am.SQLExceptionFactory40.getSQLException(SQLExceptionFactory40.java:103)
+	at com.splicemachine.db.client.am.SqlException.getSQLException(SqlException.java:368)
+	at com.splicemachine.db.client.am.PreparedStatement.executeUpdate(PreparedStatement.java:413)
+	at com.frt.fhir.parser.TestClob.insertRecordIntoTable(TestClob.java:51)
+	at com.frt.fhir.parser.TestClob.main(TestClob.java:24)
+Caused by: com.splicemachine.db.client.am.SqlException: Splice Engine exception: unexpected exception
+	at com.splicemachine.db.client.am.Statement.completeExecute(Statement.java:1612)
+	at com.splicemachine.db.client.net.NetStatementReply.parseEXCSQLSTTreply(NetStatementReply.java:324)
+	at com.splicemachine.db.client.net.NetStatementReply.readExecute(NetStatementReply.java:73)
+	at com.splicemachine.db.client.net.StatementReply.readExecute(StatementReply.java:59)
+	at com.splicemachine.db.client.net.NetPreparedStatement.readExecute_(NetPreparedStatement.java:187)
+	at com.splicemachine.db.client.am.PreparedStatement.readExecute(PreparedStatement.java:1871)
+	at com.splicemachine.db.client.am.PreparedStatement.flowExecute(PreparedStatement.java:2166)
+	at com.splicemachine.db.client.am.PreparedStatement.executeUpdateX(PreparedStatement.java:418)
+	at com.splicemachine.db.client.am.PreparedStatement.executeUpdate(PreparedStatement.java:404)
+	... 2 more
+Splice Engine exception: unexpected exception
+Caused by: com.splicemachine.db.client.am.SqlException: Java exception: ': java.io.EOFException'.
+	... 11 more
+**code snippet:**
+
+`       Connection dbConnection = null;
+	PreparedStatement preparedStatement = null;
+	String insertTableSQL = "INSERT INTO TEST_CLOB"
+				+ "(ID, PERIOD) VALUES"
+				+ "(?,?)";
+	try {
+		dbConnection = getDBConnection();
+		preparedStatement = dbConnection.prepareStatement(insertTableSQL);
+		preparedStatement.setLong(1, 11);
+		preparedStatement.setClob(2, SqlHelper.toClob("TEST OF CLOB INSERT...", dbConnection));
+		preparedStatement.executeUpdate();
+`
+Same code works on MySQL, posted on Splice Machine forum.
 
