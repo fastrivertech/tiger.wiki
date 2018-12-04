@@ -6,7 +6,8 @@
     - [X] Patient.Identifier FRT Clob <--> HAPI Type marshall & Unmarshall
     - [X] Schema Changes
   - Debugging
-    - [ ] Debug Patient with Identifier(s) POST/GET <b>[ETA: EOB 12/03/2018]</b>
+    - [X] Debug Patient with Identifier(s) POST/GET <b>[ETA: EOB 12/03/2018]</b>
+    - Clob fields commented out due to Splice Machine Clob insert exception.
   - Test Cases
     - [ ] Junit Tests <b>[ETA: EOB 12/04/2018]</b>  
 * Story5: Persist and read patient_address → Jim Fu
