@@ -35,7 +35,7 @@ This is the project Agile plan page.
 &emsp;&emsp;&emsp;&emsp;&diams; Story13: EclipseLink/TopLink framework -> Charles Ye (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story14: Transaction Manager
 &emsp;&emsp;&emsp;&emsp;&diams; Story15: Framework for serializing and deserializing complex data types
-&emsp;&emsp;&emsp;&emsp;&diams; Story15: Framework for supporting collection/array data types
+&emsp;&emsp;&emsp;&emsp;&diams; Story16: Framework for supporting collection/array data types
 * Sprint5: Support resource, system resource and domain resource tables   
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read resource table
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read system resource table
