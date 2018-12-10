@@ -12,22 +12,24 @@
     - [ ] Junit Tests <b>[ETA: EOB 12/04/2018]</b>  
 * Story5: Persist and read patient_address → Jim Fu
   - Coding <b>[ETA: EOB 12/05/2018]</b>
-    - [ ] PatientAddressMapper & JPA Entity Classes
-    - [ ] Integration with framework
+    - [X] PatientAddressMapper & JPA Entity Classes
+    - [X] Integration with framework
   - Debugging
-    - [ ] Create/Read Patient /w Address <b>[ETA: EOB 12/06/2018]</b>
+    - [X] Create/Read Patient /w Address <b>[ETA: EOB 12/06/2018]</b>
   - Test Cases
     - [ ] Junit Tests <b>[ETA: EOB 12/07/2018]</b>  
 * Story6: Persist and read patient_codeableconcept → Jim Fu
   - Coding <b>[ETA: EOB 12/10/2018]</b>
-    - [ ] Mapper for CodeableConcept & JPA Entity Classes
-    - [ ] Integration with framework
+    - [X] Mapper for CodeableConcept & JPA Entity Classes
+    - [X] Integration with framework
   - Debugging
     - [ ] Create/Read PT /w CodeableConcept component <b>[ETA: EOB 12/11/2018]</b>
   - Test Cases
     - [ ] Junit Tests <b>[ETA: EOB 12/11/2018]</b>  
 * Story11: Persist and read patient_reference → Jim Fu
   - Coding <b>[ETA: EOB 12/12/1018]</b>
+    - [X] Mapper for Reference & JPA Entity Classes
+    - [X] Integration with framework
   - Debugging
     - [ ] Create/Read PT /w Reference component <b>[ETA: EOB 12/13/2018]</b>
   - Test Cases
