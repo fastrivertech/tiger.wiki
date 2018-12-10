@@ -33,7 +33,7 @@ This is the project Agile plan page.
 &emsp;&emsp;&emsp;&emsp;&diams; Story11: Persist and read patient_reference -> Jim Fu [[ETAs|Spring4 Tasks ETAs: Jim Fu]]
 &emsp;&emsp;&emsp;&emsp;&diams; Story12: Persist and read patient_link
 &emsp;&emsp;&emsp;&emsp;&diams; Story13: EclipseLink/TopLink framework -> Charles Ye (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story14: Transaction Manager
+&emsp;&emsp;&emsp;&emsp;&diams; Story14: Transaction manager
 &emsp;&emsp;&emsp;&emsp;&diams; Story15: Framework for serializing and deserializing complex data types
 &emsp;&emsp;&emsp;&emsp;&diams; Story16: Framework for supporting collection/array data types
 * Sprint5: Support resource, system resource and domain resource tables   
