@@ -23,7 +23,7 @@
     - [X] Mapper for CodeableConcept & JPA Entity Classes
     - [X] Integration with framework
   - Debugging
-    - [ ] Create/Read PT /w CodeableConcept component <b>[ETA: EOB 12/11/2018]</b>
+    - [X] Create/Read PT /w CodeableConcept component <b>[ETA: EOB 12/11/2018]</b>
   - Test Cases
     - [ ] Junit Tests <b>[ETA: EOB 12/11/2018]</b>  
 * Story11: Persist and read patient_reference → Jim Fu
@@ -31,6 +31,6 @@
     - [X] Mapper for Reference & JPA Entity Classes
     - [X] Integration with framework
   - Debugging
-    - [ ] Create/Read PT /w Reference component <b>[ETA: EOB 12/13/2018]</b>
+    - [X] Create/Read PT /w Reference component <b>[ETA: EOB 12/13/2018]</b>
   - Test Cases
     - [ ] Junit Tests <b>[ETA: EOB 12/13/2018]</b>  
