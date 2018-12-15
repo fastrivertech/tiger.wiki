@@ -21,6 +21,9 @@
     - Unit test the mapping logic that maps HAPI Identifier to FRT PatientIdentifier and vice versa.
     - Test Case 1: Read a FHIR Patient (with no identifier attribute) resource in json format, invoke the mapper and check the result - verify the identifier attribute is correctly mapped.
     - Test Case 2: Read a FHIR Patient (with identifier attribute where 1 or 2 identifier instances present) resource in json format, invoke the mapper and check the result - verify the identifier attribute is correctly mapped.
+  - Open Issues:
+    - Saving JPA Entity with Clob attribute through Splice Machine JDBC throw error: EOFException. opened ticket with SP support.
+    - Work around : configure eclipselink to Derby DB (for dev use until SP provide a fix)
 
   - Coding
     - [X] Integrate with Toplink framework changes
