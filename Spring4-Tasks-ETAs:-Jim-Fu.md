@@ -1,5 +1,5 @@
 ## Story1: Persist and read flat attributes
-  - Requirement: Implement REST API Create/Read Patient (FHIR Resource Patient) with all flat attributes (FHIR primitive data types)
+  - ###Requirement: Implement REST API Create/Read Patient (FHIR Resource Patient) with all flat attributes (FHIR primitive data types)
     - Create a FHIR Patient instance in persist store (Splice Machine DB), patient instance with all the primitive (flat) attributes: active, gender, birthDate, deceased[x] {deceasedBoolean, deceasedDatetime}, multipleBirth[x] 
  {multipleBirthBoolean, multipleBirthInteger}, will be mapped to a row in database table: PATIENT
     - Schema SQL scripts already exists
