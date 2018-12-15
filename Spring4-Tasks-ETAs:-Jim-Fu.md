@@ -1,9 +1,9 @@
 ## Story1: Persist and read Patient instance with flat attributes
   - **Requirement:** Implement REST API Create/Read Patient (FHIR Resource Patient) with all flat attributes (FHIR primitive data types)
     - Create a FHIR Patient instance in persist store (Splice Machine DB), patient instance with all the primitive (flat) attributes: active, gender, birthDate, deceased[x] {deceasedBoolean, deceasedDatetime}, multipleBirth[x] 
- {multipleBirthBoolean, multipleBirthInteger}, will be mapped to a row in database table: PATIENT
+ {multipleBirthBoolean, multipleBirthInteger}, will be mapped to a row in database table: PATIENT, patient id is auto generated from sequence PATIENT_SEQ
     - Schema SQL scripts already exists
-    - Retrieve a FHIR Patient instance from persist store given the patient ID - Patient ID auto generated using sequence
+    - Retrieve a FHIR Patient instance from persist store given the patient ID
     - REST framework uses jersey, web.xml and JAX-RS Application already exists
     - OR mapping uses eclipselink - persistence.xml already exists
     - FHIR resource parser currently uses HAPI parser, it is used to parse and validate the patient instance received from a POST request body in the form of json, the derived HAPI Patient object is mapped to FRT Patient(JPA annotated entity), and persisted into underlying persist store. 
@@ -12,17 +12,14 @@
     - Test Case 1: Read a FHIR Patient resource in json format, invoke the mapper and check the result - only need to verify the flat attributes for this story.
 
 ## Story2: Persist and read Patient with attribute - identifier (FHIR type Identifier[])
-  - **Requirement:** Implement REST API Create/Read Patient (FHIR Resource Patient) with all flat attributes (FHIR primitive data types)
-    - Create a FHIR Patient instance in persist store (Splice Machine DB), patient instance with all the primitive (flat) attributes: active, gender, birthDate, deceased[x] {deceasedBoolean, deceasedDatetime}, multipleBirth[x] 
- {multipleBirthBoolean, multipleBirthInteger}, will be mapped to a row in database table: PATIENT
-    - Schema SQL scripts already exists
-    - Retrieve a FHIR Patient instance from persist store given the patient ID - Patient ID auto generated using sequence
-    - REST framework uses jersey, web.xml and JAX-RS Application already exists
-    - OR mapping uses eclipselink - persistence.xml already exists
-    - FHIR resource parser currently uses HAPI parser, it is used to parse and validate the patient instance received from a POST request body in the form of json, the derived HAPI Patient object is mapped to FRT Patient(JPA annotated entity), and persisted into underlying persist store. 
+  - **Requirement:** Implement Create/Read Patient (FHIR Resource Patient) with attribute: identifier: Identifier[]
+    - Create Patient with attribute: identifier, contains 0..* FHIR Identifier instances, one patient can have 0 to many Identifier, identifier instances mapped to a separate table: PATIENT_IDENTIFIER (JPA join column = patient_id), PATIENT_IDENTIFIER primary key = identifier_id, auto generated, the sequence: PATIENT_IDENTIFIER_SEQ.
+    - Retrieve a FHIR Patient instance with attribute: identifier from persist store given the patient ID
+    - Implement PatientIdentifierMapper which carries out FRT PatientIdentifier to HAPI Identifier mapping and vice versa.
   - **Test Cases:**
-    - Only need to unit test the mapping logic that involves flat attributes conversion from HAPI to FRT and vice versa since the REST service layer and persistence service are already there and assume they are tested and stable.
-    - Test Case 1: Read a FHIR Patient resource in json format, invoke the mapper and check the result - only need to verify the flat attributes for this story.
+    - Unit test the mapping logic that maps HAPI Identifier to FRT PatientIdentifier and vice versa.
+    - Test Case 1: Read a FHIR Patient (with no identifier attribute) resource in json format, invoke the mapper and check the result - verify the identifier attribute is correctly mapped.
+    - Test Case 2: Read a FHIR Patient (with identifier attribute where 1 or 2 identifier instances present) resource in json format, invoke the mapper and check the result - verify the identifier attribute is correctly mapped.
 
   - Coding
     - [X] Integrate with Toplink framework changes
