@@ -9,6 +9,8 @@
     - FHIR resource parser currently uses HAPI parser, it is used to parse and validate the patient instance received from a POST request body in the form of json, the derived HAPI Patient object is mapped to FRT Patient(JPA annotated entity), and persisted into underlying persist store. 
   - Test Cases:
     - Only need to unit test the mapping logic that involves flat attributes conversion from HAPI to FRT and vice versa since the REST service layer and persistence service are already there and assume they are tested and stable.
+    - Test Case 1: Read a FHIR Patient resource in json format, invoke the mapper and check the result - only need to verify the flat attributes for this story.
+
 * Story2: Persist and read patient_identifier → Owner: Jim Fu
   - Coding
     - [X] Integrate with Toplink framework changes
