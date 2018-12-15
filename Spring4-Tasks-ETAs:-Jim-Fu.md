@@ -16,6 +16,7 @@
     - Create Patient with attribute: identifier, contains 0..* FHIR Identifier instances, one patient can have 0 to many Identifier, identifier instances mapped to a separate table: PATIENT_IDENTIFIER (JPA join column = patient_id), PATIENT_IDENTIFIER primary key = identifier_id, auto generated, the sequence: PATIENT_IDENTIFIER_SEQ.
     - Retrieve a FHIR Patient instance with attribute: identifier from persist store given the patient ID
     - Implement PatientIdentifierMapper which carries out FRT PatientIdentifier to HAPI Identifier mapping and vice versa.
+    - Provide JPA annotated entity POJO: PatientIdentifier.
   - **Test Cases:**
     - Unit test the mapping logic that maps HAPI Identifier to FRT PatientIdentifier and vice versa.
     - Test Case 1: Read a FHIR Patient (with no identifier attribute) resource in json format, invoke the mapper and check the result - verify the identifier attribute is correctly mapped.
@@ -37,6 +38,7 @@
     - Create Patient with attribute: address, contains 0..* FHIR Address instances, one patient can have 0 to many Address, address mapped to a separate table: PATIENT_ADDRESS (JPA join column = patient_id), PATIENT_ADDRESS primary key = address_id, auto generated, the sequence: PATIENT_ADDRESS_SEQ.
     - Retrieve a FHIR Patient instance with attribute: address from persist store given the patient ID
     - Implement PatientAddressMapper which carries out FRT PatientAddress to HAPI Address mapping and vice versa.
+    - Provide JPA annotated entity POJO: PatientAddress.
   - **Test Cases:**
     - Unit test the mapping logic that maps HAPI Address to FRT PatientAddress and vice versa.
     - Test Case 1: Read a FHIR Patient (with no address attribute) resource in json format, invoke the mapper and check the result - verify the identifier attribute is correctly mapped.
@@ -54,6 +56,8 @@
     - Create Patient with attribute: maritalStatus, one patient can have 0 to 1 maritalStatus, maritalStatus value mapped to a separate table: PATIENT_CODEABLECONCEPT (JPA join column = patient_id), PATIENT_CODEABLECONCEPT primary key = codeableconcept_id, auto generated, the sequence: PATIENT_CODEABLECONCEPT_SEQ.
     - Retrieve a FHIR Patient instance with 'maritalStatus' from persist store given the patient ID
     - Implement PatientCodeableConceptMapper which carries out FRT PatientCodeableConcept to HAPI CodeableConcept mapping and vice versa.
+    - Provide JPA annotated entity POJO: PatientCodeableConcept.
+
   - **Test Cases:**
     - Unit test the mapping logic that maps HAPI CodeableConcept to FRT PatientCodeableConcept and vice versa.
     - Test Case 1: Read a FHIR Patient (with no 'maritalStatus') resource in json format, invoke the mapper and check the result - verify the maritalStatus is correctly mapped.
@@ -71,6 +75,8 @@
     - Create Patient with attribute: managingOrganization, one patient can have 0 to 1 managingOrganization, managingOrganization value mapped to a separate table: PATIENT_REFERENCE (JPA join column = patient_id), PATIENT_REFERENCE primary key = reference_id, auto generated, the sequence: PATIENT_REFERENCE_SEQ.
     - Retrieve a FHIR Patient instance with 'managingOrganization' from persist store given the patient ID
     - Implement PatientReferenceMapper which carries out FRT PatientReference to HAPI Reference mapping and vice versa.
+    - Provide JPA annotated entity POJO: PatientReference.
+
   - **Test Cases:**
     - Unit test the mapping logic that maps HAPI Reference to FRT PatientReference and vice versa.
     - Test Case 1: Read a FHIR Patient (with no 'managingOrganization') resource in json format, invoke the mapper and check the result - verify 'managingOrganization' is correctly mapped.
