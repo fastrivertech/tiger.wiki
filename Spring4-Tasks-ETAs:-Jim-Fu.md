@@ -34,7 +34,7 @@
     - [X] Debug Patient with Identifier(s) POST/GET <b>[ETA: EOB 12/03/2018]</b>
     - Clob fields commented out due to Splice Machine Clob insert exception.
   - Test Cases
-    - [ ] Junit Tests <b>[ETA: EOB 12/04/2018]</b>  
+    - [X] Junit Tests <b>[ETA: EOB 12/04/2018]</b>  
 
 ## Story5: Persist and read Patient with attribute - address (FHIR type Address[]) 
   - **Requirement:** Implement Create/Read Patient (FHIR Resource Patient) with attribute: address: Address[]
@@ -53,7 +53,7 @@
   - Debugging
     - [X] Create/Read Patient /w Address <b>[ETA: EOB 12/06/2018]</b>
   - Test Cases
-    - [ ] Junit Tests <b>[ETA: EOB 12/07/2018]</b>  
+    - [X] Junit Tests <b>[ETA: EOB 12/07/2018]</b>  
 ## Story6: Persist and read patient with attribute - maritalStatus (FHIR type CodeableConcept)
   - **Requirement:** Implement Create/Read Patient (FHIR Resource Patient) with attribute: maritalStatus 
     - Create Patient with attribute: maritalStatus, one patient can have 0 to 1 maritalStatus, maritalStatus value mapped to a separate table: PATIENT_CODEABLECONCEPT (JPA join column = patient_id), PATIENT_CODEABLECONCEPT primary key = codeableconcept_id, auto generated, the sequence: PATIENT_CODEABLECONCEPT_SEQ.
@@ -72,7 +72,7 @@
   - Debugging
     - [X] Create/Read PT /w CodeableConcept component <b>[ETA: EOB 12/11/2018]</b>
   - Test Cases
-    - [ ] Junit Tests <b>[ETA: EOB 12/11/2018]</b>  
+    - [X] Junit Tests <b>[ETA: EOB 12/11/2018]</b>  
 ## Story11: Persist and read patient with attribute - managingOrganization (FHIR type Reference(Organization))
   - **Requirement:** Implement Create/Read Patient (FHIR Resource Patient) with attribute: managingOrganization
     - Create Patient with attribute: managingOrganization, one patient can have 0 to 1 managingOrganization, managingOrganization value mapped to a separate table: PATIENT_REFERENCE (JPA join column = patient_id), PATIENT_REFERENCE primary key = reference_id, auto generated, the sequence: PATIENT_REFERENCE_SEQ.
@@ -90,4 +90,6 @@
   - Debugging
     - [X] Create/Read PT /w Reference component <b>[ETA: EOB 12/13/2018]</b>
   - Test Cases
-    - [ ] Junit Tests <b>[ETA: EOB 12/13/2018]</b>  
+    - [X] Junit Tests <b>[ETA: EOB 12/13/2018]</b>  
+
+One Junit Test added which covers all newly added mappers for FHIR composite types in resource Patient.
