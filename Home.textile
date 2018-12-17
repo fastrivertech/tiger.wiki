@@ -25,7 +25,7 @@ This is the project Agile plan page.
 &emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read patient_humanname -> Owner: Charles Ye
 &emsp;&emsp;&emsp;&emsp;&diams; Story4: Persist and read patient_contactpoint -> Jim Fu (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story5: Persist and read patient_address -> Jim Fu [[ETAs|Spring4 Tasks ETAs: Jim Fu]] 
- (done)
+(done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story6: Persist and read patient_codeableconcept -> Jim Fu [[ETAs| Spring4 Tasks ETAs: Jim Fu]] (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story7: Persist and read patient_attachment -> Jim Fu (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story8: Persist and read patient_contact -> Shawn Zhou
