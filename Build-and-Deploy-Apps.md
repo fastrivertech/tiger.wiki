@@ -16,12 +16,13 @@
 4. Run all junit tests: mvn test -DfailIfNoTests=false -Dmaven.test.failure.ignore=true</b>
 5. Run specific junit tests: mvn test -Dfrt.persist.store.derby=true -DfailIfNoTests=false -Dmaven.test.failure.ignore=true -Dtest=com.frt.fhir.model.base.PatientResourceMapperTest,com.frt.fhir.model.base.PatientAndComponentMapperTest
 6. For Dev use, a local embedded derby db can be used instead of splice machine DB on EC2, in that case specify -Dfrt.persist.store.derby=true and the JPA persistence.xml also need to include Derby connection info as below example:</b>
-`<property name="javax.persistence.jdbc.driver" value="com.splicemachine.db.jdbc.ClientDriver"/></b>
+<p>
+<property name="javax.persistence.jdbc.driver" value="com.splicemachine.db.jdbc.ClientDriver"/>
             <property name="javax.persistence.jdbc.url" value="jdbc:splice://ec2-54-202-187-87.us-west-2.compute.amazonaws.com:1527/splicedb"/>
             <property name="javax.persistence.jdbc.user" value="YourUserId"/>
             <property name="javax.persistence.jdbc.password" value="YourPassword"/>
 		    <!--property name="javax.persistence.jdbc.driver" value="org.apache.derby.jdbc.EmbeddedDriver"/>
-            <property name="javax.persistence.jdbc.url" value="jdbc:derby:D:\APACHE\db-derby-10.14.2.0-bin\bin\TIGER_DB"/-->`</b>
+            <property name="javax.persistence.jdbc.url" value="jdbc:derby:D:\APACHE\db-derby-10.14.2.0-bin\bin\TIGER_DB"/--></p>
 
 ### Setup and Start Apache Tomcat 
 1. Setup Apache Tomcat 9.0.12
