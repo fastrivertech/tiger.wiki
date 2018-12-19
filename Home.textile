@@ -29,11 +29,11 @@ This is the project Agile plan page.
 &emsp;&emsp;&emsp;&emsp;&diams; Story6: Persist and read patient_codeableconcept -> Jim Fu [[ETAs| Spring4 Tasks ETAs: Jim Fu]] (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story7: Persist and read patient_attachment -> Jim Fu (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story8: Persist and read patient_contact -> Shawn Zhou
-&emsp;&emsp;&emsp;&emsp;&diams; Story9: Persist and read patient_animal -> Jim Fu
-&emsp;&emsp;&emsp;&emsp;&diams; Story10: Persist and read patient_communication -> Jim Fu
+&emsp;&emsp;&emsp;&emsp;&diams; Story9: Persist and read patient_animal -> Jim Fu (done)
+&emsp;&emsp;&emsp;&emsp;&diams; Story10: Persist and read patient_communication -> Jim Fu (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story11: Persist and read patient_reference -> Jim Fu [[ETAs| Spring4 Tasks ETAs: Jim Fu]]  
  (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story12: Persist and read patient_link -> Jim Fu
+&emsp;&emsp;&emsp;&emsp;&diams; Story12: Persist and read patient_link -> Jim Fu (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story13: EclipseLink/TopLink framework -> Charles Ye (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story14: Transaction manager
 &emsp;&emsp;&emsp;&emsp;&diams; Story15: Framework for serializing and deserializing complex data types -> Jim FU (in progress)
