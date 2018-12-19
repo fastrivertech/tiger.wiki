@@ -23,7 +23,6 @@ Excerpt from JPA persistence unit descriptor persistence.xml:
 `<property name="javax.persistence.jdbc.driver" value="org.apache.derby.jdbc.EmbeddedDriver"/>
 <property name="javax.persistence.jdbc.url" value="jdbc:derby:D:\APACHE\db-derby-10.14.2.0-bin\bin\TIGER_DB"/>`
 
-
 ### Setup and Start Apache Tomcat 
 1. Setup Apache Tomcat 9.0.12
    1.1 Download and unzip Apache tomcat 9.0.12 from https://tomcat.appache.org<br>
