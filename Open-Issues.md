@@ -45,3 +45,6 @@ Same code works on MySQL, posted on Splice Machine forum.
 Request Details
 Request #3447 JDBC insert CLOB **
 </b>
+
+Before Splice Machine provide a patch for the issue, a work around would be using derby as JPA persist store for developing and testing code that involve Clob persistence.
+
