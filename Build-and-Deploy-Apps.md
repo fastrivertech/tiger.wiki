@@ -16,13 +16,13 @@
 4. Run all junit tests: mvn test -DfailIfNoTests=false -Dmaven.test.failure.ignore=true</b>
 5. Run specific junit tests: mvn test -Dfrt.persist.store.derby=true -DfailIfNoTests=false -Dmaven.test.failure.ignore=true -Dtest=com.frt.fhir.model.base.PatientResourceMapperTest,com.frt.fhir.model.base.PatientAndComponentMapperTest
 6. For Dev use, a local embedded derby db can be used instead of splice machine DB on EC2, in that case specify -Dfrt.persist.store.derby=true and the JPA persistence.xml also need to include Derby connection info as below example:</b>
-</b>Excerpt from JPA persistence unit descriptor persistence.xml:</b>
-`<property name="javax.persistence.jdbc.driver" value="com.splicemachine.db.jdbc.ClientDriver"/>
-            <property name="javax.persistence.jdbc.url" value="jdbc:splice://ec2-54-202-187-87.us-west-2.compute.amazonaws.com:1527/splicedb"/>
-            <property name="javax.persistence.jdbc.user" value="YourUserId"/>
-            <property name="javax.persistence.jdbc.password" value="YourPassword"/>
-		    <!--property name="javax.persistence.jdbc.driver" value="org.apache.derby.jdbc.EmbeddedDriver"/>
-            <property name="javax.persistence.jdbc.url" value="jdbc:derby:D:\APACHE\db-derby-10.14.2.0-bin\bin\TIGER_DB"/-->`
+</b>
+</b>
+Excerpt from JPA persistence unit descriptor persistence.xml:
+</b>
+<br>
+`<property name="javax.persistence.jdbc.driver" value="org.apache.derby.jdbc.EmbeddedDriver"/>
+<property name="javax.persistence.jdbc.url" value="jdbc:derby:D:\APACHE\db-derby-10.14.2.0-bin\bin\TIGER_DB"/>`
 </b>
 
 ### Setup and Start Apache Tomcat 
@@ -43,6 +43,9 @@
 &emsp;&ensp;&lt;user username="admin" password="admin" roles="admin-gui,admin-script,manager-gui,manager-status,manager-script,manager-jmx"/&gt;<br>
 2. Start Apache tomcat<br>
    Execute C:\apache-tomcat-9.0.12\bin\catlina start<br>
+2. Start Apache tomcat in debug mode<br>
+   Execute C:\apache-tomcat-9.0.12\bin\catlina jpda start<br>
+   debug port (default) : 8000<br>
 3. Start Apache tomcat Admin Console<br>
    http://localhost:8080 with user/passwrd - admin/admin
 
