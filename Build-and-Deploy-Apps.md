@@ -20,10 +20,9 @@
 </b>
 Excerpt from JPA persistence unit descriptor persistence.xml:
 </b>
-<br>
 `<property name="javax.persistence.jdbc.driver" value="org.apache.derby.jdbc.EmbeddedDriver"/>
 <property name="javax.persistence.jdbc.url" value="jdbc:derby:D:\APACHE\db-derby-10.14.2.0-bin\bin\TIGER_DB"/>`
-</b>
+
 
 ### Setup and Start Apache Tomcat 
 1. Setup Apache Tomcat 9.0.12
@@ -43,10 +42,15 @@ Excerpt from JPA persistence unit descriptor persistence.xml:
 &emsp;&ensp;&lt;user username="admin" password="admin" roles="admin-gui,admin-script,manager-gui,manager-status,manager-script,manager-jmx"/&gt;<br>
 2. Start Apache tomcat<br>
    Execute C:\apache-tomcat-9.0.12\bin\catlina start<br>
-2. Start Apache tomcat in debug mode<br>
+3. Start Apache tomcat in debug mode<br>
    Execute C:\apache-tomcat-9.0.12\bin\catlina jpda start<br>
    debug port (default) : 8000<br>
-3. Start Apache tomcat Admin Console<br>
+4. Start Apache tomcat in debug mode and with -Dfrt.persist.store.derby=true<br>
+   set CATALINA_OPTS="-Dfrt.persist.store.derby=true"<br>
+   Execute C:\apache-tomcat-9.0.12\bin\catlina jpda start<br>
+   debug port (default) : 8000<br>
+   this will set java system property frt.persist.store.derby=true, FRT mapper logic will check this property to process Clob attributes (splice machine JDBC insert Clob issue)<br>
+5. Start Apache tomcat Admin Console<br>
    http://localhost:8080 with user/passwrd - admin/admin
 
 ### Deploy FHIR application as webapp
