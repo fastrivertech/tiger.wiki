@@ -18,10 +18,10 @@
 6. For Dev use, a local embedded derby db can be used instead of splice machine DB on EC2, in that case specify -Dfrt.persist.store.derby=true and the JPA persistence.xml also need to include Derby connection info as below example:</b>
 </b>
 </b>
-Excerpt from JPA persistence unit descriptor persistence.xml:
+Excerpt from JPA persistence unit descriptor persistence.xml:<br>
 </b>
-`<property name="javax.persistence.jdbc.driver" value="org.apache.derby.jdbc.EmbeddedDriver"/>
-<property name="javax.persistence.jdbc.url" value="jdbc:derby:D:\APACHE\db-derby-10.14.2.0-bin\bin\TIGER_DB"/>`
+> <property name="javax.persistence.jdbc.driver" value="org.apache.derby.jdbc.EmbeddedDriver"/>
+<property name="javax.persistence.jdbc.url" value="jdbc:derby:D:\APACHE\db-derby-10.14.2.0-bin\bin\TIGER_DB"/>
 
 ### Setup and Start Apache Tomcat 
 1. Setup Apache Tomcat 9.0.12
