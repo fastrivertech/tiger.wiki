@@ -36,9 +36,9 @@ This is the project Agile plan page.
 &emsp;&emsp;&emsp;&emsp;&diams; Story12: Persist and read patient_link -> Jim Fu (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story13: EclipseLink/TopLink framework -> Charles Ye (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story14: Transaction manager
-&emsp;&emsp;&emsp;&emsp;&diams; Story15: Framework for serializing and deserializing complex data types -> Jim FU (in progress)
-&emsp;&emsp;&emsp;&emsp;&diams; Story16: Framework for supporting collection/array data types -> Jim FU (in progress)
-&emsp;&emsp;&emsp;&emsp;&diams; Story17: JSON parser for any FHIR complex data types, or any non-domain messages based on HAPI parser -> Jim FU
+&emsp;&emsp;&emsp;&emsp;&diams; Story15: Framework for serializing and deserializing complex data types -> Jim FU (done)
+&emsp;&emsp;&emsp;&emsp;&diams; Story16: Framework for supporting collection/array data types -> Jim FU (done)
+&emsp;&emsp;&emsp;&emsp;&diams; Story17: JSON parser for any FHIR complex data types, or any non-domain messages based on HAPI parser -> Jim FU (in progress)
 * Sprint5: Support resource, system resource and domain resource tables   
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read resource table
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read system resource table
