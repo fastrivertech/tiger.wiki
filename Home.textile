@@ -39,11 +39,11 @@ This is the project Agile plan page.
 &emsp;&emsp;&emsp;&emsp;&diams; Story15: Framework for serializing and deserializing complex data types -> Jim FU (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story16: Framework for supporting collection/array data types -> Jim FU (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story17: JSON parser for any FHIR complex data types, or any non-domain messages based on HAPI parser -> Jim FU (in progress)
-* Sprint5: Support resource, system resource and domain resource tables (<b>by 01/15/</b>)  
+* Sprint5: Support resource, system resource and domain resource tables (<b>by 01/15</b>)  
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read resource table
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read system resource table
 &emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read domain resource table
-* Sprint6: Support extensions of resource and element (<b>by 01/31/</b>)
+* Sprint6: Support extensions of resource and element (<b>by 01/31</b>)
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Extend patient resource and patient child objects
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Extend each attribute of patient resource and patient child objects
 * Sprint7: Setup Splice Machine Enterprise Edition (status: in progress) -> Owner: Charles Ye
