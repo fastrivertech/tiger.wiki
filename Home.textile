@@ -39,27 +39,27 @@ This is the project Agile plan page.
 &emsp;&emsp;&emsp;&emsp;&diams; Story15: Framework for serializing and deserializing complex data types -> Jim FU (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story16: Framework for supporting collection/array data types -> Jim FU (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story17: JSON parser for any FHIR complex data types, or any non-domain messages based on HAPI parser -> Jim FU (in progress)
-* Sprint5: Support resource, system resource and domain resource tables   
+* Sprint5: Support resource, system resource and domain resource tables (<b>by 01/15/</b>)  
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read resource table
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read system resource table
 &emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read domain resource table
-* Sprint6: Support extensions of resource and element
+* Sprint6: Support extensions of resource and element (<b>by 01/31/</b>)
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Extend patient resource and patient child objects
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Extend each attribute of patient resource and patient child objects
 * Sprint7: Setup Splice Machine Enterprise Edition (status: in progress) -> Owner: Charles Ye
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Install and setup Splice Machine Enterprise Edition
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Create the fhir schema 
 
-<b>Epic3: FHIR Connectathon 2019 May Profiles</b>
+<b>Epic3: FHIR Connectathon 2019 May Profiles</b> (<b>by 01/15/</b> to finish plan)
 * TBD<br>
 
-<b>Epic4: FHIR Stream Flow</b>
+<b>Epic4: FHIR Stream Flow</b> (<b>by 01/31/</b> for demo version)
 * TBD<br>
 
-<b>Epic5: UI and Monitoring</b>
+<b>Epic5: UI and Monitoring</b> (<b>by 02/15/</b> for demo version)
 * TBD<br>
 
-<b>Epic6: Data Lake Service</b>
+<b>Epic6: Data Lake Service</b> (<b>by 02/28/</b> for demo version)
 * TBD<br>
 
 <b>Epic7: Analytics API</b>
