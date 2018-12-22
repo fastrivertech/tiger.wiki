@@ -19,7 +19,7 @@ This is the project Agile plan page.
 * Sprint3: Read and create operation FHIR compliance
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: ReadResourceOperation FHIR compliance 
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: CreateResourceOpertaion FHIR compliance
-* Sprint4: Support all elements of Patient Resource with array and object serialization and deserialization (status: in progress)
+* Sprint4: Support all elements of Patient Resource with array and object serialization and deserialization (by 21/31, status: in progress)
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read flat attributes -> Owner: Jim Fu (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read patient_identifier -> Owner: Jim Fu [[ETAs|Spring4 Tasks ETAs: Jim Fu]] (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read patient_humanname -> Jim Fu
