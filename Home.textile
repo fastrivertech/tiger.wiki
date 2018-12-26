@@ -22,13 +22,13 @@ This is the project Agile plan page.
 * Sprint4: Support all elements of Patient Resource with array and object serialization and deserialization (<b>by 12/31, status: in progress</b>)
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read flat attributes -> Owner: Jim Fu (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read patient_identifier -> Owner: Jim Fu [[ETAs|Spring4 Tasks ETAs: Jim Fu]] (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read patient_humanname -> Jim Fu
+&emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read patient_humanname -> Jim Fu (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story4: Persist and read patient_contactpoint -> Jim Fu (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story5: Persist and read patient_address -> Jim Fu [[ETAs|Spring4 Tasks ETAs: Jim Fu]] 
 (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story6: Persist and read patient_codeableconcept -> Jim Fu [[ETAs| Spring4 Tasks ETAs: Jim Fu]] (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story7: Persist and read patient_attachment -> Jim Fu (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story8: Persist and read patient_contact -> Jim Fu
+&emsp;&emsp;&emsp;&emsp;&diams; Story8: Persist and read patient_contact -> Jim Fu (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story9: Persist and read patient_animal -> Jim Fu (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story10: Persist and read patient_communication -> Jim Fu (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story11: Persist and read patient_reference -> Jim Fu [[ETAs| Spring4 Tasks ETAs: Jim Fu]]  
