@@ -15,13 +15,6 @@
 3. Build all modules first: Execute mvn clean install -Dmaven.test.skip=true (false for enabling JUnit tests)<br>
 4. Run all junit tests: mvn test -DfailIfNoTests=false -Dmaven.test.failure.ignore=true</b>
 5. Run specific junit tests: mvn test -Dfrt.persist.store.derby=true -DfailIfNoTests=false -Dmaven.test.failure.ignore=true -Dtest=com.frt.fhir.model.base.PatientResourceMapperTest,com.frt.fhir.model.base.PatientAndComponentMapperTest
-6. For Dev use, a local embedded derby db can be used instead of splice machine DB on EC2, in that case specify -Dfrt.persist.store.derby=true and the JPA persistence.xml also need to include Derby connection info as below example:</b>
-</b>
-</b>
-Excerpt from JPA persistence unit descriptor persistence.xml:<br>
-</b>
-**property name="javax.persistence.jdbc.driver" value="org.apache.derby.jdbc.EmbeddedDriver"
-**property name="javax.persistence.jdbc.url" value="jdbc:derby:D:\APACHE\db-derby-10.14.2.0-bin\bin\TIGER_DB"
 
 ### Setup and Start Apache Tomcat 
 1. Setup Apache Tomcat 9.0.12
@@ -44,12 +37,7 @@ Excerpt from JPA persistence unit descriptor persistence.xml:<br>
 3. Start Apache tomcat in debug mode<br>
    Execute C:\apache-tomcat-9.0.12\bin\catlina jpda start<br>
    debug port (default) : 8000<br>
-4. Start Apache tomcat in debug mode and with -Dfrt.persist.store.derby=true<br>
-   set CATALINA_OPTS="-Dfrt.persist.store.derby=true"<br>
-   Execute C:\apache-tomcat-9.0.12\bin\catlina jpda start<br>
-   debug port (default) : 8000<br>
-   this will set java system property frt.persist.store.derby=true, FRT mapper logic will check this property to process Clob attributes (splice machine JDBC insert Clob issue)<br>
-5. Start Apache tomcat Admin Console<br>
+4. Start Apache tomcat Admin Console<br>
    http://localhost:8080 with user/passwrd - admin/admin
 
 ### Deploy FHIR application as webapp
@@ -69,3 +57,18 @@ Excerpt from JPA persistence unit descriptor persistence.xml:<br>
 The splice-machine default connection configuration is defined in
 tiger\frt-service\src\main\resources\config\application.properties.
 You need to rebuild and redeploy the application if you change the configuration.
+
+### Apache Derby Database Configuration
+<br>Embedded Mode</br>
+1. Specify -Dfrt.persist.store.derby=true
+</b>
+2. Enable settings in JPA persistence unit descriptor persistence.xml
+<property name="javax.persistence.jdbc.driver" value="org.apache.derby.jdbc.EmbeddedDriver">
+<property name="javax.persistence.jdbc.url" value="jdbc:derby:D:\APACHE\db-derby-10.14.2.0-bin\bin\TIGER_DB">
+3. Start Apache tomcat with -Dfrt.persist.store.derby=true<br>
+   set CATALINA_OPTS="-Dfrt.persist.store.derby=true"<br>
+This will set java system property frt.persist.store.derby=true, FRT mapper logic will check this property to process Clob attributes (splice machine JDBC insert Clob issue)<br>
+
+2.Network Mode
+
+
