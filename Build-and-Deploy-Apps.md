@@ -59,16 +59,16 @@ tiger\frt-service\src\main\resources\config\application.properties.
 You need to rebuild and redeploy the application if you change the configuration.
 
 ### Apache Derby Database Configuration
-<br>Embedded Mode</br>
-1. Specify -Dfrt.persist.store.derby=true
-</b>
+Embedded Mode<br>
+1. Specify -Dfrt.persist.store.derby=true<br>
 2. Enable settings in JPA persistence unit descriptor persistence.xml
-<property name="javax.persistence.jdbc.driver" value="org.apache.derby.jdbc.EmbeddedDriver">
-<property name="javax.persistence.jdbc.url" value="jdbc:derby:D:\APACHE\db-derby-10.14.2.0-bin\bin\TIGER_DB">
+   <property name="javax.persistence.jdbc.driver" value="org.apache.derby.jdbc.EmbeddedDriver">
+   <property name="javax.persistence.jdbc.url" value="jdbc:derby:D:\APACHE\db-derby-10.14.2.0-bin\bin\TIGER_DB">
 3. Start Apache tomcat with -Dfrt.persist.store.derby=true<br>
    set CATALINA_OPTS="-Dfrt.persist.store.derby=true"<br>
-This will set java system property frt.persist.store.derby=true, FRT mapper logic will check this property to process Clob attributes (splice machine JDBC insert Clob issue)<br>
+   This will set java system property frt.persist.store.derby=true, FRT mapper logic will check this property to process Clob attributes (splice machine JDBC insert Clob issue)<br>
 
-2.Network Mode
+<b>Network ModeB</b><br>
+
 
 
