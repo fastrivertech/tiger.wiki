@@ -54,3 +54,12 @@ EclipseLink/JPA supports multiple JoinColumns but does not support filter or con
 ### 4. Map Hapi Resource to/from Jpa Entity 
 Need to find an efficient and good way to map Hapi resource to jpa entity, e.g., hapi.patient to/from frt.patient. 
 
+### 5. Returned Element Extension Format  Not Expected 
+"_birthDate": {
+"extension": [
+  {
+"url": "http://hl7.org/fhir/StructureDefinition/patient-birthTime",
+**"valueString": "DateTimeType[2017-05-09T17:11:00+01:00]"**
+**}**
+],
+},
