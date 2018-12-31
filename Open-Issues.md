@@ -48,3 +48,9 @@ Request #3447 JDBC insert CLOB **
 
 Before Splice Machine provide a patch for the issue, a work around would be using derby as JPA persist store for developing and testing code that involve Clob persistence.
 
+### 3. EclipseLink/JPA JoinColumn or JoinTable with Filter 
+EclipseLink/JPA supports multiple JoinColumns but does not support filter or condition.
+
+### 4. Map Hapi Resource to/from Jpa Entity 
+Need to find an efficient and good way to map Hapi resource to jpa entity, e.g., hapi.patient to/from frt.patient. 
+
