@@ -59,7 +59,7 @@ Need to find an efficient and good way to map Hapi resource to jpa entity, e.g.,
 "extension": [
   {
 "url": "http://hl7.org/fhir/StructureDefinition/patient-birthTime",
-**"valueString": "DateTimeType[2017-05-09T17:11:00+01:00]"**
+**"valueString": "2017-05-09T17:11:00+01:00"**
 **}**
 ],
 },
