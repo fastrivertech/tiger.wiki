@@ -38,7 +38,7 @@ This is the project Agile plan page.
 &emsp;&emsp;&emsp;&emsp;&diams; Story14: Transaction manager
 &emsp;&emsp;&emsp;&emsp;&diams; Story15: Framework for serializing and deserializing complex data types -> Jim Fu (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story16: Framework for supporting collection/array data types -> Jim Fu (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story17: JSON parser for any FHIR complex data types, or any non-domain messages based on HAPI parser -> Jim Fu (in progress)
+&emsp;&emsp;&emsp;&emsp;&diams; Story17: JSON parser for any FHIR complex data types, or any non-domain messages based on HAPI parser -> Jim Fu (done)
 * Sprint5: Support resource, system resource and domain resource tables (<b>by 01/15</b>)  
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read resource table -> Jim Fu
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read system resource table -> Jim FU
