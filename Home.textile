@@ -28,7 +28,8 @@ https://www.hl7.org/fhir/patient.html 8.1.2.1 Terminolgy Bindings
                                       8.1.9 Merging Records
                                       8.1.10 Patient Matching using an MPI
                                       8.1.11 Veterinary Care
-                                      8.1.12 Search Parameters    
+                                      8.1.12 Search Parameters
+  
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: ReadResourceOperation FHIR compliance 
 https://www.hl7.org/fhir/http.html#read  3.1.0.2 read 
 
