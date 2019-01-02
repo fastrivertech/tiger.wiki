@@ -55,15 +55,19 @@ This is the project Agile plan page.
 http://wiki.hl7.org/index.php?title=201901_Patient_Track
 http://wiki.hl7.org/index.php?title=201901_FHIR_Storage_and_Analytics
 
-<b>Epic4: FHIR Stream Flow</b> (<b>by 01/31 for demo version</b>)
-* TBD<br>
+<b>Epic4: FHIR Stream Flow</b> (<b>by 01/15 for demo version</b>)
+&emsp;&emsp;&emsp;&emsp;&diams; Story1: Setup a Kafka locally and document it
+&emsp;&emsp;&emsp;&emsp;&diams; Story2: Create a script of creating, cleaning and dropping FhirTopic
+&emsp;&emsp;&emsp;&emsp;&diams; Story3: Fhir Rest -> FhirTopic -> Fhir DR Service 
 
 <b>Epic5: UI and Monitoring</b> (<b>by 02/15 for demo version</b>)
-* TBD<br>
+&emsp;&emsp;&emsp;&emsp;&diams; Story1: Dashboard from FhirTopic
 
 <b>Epic6: Data Lake Service</b> (<b>by 02/28 for demo version</b>)
-* TBD<br>
-
+&emsp;&emsp;&emsp;&emsp;&diams; Story1: Setup HDFS 
+&emsp;&emsp;&emsp;&emsp;&diams; Story2: Create a script for creating/initilaizing/cleaning/dropping Fhir HDFS data structure 
+&emsp;&emsp;&emsp;&emsp;&diams; Story3: Fhir Rest -> FhirTopic -> Fhir DL Service
+ 
 <b>Epic7: Analytics API</b>
 * TBD<br>
 
