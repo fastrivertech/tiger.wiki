@@ -16,11 +16,11 @@ This is the project Agile plan page.
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Install and setup Splice Machine community edition
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Create the fhir schema 
 * Sprint2: Basic framework of patient resource End2End  (status: done) <br>
-* Sprint3: Read and create operation FHIR compliance -> Owner: Jim Fu
+* Sprint3: Read and create operation FHIR compliance -> Owner: Jim Fu ETA 01/31
 https://www.hl7.org/fhir/patient.html 8.1.2.1 Terminolgy Bindings
                                       8.1.2.2 Constraints
                                       8.1.3 Patient ids and Patient Resource ids
-                                      8.1.4 Linkinh Patients
+                                      8.1.4 Linked Patients
                                       8.1.5 Patient vs. Person vs Patient.Link vs Linkage
                                       8.1.6 Patient.contact vs RelatedPerson  
                                       8.1.7 Patient Gender and Sex
@@ -72,7 +72,7 @@ https://www.hl7.org/fhir/http.html#create 3.1.0.8 create
 http://wiki.hl7.org/index.php?title=201901_Patient_Track
 http://wiki.hl7.org/index.php?title=201901_FHIR_Storage_and_Analytics
 
-<b>Epic4: FHIR Stream Flow</b> (<b>by 01/15 for demo version</b>) -> Owner: Charles Ye
+<b>Epic4: FHIR Stream Flow</b> (<b>by 01/15 for demo version</b>) -> Owner: Charles Ye, ETA  01/15
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Setup a Kafka locally and document it
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Create a script of creating, cleaning and dropping FhirTopic
 &emsp;&emsp;&emsp;&emsp;&diams; Story3: Fhir Rest -> FhirTopic -> Fhir DR Service 
@@ -81,7 +81,7 @@ http://wiki.hl7.org/index.php?title=201901_FHIR_Storage_and_Analytics
 <b>Epic5: UI and Monitoring</b> (<b>by 02/15 for demo version</b>) -> Owner: Jim Fu
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Dashboard from FhirTopic
 
-<b>Epic6: Data Lake Service</b> (<b>by 02/28 for demo version</b>) -> Owner: Charles Ye
+<b>Epic6: Data Lake Service</b> (<b>by 02/28 for demo version</b>) -> Owner: Charles Ye ETA 01/31
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Setup HDFS  
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Create a script for creating/initilaizing/cleaning/dropping Fhir HDFS data structure 
 &emsp;&emsp;&emsp;&emsp;&diams; Story3: Fhir Rest -> FhirTopic -> Fhir DL Service
