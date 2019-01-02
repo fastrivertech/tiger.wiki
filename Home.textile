@@ -62,7 +62,7 @@ https://www.hl7.org/fhir/http.html#create 3.1.0.8 create
 &emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read domain resource table -> Jim Fu
 * Sprint6: Support extensions of resource and element (<b>by 01/06</b>)
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Extend patient resource and patient elements -> Owner: Charles Ye (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story2:  Extend child objects and child object elements -> Owner: Charles Ye (in progress)
+&emsp;&emsp;&emsp;&emsp;&diams; Story2:  Extend child objects and child object elements -> Owner: Charles Ye (<b>in progress</br>)
 * Sprint7: Setup Splice Machine Enterprise Edition (<b>status: in progress</b>) -> Owner: Charles Ye
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Install and setup Splice Machine Enterprise Edition
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Create the fhir schema 
