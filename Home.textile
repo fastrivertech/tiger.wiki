@@ -63,7 +63,7 @@ https://www.hl7.org/fhir/http.html#create 3.1.0.8 create
 * Sprint6: Support extensions of resource and element (<b>by 01/06</b>)
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Extend patient resource and patient elements -> Owner: Charles Ye (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Extend child objects and child object elements -> Owner: Charles Ye (in progress)
-* Sprint7: Setup Splice Machine Enterprise Edition (status: in progress) -> Owner: Charles Ye
+* Sprint7: Setup Splice Machine Enterprise Edition (<b>status: in progress</b>) -> Owner: Charles Ye
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Install and setup Splice Machine Enterprise Edition
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Create the fhir schema 
 
@@ -72,7 +72,7 @@ https://www.hl7.org/fhir/http.html#create 3.1.0.8 create
 http://wiki.hl7.org/index.php?title=201901_Patient_Track
 http://wiki.hl7.org/index.php?title=201901_FHIR_Storage_and_Analytics
 
-<b>Epic4: FHIR Stream Flow</b> (<b>by 01/15 for demo version</b>) -> Owner: Charles Ye, ETA  01/15
+<b>Epic4: FHIR Stream Flow</b> (<b>by 01/15 for demo version</b>) -> Owner: Charles Ye
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Setup a Kafka locally and document it
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Create a script of creating, cleaning and dropping FhirTopic
 &emsp;&emsp;&emsp;&emsp;&diams; Story3: Fhir Rest -> FhirTopic -> Fhir DR Service 
@@ -81,7 +81,7 @@ http://wiki.hl7.org/index.php?title=201901_FHIR_Storage_and_Analytics
 <b>Epic5: UI and Monitoring</b> (<b>by 02/15 for demo version</b>) -> Owner: Jim Fu
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Dashboard from FhirTopic
 
-<b>Epic6: Data Lake Service</b> (<b>by 02/28 for demo version</b>) -> Owner: Charles Ye ETA 01/31
+<b>Epic6: Data Lake Service</b> (<b>by 02/28 for demo version</b>) -> Owner: Charles Ye
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Setup HDFS  
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Create a script for creating/initilaizing/cleaning/dropping Fhir HDFS data structure 
 &emsp;&emsp;&emsp;&emsp;&diams; Story3: Fhir Rest -> FhirTopic -> Fhir DL Service
