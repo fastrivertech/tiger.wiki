@@ -75,8 +75,8 @@ http://wiki.hl7.org/index.php?title=201901_FHIR_Storage_and_Analytics
 <b>Epic4: FHIR Stream Flow</b> (<b>by 01/15 for demo version</b>) -> Owner: Charles Ye
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Setup a Kafka locally and document it (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Create a script of creating, cleaning and dropping FhirTopic (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story3: Fhir Rest -> FhirTopic -> Fhir DR Service 
-&emsp;&emsp;&emsp;&emsp;&diams; Story4: Setup upstream application to feed stream messages 
+&emsp;&emsp;&emsp;&emsp;&diams; Story3: Fhir Rest -> FhirTopic -> Fhir DR Service (in progress)
+&emsp;&emsp;&emsp;&emsp;&diams; Story4: Setup upstream application to feed stream messages (in progress)
 
 <b>Epic5: UI and Monitoring</b> (<b>by 02/15 for demo version</b>) -> Owner: Jim Fu
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Dashboard from FhirTopic
