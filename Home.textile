@@ -36,7 +36,7 @@ https://www.hl7.org/fhir/http.html#read  3.1.0.2 read
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: CreateResourceOpertaion FHIR compliance
 https://www.hl7.org/fhir/http.html#create 3.1.0.8 create
 
-* Sprint4: Support all elements of Patient Resource with array and object serialization and deserialization (<b>by 12/31, status: in progress</b>)
+* Sprint4: Support all elements of Patient Resource with array and object serialization and deserialization (<b>by 12/31, status: DONE</b>)
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read flat attributes -> Owner: Jim Fu (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read patient_identifier -> Owner: Jim Fu [[ETAs|Spring4 Tasks ETAs: Jim Fu]] (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read patient_humanname -> Jim Fu (done)
@@ -60,6 +60,7 @@ https://www.hl7.org/fhir/http.html#create 3.1.0.8 create
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read resource table -> Jim Fu (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read system resource table
 &emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read domain resource table -> Jim Fu (done)
+&emsp;&emsp;&emsp;&emsp;&diams; Story4: Investigate HAPI parser for Open Issue 6 -> Jim Fu (in progress)
 * Sprint6: Support extensions of resource and element (<b>by 01/06</b>)
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Extend patient resource and patient elements -> Owner: Charles Ye (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Extend child objects and child object elements -> Owner: Charles Ye (<b>in progress</br>)
