@@ -46,7 +46,7 @@ Request Details
 Request #3447 JDBC insert CLOB **
 </b>
 
-Before Splice Machine provide a patch for the issue, a work around would be using derby as JPA persist store for developing and testing code that involve Clob persistence.
+WORK AROUND: Before Splice Machine provide a patch for the issue, a work around would be using derby as JPA persist store for developing and testing code that involve Clob persistence.
 
 ### 3. EclipseLink/JPA JoinColumn or JoinTable with Filter 
 EclipseLink/JPA supports multiple JoinColumns but does not support filter or condition.
@@ -69,3 +69,5 @@ Need to find an efficient and good way to map Hapi resource to jpa entity, e.g.,
 String jp = this.parser.encodeResourceToString(hapiPatient);
 
 In the above code, hapiPatient.getContained() return a list of Resource, however, the string resulted from encodeResourceToString(...) does not have "contained" : [.....], not sure if it is a HAPI parser bug or it has to do with the patient resource instance (e.g. if no reference into those contained resources then they will be trimmed?). 
+
+RESOLVED: It's a feature, orphan removal: when deserialize a HAPI POJO to json, if the containing resource does not reference a contained resource then the contained resource will not participate in the deserialization.
