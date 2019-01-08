@@ -63,3 +63,9 @@ Need to find an efficient and good way to map Hapi resource to jpa entity, e.g.,
 **}**
 ],
 },
+
+### 6. HAPI parser does not deserialize contained resources, Need to investigate:
+// HAPI bug? jp below missing DomainResource.contained
+String jp = this.parser.encodeResourceToString(hapiPatient);
+
+In the above code, hapiPatient.getContained() return a list of Resource, however, the string resulted from encodeResourceToString(...) does not have "contained" : [.....], not sure if it is a HAPI parser bug or it has to do with the patient resource instance (e.g. if no reference into those contained resources then they will be trimmed?). 
