@@ -57,9 +57,9 @@ https://www.hl7.org/fhir/http.html#create 3.1.0.8 create
 &emsp;&emsp;&emsp;&emsp;&diams; Story16: Framework for supporting collection/array data types -> Jim Fu (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story17: JSON parser for any FHIR complex data types, or any non-domain messages based on HAPI parser -> Jim Fu (done)
 * Sprint5: Support resource, system resource and domain resource tables (<b>by 01/09</b>)  
-&emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read resource table -> Jim Fu (in progress)
+&emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read resource table -> Jim Fu (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read system resource table
-&emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read domain resource table -> Jim Fu (in progress)
+&emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read domain resource table -> Jim Fu (done)
 * Sprint6: Support extensions of resource and element (<b>by 01/06</b>)
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Extend patient resource and patient elements -> Owner: Charles Ye (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Extend child objects and child object elements -> Owner: Charles Ye (<b>in progress</br>)
