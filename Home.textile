@@ -60,7 +60,7 @@ https://www.hl7.org/fhir/http.html#create 3.1.0.8 create
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read resource table -> Jim Fu (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read system resource table
 &emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read domain resource table -> Jim Fu (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story4: Investigate HAPI parser for Open Issue 6 -> Jim Fu (in progress)
+&emsp;&emsp;&emsp;&emsp;&diams; Story4: Investigate HAPI parser for Open Issue 6 -> Jim Fu (done)
 * Sprint6: Support extensions of resource and element (<b>by 01/06</b>)
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Extend patient resource and patient elements -> Owner: Charles Ye (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Extend child objects and child object elements -> Owner: Charles Ye (<b>in progress</br>)
