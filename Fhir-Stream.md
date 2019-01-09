@@ -6,8 +6,19 @@
 
 ### Start and Stop Kafka Broker
 * tiger\frt-stream\scripts\start.bat
-* tiger\frt-stream\scripts\stop
+* tiger\frt-stream\scripts\stop.bat
 
+### Create FhirTopic
+* tiger\frt-stream\scripts\create-topic.bat
 
+### Delete FhirTopic
+* Stop Kafka Broker
+* Manually delete C:\tmp\kafka-logs and C:\tmp\zookeeper
+* Restart Kafka Broker
+
+### Enable Fhir Stream
+* Set frt.stream.enable=true in tiger\frt-stream\src\main\resources\config\frt_stream.properties
+* Rebuild the application
+* Redeploy the application
 
 
