@@ -71,3 +71,7 @@ String jp = this.parser.encodeResourceToString(hapiPatient);
 In the above code, hapiPatient.getContained() return a list of Resource, however, the string resulted from encodeResourceToString(...) does not have "contained" : [.....], not sure if it is a HAPI parser bug or it has to do with the patient resource instance (e.g. if no reference into those contained resources then they will be trimmed?). 
 
 RESOLVED: It's a feature, orphan removal: when deserialize a HAPI POJO to json, if the containing resource does not reference a contained resource then the contained resource will not participate in the deserialization.
+
+### 7. domain resource extension
+Need to move patient extension to domain resource extension in logical level, in physical level still using PATIENT_EXTENSION instead of DOMAIN_ExTENSION
+
