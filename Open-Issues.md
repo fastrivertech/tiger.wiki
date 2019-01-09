@@ -76,6 +76,8 @@ RESOLVED: It's a feature, orphan removal: when deserialize a HAPI POJO to json, 
 Need to move patient extension to domain resource extension in logical level, in physical level still using PATIENT_EXTENSION instead of DOMAIN_ExTENSION
 
 ### 8. EclipseLink does not support joining on two primary keys for inheritance association
-Instead,  use a foreign key of superclass for the primary key of subclass; Also, it needs a DTYPE(customizable) column in superclass table. DTYPE shall be removed.
+Instead,  use a foreign key of superclass for the primary key of subclass; 
+Also, it needs a DTYPE(customizable) column in superclass table. DTYPE shall be removed.
+SEQ Generator in the subclass will cause Resource insert does not accept NULL error.
 
 
