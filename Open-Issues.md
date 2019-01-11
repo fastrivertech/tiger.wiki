@@ -54,7 +54,8 @@ EclipseLink/JPA supports multiple JoinColumns but does not support filter or con
 
 ### 4. Map Hapi Resource to/from Jpa Entity 
 Need to find an efficient and good way to map Hapi resource to jpa entity, e.g., hapi.patient to/from frt.patient. 
-RESOLVED TO BE MEASURED FOR PERFORMANCE:
+
+RESOLVED (TO BE MEASURED FOR PERFORMANCE):
 
 In BaseMapper added below methods:
 
