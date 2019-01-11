@@ -55,9 +55,11 @@ EclipseLink/JPA supports multiple JoinColumns but does not support filter or con
 ### 4. Map Hapi Resource to/from Jpa Entity 
 Need to find an efficient and good way to map Hapi resource to jpa entity, e.g., hapi.patient to/from frt.patient. 
 RESOLVED TO BE MEASURED FOR PERFORMANCE:
+
 In BaseMapper added below methods:
-public <T extends org.hl7.fhir.dstu3.model.Type> T parseComplexType(Class<T> type, String message)
-public <T extends org.hl7.fhir.dstu3.model.Type> List<T> parseComplexTypeArray(Class<T> type, String message) {
+
+* public <T extends org.hl7.fhir.dstu3.model.Type> T parseComplexType(Class<T> type, String message)
+* public <T extends org.hl7.fhir.dstu3.model.Type> List<T> parseComplexTypeArray(Class<T> type, String message) {
 
 ### 5. Returned Element Extension Format  Not Expected 
 "_birthDate": {
