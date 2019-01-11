@@ -44,6 +44,8 @@
 1. Drop frt-fhir-rest.war to C:\apache-tomcat-9.0.12\webapps
 
 ### Smoke Test
+## Manual:
+
 1. Install a free HTTP client<br>
 2. Create a patient resource<br>
    Content-Type: application/json<br>
@@ -52,6 +54,14 @@
    Body: tiger\frt-fhir\fhir-rest\src\test\data\general-patient-example.json<br>
 3. Retrieve the newly created patient resource<br>
    GET http://localhost:8080/frt-fhir-rest/1.0/Patient/10000<br>
+
+## Auto End to End Test:
+
+1. Go to FRT TIGER check out root: e.g. C:\FHIR_TIGER\tiger
+2. run env.bat
+3. make sure tomcat and derby are both shutdown (because end to end test will use default service port 8080 for tomcat and 1527 for derby)
+4. run: mvn test -DfailIfNoTests=false -Dmaven.test.failure.ignore=true -Dtest=com.frt.fhir.rest.end2end.FHIRResourceClientTest
+5. Wait test to finish - takes minutes due to instrumented test delays for db server and tomcat server ready.
 
 ### Database Connection Configuration
 The splice-machine default connection configuration is defined in
