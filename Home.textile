@@ -31,10 +31,10 @@ https://www.hl7.org/fhir/patient.html 8.1.2.1 Terminolgy Bindings
                                       8.1.12 Search Parameters
 
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: FHIR Resource Search impl design and prototyping (in progress) ETA 01/18
-&emsp;&emsp;&emsp;&emsp;&diams; Story1: FHIR Resource Search impl complete ETA 01/24
-&emsp;&emsp;&emsp;&emsp;&diams; Story2: ReadResourceOperation FHIR compliance
+&emsp;&emsp;&emsp;&emsp;&diams; Story2: FHIR Resource Search impl complete ETA 01/24
+&emsp;&emsp;&emsp;&emsp;&diams; Story3: ReadResourceOperation FHIR compliance
 https://www.hl7.org/fhir/http.html#read  3.1.0.2 read - ETA 01/25
-&emsp;&emsp;&emsp;&emsp;&diams; Story3: CreateResourceOpertaion FHIR compliance
+&emsp;&emsp;&emsp;&emsp;&diams; Story4: CreateResourceOpertaion FHIR compliance
 https://www.hl7.org/fhir/http.html#create 3.1.0.8 create - ETA 01/30
 
 * Sprint4: Support all elements of Patient Resource with array and object serialization and deserialization (<b>by 12/31, status: DONE</b>)
