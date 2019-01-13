@@ -88,4 +88,9 @@ Instead,  use a foreign key of superclass for the primary key of subclass;
 Also, it needs a DTYPE(customizable) column in superclass table. DTYPE shall be removed.
 SEQ Generator in the subclass will cause Resource insert does not accept NULL error.
 
+### 9. Patient.generalPractitioners (Patient -> PatientReference OneToMany) and Patient.managingOrganization (Patient -> PatientReference OneToOne) when read Patient instance back, the values for generalPractitioners and managingOrganization mixed up (the default query into PATIENT_REFERENCE table does not include PATH field as a filter, hence the entity manager can not distinguish those records with PATH="Patient.generalPractitioner" vs those with PATH="Patient.managingOrganization").
+
+RESOLVED: use eclipselink @Customizer at Patient entity, refer to com.frt.dr.model.base.PTCustomizer for detail.
+BTW: Customizer might be used on PATIENT_EXTENSION for similar reason.
+
 
