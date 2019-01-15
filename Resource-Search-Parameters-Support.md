@@ -26,30 +26,26 @@ FRSS Core Functionalities:
 
 ## System Composition:
 
-* drefref
-  * dhderjhfhrej
-FHIR Artifacts (Meta Data) Required: search_parameters.json / search_parameters.xml / fhir.schema.json.zip
-Packaged as java resource
-Support multiple FHIR versions
-ResourceDictionary: 
-Registry of FRT / HAPI mappers – lookup FRT vs HAPI POJO mappers
-Dictionary of FHIR Search Parameters – JSON load from search_parameters.json
-Provide info that is essential for search parameter validation and search expression generation
-Dictionary of FHIR Resource Structure Definition (xsd, or json descriptors)
-Provide info that is essential for grammar guided resource POJO ↔ JSON marshal/unmarshal
-ResourceDictionaryBuilder
-Load FHIR Artifacts resource structure schema & search parameters definition in their original form, build the corresponding registries in ResourceDictionary for fast lookup
-SearchAndMapExpressionGenerator
-Based on meta data (provisioned through ResourceDictionary), validate search parameters
-Based on meta data (provisioned through ResourceDictionary), generate logical expression to be consumed by SearchAndMapExpressionCustomizer for ORM layer SQL select criteria injection
-SearchAndMapExpressionCustomizer (ORM eclipselink specific)
-Invoke SearchAndMapExpressionGenerator to generate search (or entity map) expression concerning the current resource (e.g. Patient), inject the expression as ORM layer SQL select criteria
-ORM: ECLIPSELINK @Customizer – Provide Search & Map Expression Injection
-Annotate FRT Resource e.g. Patient, Practitioner, Claim, Organization with @Customizer(SearchAndMapExpressionCustomizer.class)
-Hook up each resource with SearchAndMapExpressionCustomizer by annotating its JPA POJO with @Customizer(SearchAndMapExpressionCustomizer.class)
+* FHIR Artifacts (Meta Data) Required: search_parameters.json / search_parameters.xml / fhir.schema.json.zip
+  * Packaged as java resource
+  * Support multiple FHIR versions
+* ResourceDictionary: 
+  * Registry of FRT / HAPI mappers – lookup FRT vs HAPI POJO mappers
+  * Dictionary of FHIR Search Parameters – JSON load from search_parameters.json
+    * Provide info that is essential for search parameter validation and search expression generation
+  * Dictionary of FHIR Resource Structure Definition (xsd, or json descriptors)
+    * Provide info that is essential for grammar guided resource POJO ↔ JSON marshal/unmarshal
+* ResourceDictionaryBuilder
+  * Load FHIR Artifacts resource structure schema & search parameters definition in their original form, build the corresponding registries in ResourceDictionary for fast lookup
+* SearchAndMapExpressionGenerator
+  * Based on meta data (provisioned through ResourceDictionary), validate search parameters
+  * Based on meta data (provisioned through ResourceDictionary), generate logical expression to be consumed by SearchAndMapExpressionCustomizer for ORM layer SQL select criteria injection
+* SearchAndMapExpressionCustomizer (ORM eclipselink specific)
+  * Invoke SearchAndMapExpressionGenerator to generate search (or entity map) expression concerning the current resource (e.g. Patient), inject the expression as ORM layer SQL select criteria
+* ORM: ECLIPSELINK @Customizer – Provide Search & Map Expression Injection
+  * Annotate FRT Resource e.g. Patient, Practitioner, Claim, Organization with @Customizer(SearchAndMapExpressionCustomizer.class)
+  * Hook up each resource with SearchAndMapExpressionCustomizer by annotating its JPA POJO with @Customizer(SearchAndMapExpressionCustomizer.class)
 
 ## Diagram:
-
-
 
 ## Sequence Diagram:
