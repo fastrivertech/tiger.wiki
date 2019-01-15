@@ -47,5 +47,5 @@ FRSS Core Functionalities:
   * Hook up each resource with SearchAndMapExpressionCustomizer by annotating its JPA POJO with @Customizer(SearchAndMapExpressionCustomizer.class)
 
 ## Diagram:
-
+![Fill in login info](images/winscp_configure_login.jpg)
 ## Sequence Diagram:
