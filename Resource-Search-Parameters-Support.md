@@ -26,7 +26,8 @@ FRSS Core Functionalities:
 
 ## System Composition:
 
-
+* drefref
+  * dhderjhfhrej
 FHIR Artifacts (Meta Data) Required: search_parameters.json / search_parameters.xml / fhir.schema.json.zip
 Packaged as java resource
 Support multiple FHIR versions
