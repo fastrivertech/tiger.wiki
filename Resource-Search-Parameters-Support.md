@@ -8,19 +8,19 @@ FRT Resource Search Service (FRSS) provides key functionalities such that resour
 
 FRSS Core Functionalities:
 
-(1) Map of FHIR Search Expression to SQL Search Expression
-(2) Query Expression Injection to ORM EntityManager
-(3) Map of FRT Resources and HAPI Resources
-(4) Map of FRT Resource and FRT FHIR Schema Tables
-(5) FHIR Resource & Message Validation
-(6) FHIR Search Parameters Dictionary
+1. Map of FHIR Search Expression to SQL Search Expression
+2. Query Expression Injection to ORM EntityManager
+3. Map of FRT Resources and HAPI Resources
+4. Map of FRT Resource and FRT FHIR Schema Tables
+5. FHIR Resource & Message Validation
+6. FHIR Search Parameters Dictionary
 
 # Implementation Considerations
 
-(1) Use FHIR artifacts such as xml schema, json schema, descriptors in xml / json etc. (usually tagged with a specific FHIR version, e.g. FHIR v3.2.0, FHIR v4.0.0) to make the service engine FHIR aware, and desirably can adapt to version evolution quickly – with a little or even no code changes.
-(2) Use open format and technologies to avoid reinventing wheels and reduce coding efforts
-(3) Provide alternative meta data loading strategies, e.g. lazy loading resource specific meta data to reduce run time memory foot print 
-(4) Write generic code that fits maximum use cases
+1. Use FHIR artifacts such as xml schema, json schema, descriptors in xml / json etc. (usually tagged with a specific FHIR version, e.g. FHIR v3.2.0, FHIR v4.0.0) to make the service engine FHIR aware, and desirably can adapt to version evolution quickly – with a little or even no code changes.
+2. Use open format and technologies to avoid reinventing wheels and reduce coding efforts
+3. Provide alternative meta data loading strategies, e.g. lazy loading resource specific meta data to reduce run time memory foot print 
+4. Write generic code that fits maximum use cases
 
 # Architecture Outline
 
