@@ -31,7 +31,7 @@ https://www.hl7.org/fhir/patient.html 8.1.2.1 Terminolgy Bindings
                                       8.1.12 Search Parameters
 
 &emsp;&emsp;&emsp;&emsp;&diams; Story0: Resolve Issue9 - Added eclipselink @Customizer to retrieve PATIENT_REFERENCE records with different PATH value correctly (Done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story1: FHIR Resource Search impl design (done) [[design doc|Resource-Search-Parameters-Support]] 
+&emsp;&emsp;&emsp;&emsp;&diams; Story1: FHIR Resource Search impl design (done) [[View Design Doc|Resource-Search-Parameters-Support]] 
 &emsp;&emsp;&emsp;&emsp;&diams; Story1-patient-params-grp1:  ETA 01/18
 Patient.active	
 Patient.address
