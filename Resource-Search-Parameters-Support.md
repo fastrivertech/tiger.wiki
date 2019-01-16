@@ -49,3 +49,4 @@ FRSS Core Functionalities:
 ## Diagram:
 ![System Diagram for FRT Search Parameters Support](images/FRT_SEARCH_SUPPORT_DIAGRAM.jpg)
 ## Sequence Diagram:
+![Sequence Diagram for FRT Search Parameters Support](images/Search_Param_Support_Diagram.jpg)
