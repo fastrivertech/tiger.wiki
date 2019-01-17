@@ -10,6 +10,11 @@
 
 ### Create FhirTopic
 * tiger\frt-stream\scripts\create-topic.bat
+* tiger\frt-stream\scripts\create-discovery-topic.bat
+
+### Start Fhir Discovery
+* tiger\frt-stream\discovery.bat
+* tiger\frt-stream\scripts\read-discovery-metrics.bat
 
 ### Delete FhirTopic
 * Stop Kafka Broker
