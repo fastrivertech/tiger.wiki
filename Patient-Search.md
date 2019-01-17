@@ -1,6 +1,7 @@
 This page describes the incremental support scope of patient search.<br>
 
-Sprint3 supports the following patient search parameters:<br>
+### Sprint3 supports the following patient search parameters:<br>
+
 &emsp;&emsp;&emsp;&emsp;Patient.id<br>
 &emsp;&emsp;&emsp;&emsp;Patient.identifier<br>
 &emsp;&emsp;&emsp;&emsp;Patient.active<br>
@@ -41,7 +42,7 @@ The search patterns are listed below:<br>
  GET [base]/Patient?name.given=Allison&city=irvine<br>
  GET [base]/Patient?name.family=smith&given=stevie,elisha<br>
 
-** References
+### References
 * HAPI Test Server: http://fhirtest.uhn.ca/
 * Epic Test Server: https://open.epic.com/Interface/FHIR
 
