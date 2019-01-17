@@ -31,7 +31,7 @@ Sprint3 supports the following patient search parameters:<br>
  GET [base]/Patient?name.given=eve<br>
  GET [base]/Patient?name.given=Allison&gender=female<br> 
  GET [base]/Patient?name.given=Allison&address.city=irvine<br>
- 
+ GET [base]/Patient?name.family=smith&name.given=stevie,elisha<br>
 
 
 
