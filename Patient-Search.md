@@ -1,7 +1,7 @@
 This page describes the incremental support scope of patient search.
  The sprint3 supports the following patient search parameters:
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Patient.id
-&emsp;&emsp;&emsp;&emsp;Patient.identifier
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Patient.id<br>
+&emsp;&emsp;&emsp;&emsp;Patient.identifier<br>
 &emsp;&emsp;&emsp;&emsp;Patient.active
 &emsp;&emsp;&emsp;&emsp;Patient.address.city
 &emsp;&emsp;&emsp;&emsp;Patient.address.country
