@@ -21,8 +21,17 @@ Sprint3 supports the following patient search parameters:<br>
 * identifier<br>
   GET [base]/Patient?identifier=[base]/patient|2345<br>
 * prefix<br>
+
 * modifier<br>
+  GET [base]/Patient?given:contains=eve<br>
+  GET [base]/Patient?given:exact=Eve<br>
+  onlye support contains or exact<br> 
+
 * string<br>
+ GET [base]/Patient?name.given=eve<br>
+ GET [base]/Patient?name.given=Allison&gender=female<br> 
+ GET [base]/Patient?name.given=Allison&address.city=irvine<br>
+ 
 
 
 
