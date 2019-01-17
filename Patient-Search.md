@@ -28,6 +28,12 @@ The search patterns are listed below:<br>
 * identifier search <br>
   GET [base]/Patient?identifier=[base]/patient|2345<br>
 
+* string search <br>
+ GET [base]/Patient?given=eve<br>
+ GET [base]/Patient?given=Allison&gender=female<br> 
+ GET [base]/Patient?given=Allison&city=irvine<br>
+ GET [base]/Patient?family=smith&given=stevie,elisha<br>
+
 * prefix search <br>
   GET [base]/Patient?birthDate=gt2010-10-01<br>
   only support gt<br>
@@ -36,12 +42,6 @@ The search patterns are listed below:<br>
   GET [base]/Patient?given:contains=eve<br>
   GET [base]/Patient?given:exact=Eve<br>
   onlye support contains or exact<br> 
-
-* string search <br>
- GET [base]/Patient?given=eve<br>
- GET [base]/Patient?given=Allison&gender=female<br> 
- GET [base]/Patient?given=Allison&city=irvine<br>
- GET [base]/Patient?family=smith&given=stevie,elisha<br>
 
 ### References
 * HAPI Test Server: http://fhirtest.uhn.ca/
