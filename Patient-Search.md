@@ -16,6 +16,7 @@ This page describes the incremental support scope of patient search.<br>
 &emsp;&emsp;&emsp;&emsp;Patient.name.given<br>
 &emsp;&emsp;&emsp;&emsp;Patient.gender<br>
 &emsp;&emsp;&emsp;&emsp;Patient.telecom.value<br>
+&emsp;&emsp;&emsp;&emsp;Patient.link TBD<br>
 
 The search patterns are listed below:<br>
 * id (done)<br>
@@ -37,10 +38,10 @@ The search patterns are listed below:<br>
   onlye support contains or exact<br> 
 
 * string<br>
- GET [base]/Patient?name.given=eve<br>
- GET [base]/Patient?name.given=Allison&gender=female<br> 
- GET [base]/Patient?name.given=Allison&city=irvine<br>
- GET [base]/Patient?name.family=smith&given=stevie,elisha<br>
+ GET [base]/Patient?given=eve<br>
+ GET [base]/Patient?given=Allison&gender=female<br> 
+ GET [base]/Patient?given=Allison&city=irvine<br>
+ GET [base]/Patient?family=smith&given=stevie,elisha<br>
 
 ### References
 * HAPI Test Server: http://fhirtest.uhn.ca/
