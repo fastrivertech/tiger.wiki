@@ -29,7 +29,7 @@ This is the project Agile plan page.
 &emsp;&emsp;&emsp;&emsp;8.1.9 Merging Records
 &emsp;&emsp;&emsp;&emsp;8.1.10 Patient Matching using an MPI
 &emsp;&emsp;&emsp;&emsp;8.1.11 Veterinary Care
-&emsp;&emsp;&emsp;&emsp;8.1.12 Search Parameters [Requirement|Patient Search]
+&emsp;&emsp;&emsp;&emsp;8.1.12 Search Parameters [[Requirement|Patient Search]]
 
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Resolve Issue9 - Added eclipselink @Customizer to retrieve PATIENT_REFERENCE records with different PATH value correctly (Done)
 
