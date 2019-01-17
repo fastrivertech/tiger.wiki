@@ -85,12 +85,13 @@ https://www.hl7.org/fhir/http.html#create 3.1.0.8 create - ETA 01/30
 http://wiki.hl7.org/index.php?title=201901_Patient_Track
 http://wiki.hl7.org/index.php?title=201901_FHIR_Storage_and_Analytics
 <br>
-<b>Epic4: FHIR Stream Flow</b> (<b>by 01/15 for demo version</b>) -> Owner: Charles Ye
+<b>Epic4: FHIR Stream Flow</b> (<b>by 01/15 for demo version</b>) -> Owner: Charles Ye (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Setup a Kafka locally and document it (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: Create a script of creating, cleaning and dropping FhirTopic (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story3: Fhir Rest -> FhirTopic -> Fhir DR Service (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story4: Setup upstream application to feed stream messages (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story5: stream moinitoring processor (in progress)
+&emsp;&emsp;&emsp;&emsp;&diams; Story5: Setup stream moinitoring manager (done)
+&emsp;&emsp;&emsp;&emsp;&diams; Story6: Create a Fhir stream discovery application (done)
 <br>
 <b>Epic5: UI and Monitoring</b> (<b>by 02/15 for demo version</b>) -> Owner: Jim Fu
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Dashboard from FhirTopic
