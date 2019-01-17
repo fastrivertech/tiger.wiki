@@ -41,6 +41,10 @@ The search patterns are listed below:<br>
  GET [base]/Patient?name.given=Allison&city=irvine<br>
  GET [base]/Patient?name.family=smith&given=stevie,elisha<br>
 
+** References
+* HAPI Test Server: http://fhirtest.uhn.ca/
+* Epic Test Server: https://open.epic.com/Interface/FHIR
+
 
 
 
