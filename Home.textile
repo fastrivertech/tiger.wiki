@@ -44,7 +44,6 @@ https://www.hl7.org/fhir/http.html#read  3.1.0.2 read - ETA 01/25
 
 &emsp;&emsp;&emsp;&emsp;&diams; Story6: CreateResourceOpertaion FHIR compliance
 https://www.hl7.org/fhir/http.html#create 3.1.0.8 create - ETA 01/30
-
 <br>
 * Sprint4: Support all elements of Patient Resource with array and object serialization and deserialization (<b>by 12/31, status: DONE</b>)
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read flat attributes -> Owner: Jim Fu (done)
