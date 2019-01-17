@@ -19,25 +19,25 @@ This page describes the incremental support scope of patient search.<br>
 &emsp;&emsp;&emsp;&emsp;Patient.link TBD<br>
 
 The search patterns are listed below:<br>
-* id (done)<br>
+* id searh (done)<br>
   GET [base]/Patient/id<br>
 
-* _id<br>
+* _id search <br>
  GET [base]/Patient?_id=1234<br>
 
-* identifier<br>
+* identifier search <br>
   GET [base]/Patient?identifier=[base]/patient|2345<br>
 
-* prefix<br>
+* prefix search <br>
   GET [base]/Patient?birthDate=gt2010-10-01<br>
   only support gt<br>
 
-* modifier<br>
+* modifier search <br>
   GET [base]/Patient?given:contains=eve<br>
   GET [base]/Patient?given:exact=Eve<br>
   onlye support contains or exact<br> 
 
-* string<br>
+* string search <br>
  GET [base]/Patient?given=eve<br>
  GET [base]/Patient?given=Allison&gender=female<br> 
  GET [base]/Patient?given=Allison&city=irvine<br>
