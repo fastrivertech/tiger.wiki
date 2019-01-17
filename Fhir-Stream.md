@@ -8,7 +8,7 @@
 * tiger\frt-stream\scripts\start.bat
 * tiger\frt-stream\scripts\stop.bat
 
-### Create FhirTopic
+### Create FhirTopic and FhirDiscoveryTopic
 * tiger\frt-stream\scripts\create-topic.bat
 * tiger\frt-stream\scripts\create-discovery-topic.bat
 
@@ -16,7 +16,7 @@
 * tiger\frt-stream\discovery.bat
 * tiger\frt-stream\scripts\read-discovery-metrics.bat
 
-### Delete FhirTopic
+### Delete FhirTopic and FhirDiscoveryTopic
 * Stop Kafka Broker
 * Manually delete C:\tmp\kafka-logs and C:\tmp\zookeeper
 * Restart Kafka Broker
