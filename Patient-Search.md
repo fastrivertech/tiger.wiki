@@ -1,0 +1,1 @@
+This page describes the support scope of patient search
