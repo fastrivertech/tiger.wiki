@@ -26,4 +26,7 @@
 * Rebuild the application
 * Redeploy the application
 
+### Setup Yahoo Kafka Manager 1.3.3.22
+    https://github.com/yahoo/kafka-manager
+    Refer to README.txt for detail
 
