@@ -24,8 +24,8 @@ Sprint3 supports the following patient search parameters:<br>
   GET [base]/Patient?identifier=[base]/patient|2345<br>
 
 * prefix<br>
-  GET [base]/Patient?birthDate=gt2010-10-01
-  only support gt
+  GET [base]/Patient?birthDate=gt2010-10-01<br>
+  only support gt<br>
 
 * modifier<br>
   GET [base]/Patient?given:contains=eve<br>
