@@ -17,7 +17,8 @@ This is the project Agile plan page.
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Create the fhir schema 
 * Sprint2: Basic framework of patient resource End2End  (status: done) <br>
 * Sprint3: Read and create operation FHIR compliance -> Owner: Jim Fu ETA 01/31
-https://www.hl7.org/fhir/patient.html 8.1.2.1 Terminolgy Bindings
+https://www.hl7.org/fhir/patient.html 
+                                      8.1.2.1 Terminolgy Bindings
                                       8.1.2.2 Constraints
                                       8.1.3 Patient ids and Patient Resource ids
                                       8.1.4 Linked Patients
