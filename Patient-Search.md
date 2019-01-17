@@ -14,5 +14,5 @@ Sprint3 supports the following patient search parameters:<br>
 &emsp;&emsp;&emsp;&emsp;Patient.gender<br>
 &emsp;&emsp;&emsp;&emsp;Patient.telecom.value<br>
 
-* id
+* id<br>
   GET [base]/Patient/id
