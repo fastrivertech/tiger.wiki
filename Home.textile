@@ -17,19 +17,19 @@ This is the project Agile plan page.
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Create the fhir schema 
 * Sprint2: Basic framework of patient resource End2End  (status: done) <br>
 * Sprint3: Read and create operation FHIR compliance -> Owner: Jim Fu ETA 01/31
-https://www.hl7.org/fhir/patient.html 
-                                      8.1.2.1 Terminolgy Bindings
-                                      8.1.2.2 Constraints
-                                      8.1.3 Patient ids and Patient Resource ids
-                                      8.1.4 Linked Patients
-                                      8.1.5 Patient vs. Person vs Patient.Link vs Linkage
-                                      8.1.6 Patient.contact vs RelatedPerson  
-                                      8.1.7 Patient Gender and Sex
-                                      8.1.8 Mother and Newborn Relationships
-                                      8.1.9 Merging Records
-                                      8.1.10 Patient Matching using an MPI
-                                      8.1.11 Veterinary Care
-                                      8.1.12 Search Parameters
+&emsp;&emsp;&emsp;&emsp;https://www.hl7.org/fhir/patient.html 
+&emsp;&emsp;&emsp;&emsp;8.1.2.1 Terminology Bindings
+&emsp;&emsp;&emsp;&emsp;8.1.2.2 Constraints
+&emsp;&emsp;&emsp;&emsp;8.1.3 Patient ids and Patient Resource ids
+&emsp;&emsp;&emsp;&emsp;8.1.4 Linked Patients
+&emsp;&emsp;&emsp;&emsp;8.1.5 Patient vs. Person vs Patient.Link vs Linkage
+&emsp;&emsp;&emsp;&emsp;8.1.6 Patient.contact vs RelatedPerson  
+&emsp;&emsp;&emsp;&emsp;8.1.7 Patient Gender and Sex
+&emsp;&emsp;&emsp;&emsp;8.1.8 Mother and Newborn Relationships
+&emsp;&emsp;&emsp;&emsp;8.1.9 Merging Records
+&emsp;&emsp;&emsp;&emsp;8.1.10 Patient Matching using an MPI
+&emsp;&emsp;&emsp;&emsp;8.1.11 Veterinary Care
+&emsp;&emsp;&emsp;&emsp;8.1.12 Search Parameters
 
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Resolve Issue9 - Added eclipselink @Customizer to retrieve PATIENT_REFERENCE records with different PATH value correctly (Done)
 
