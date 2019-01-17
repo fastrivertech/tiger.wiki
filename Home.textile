@@ -31,35 +31,17 @@ https://www.hl7.org/fhir/patient.html
                                       8.1.11 Veterinary Care
                                       8.1.12 Search Parameters
 
-&emsp;&emsp;&emsp;&emsp;&diams; Story0: Resolve Issue9 - Added eclipselink @Customizer to retrieve PATIENT_REFERENCE records with different PATH value correctly (Done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story1: FHIR Resource Search impl design (done) [[View Design Doc|Resource-Search-Parameters-Support]] 
-&emsp;&emsp;&emsp;&emsp;&diams; Story1-patient-params-grp1:  ETA 01/18
-Patient.active	
-Patient.address
-Patient.address.city
-Patient.address.country
-Patient.address.postalCode
-Patient.address.state
-Patient.address.use
-&emsp;&emsp;&emsp;&emsp;&diams; Story1-patient-params-grp2: ETA 01/20
-Patient.birthDate
-Patient.deceased
-Patient.telecom.where(system='email')
-Patient.name.family
-Patient.gender
-&emsp;&emsp;&emsp;&emsp;&diams; Story1-patient-params-grp3: ETA 01/23
-Patient.generalPractitioner
-Patient.name.given
-Patient.identifier	
-Patient.communication.language	
-Patient.link.other
-Patient.name	
-Patient.managingOrganization
-Patient.telecom.where(system='phone')
-Patient.telecom
-&emsp;&emsp;&emsp;&emsp;&diams; Story2: FHIR Resource Search impl complete ETA 01/24
-&emsp;&emsp;&emsp;&emsp;&diams; Story3: ReadResourceOperation FHIR compliance
+&emsp;&emsp;&emsp;&emsp;&diams; Story1: Resolve Issue9 - Added eclipselink @Customizer to retrieve PATIENT_REFERENCE records with different PATH value correctly (Done)
+
+&emsp;&emsp;&emsp;&emsp;&diams; Story2: FHIR Resource Search impl design (done) [[View Design Doc|Resource-Search-Parameters-Support]] 
+
+&emsp;&emsp;&emsp;&emsp;&diams; Story3-patient-params-grp1:  ETA 01/18
+
+&emsp;&emsp;&emsp;&emsp;&diams; Story4: FHIR Resource Search impl complete ETA 01/24
+
+&emsp;&emsp;&emsp;&emsp;&diams; Story5: ReadResourceOperation FHIR compliance
 https://www.hl7.org/fhir/http.html#read  3.1.0.2 read - ETA 01/25
+
 &emsp;&emsp;&emsp;&emsp;&diams; Story4: CreateResourceOpertaion FHIR compliance
 https://www.hl7.org/fhir/http.html#create 3.1.0.8 create - ETA 01/30
 
