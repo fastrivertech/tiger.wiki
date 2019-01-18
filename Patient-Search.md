@@ -22,7 +22,7 @@ The search patterns are listed below:<br>
 * id searh (done)<br>
   GET [base]/Patient/id<br>
 
-* _id search <br>
+* _id search (done)<br>
  GET [base]/Patient?_id=1234<br>
 
 * identifier search <br>
