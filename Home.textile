@@ -35,9 +35,9 @@ This is the project Agile plan page.
 
 &emsp;&emsp;&emsp;&emsp;&diams; Story2: FHIR Resource Search impl design (done) [[View Design Doc|Resource-Search-Parameters-Support]] 
 
-&emsp;&emsp;&emsp;&emsp;&diams; Story3-patient-params-grp1:  ETA 01/18
+&emsp;&emsp;&emsp;&emsp;&diams; Story3-patient-params-grp1:  (in progress) ETA 01/18
 
-&emsp;&emsp;&emsp;&emsp;&diams; Story4: FHIR Resource Search impl complete ETA 01/24
+&emsp;&emsp;&emsp;&emsp;&diams; Story4: FHIR Resource Search impl complete (in progress) ETA 01/24
 
 &emsp;&emsp;&emsp;&emsp;&diams; Story5: ReadResourceOperation FHIR compliance
 https://www.hl7.org/fhir/http.html#read  3.1.0.2 read - ETA 01/25
