@@ -81,7 +81,7 @@ https://www.hl7.org/fhir/http.html#create 3.1.0.8 create - ETA 01/30
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Create the fhir schema 
 <br>
 <b>Epic3: FHIR Connectathon 2019 May Profiles</b>
-&emsp;&emsp;&emsp;&emsp;201901 Patient Track: http://wiki.hl7.org/index.php?title=201901_Patient_Track
+201901 Patient Track: http://wiki.hl7.org/index.php?title=201901_Patient_Track
 <br>
 <b>Epic4: FHIR Stream Flow</b> (<b>by 01/15 for demo version</b>) -> Owner: Charles Ye (done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Setup a Kafka locally and document it (done)
