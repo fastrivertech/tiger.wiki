@@ -16,7 +16,7 @@ This is the project Agile plan page.
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Install and setup Splice Machine community edition
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Create the fhir schema 
 * Sprint2: Basic framework of patient resource End2End  (status: done) <br>
-* Sprint3: Read and create operation FHIR compliance -> Owner: Jim Fu ETA 01/31
+* Sprint3: Read and create operation FHIR compliance -> Owner: Jim Fu ETA 01/26
 &emsp;&emsp;&emsp;&emsp;https://www.hl7.org/fhir/patient.html 
 &emsp;&emsp;&emsp;&emsp;8.1.2.1 Terminology Bindings
 &emsp;&emsp;&emsp;&emsp;8.1.2.2 Constraints
@@ -44,6 +44,9 @@ https://www.hl7.org/fhir/http.html#read  3.1.0.2 read - ETA 01/25
 
 &emsp;&emsp;&emsp;&emsp;&diams; Story6: CreateResourceOpertaion FHIR compliance
 https://www.hl7.org/fhir/http.html#create 3.1.0.8 create - ETA 01/30
+
+&emsp;&emsp;&emsp;&emsp;&diams; Story7: FHIR API Doc application -> Owner: Charles Ye (done)
+
 <br>
 * Sprint4: Support all elements of Patient Resource with array and object serialization and deserialization (<b>by 12/31, status: DONE</b>)
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read flat attributes -> Owner: Jim Fu (done)
