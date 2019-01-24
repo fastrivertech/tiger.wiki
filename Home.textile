@@ -96,9 +96,9 @@ https://www.hl7.org/fhir/http.html#create 3.1.0.8 create - ETA 01/28 -> The coml
 <b>Epic5: UI and Monitoring</b> (<b>by 02/15 for demo version</b>) -> Owner: Jim Fu
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Dashboard from FhirTopic
 <br>
-<b>Epic6: Data Lake Service</b> (<b>by 02/26 for demo version</b>) -> Owner: Charles Ye (by 1/26/2019)
+<b>Epic6: Data Lake Service</b> -> Owner: Charles Ye (by 1/26/2019)
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Setup HDFS (done) 
-&emsp;&emsp;&emsp;&emsp;&diams; Story2: Create a script for creating/initilaizing/cleaning/dropping Fhir HDFS data structure 
+&emsp;&emsp;&emsp;&emsp;&diams; Story2: Create a script for creating/initilaizing/cleaning/dropping Fhir HDFS data structure (in progress)
 &emsp;&emsp;&emsp;&emsp;&diams; Story3: Fhir Rest -> FhirTopic -> Fhir DL Service (done)
 <br>
 <b>Epic7: Analytics API</b>
