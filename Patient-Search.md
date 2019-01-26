@@ -25,20 +25,20 @@ The search patterns are listed below:<br>
 * _id search (done)<br>
  GET [base]/Patient?_id=1234<br>
 
-* identifier search <br>
+* identifier search (done)<br>
   GET [base]/Patient?identifier=[base]/patient|2345<br>
 
-* string search <br>
+* string search (done)<br>
  GET [base]/Patient?given=eve<br>
  GET [base]/Patient?given=Allison&gender=female<br> 
  GET [base]/Patient?given=Allison&city=irvine<br>
  GET [base]/Patient?family=smith&given=stevie,elisha<br>
 
-* prefix search <br>
+* prefix search (done)<br>
   GET [base]/Patient?birthDate=gt2010-10-01<br>
   only support gt<br>
 
-* modifier search <br>
+* modifier search (done)<br>
   GET [base]/Patient?given:contains=eve<br>
   GET [base]/Patient?given:exact=Eve<br>
   onlye support contains or exact<br> 
