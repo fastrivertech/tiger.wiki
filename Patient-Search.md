@@ -21,28 +21,41 @@ This page describes the incremental support scope of patient search.<br>
 The search patterns are listed below:<br>
 * id searh (done)<br>
   GET [base]/Patient/id<br>
-
+  Retrieve patient with id = 'MBR20190101' (logical ID)<br>
+  GET http://localhost:8080/frt-fhir-rest/1.0/Patient/PARAM-TEST-0001<br>
 * _id search (done)<br>
  GET [base]/Patient?_id=1234<br>
-
+ Search for patient with ID = PARAM-TEST-0001<br>
+ GET http://localhost:8080/frt-fhir-rest/1.0/Patient?id=PARAM-TEST-0001<br>
 * identifier search (done)<br>
   GET [base]/Patient?identifier=[base]/patient|2345<br>
+
+* Flat attribute search (done)<br>
+  Search inactive patient whose birth date is not 1974-12-25<br>
+  GET http://localhost:8080/frt-fhir-rest/1.0/Patient?active=false&birthdate=ne1974-12-25<br>
 
 * string search (done)<br>
  GET [base]/Patient?given=eve<br>
  GET [base]/Patient?given=Allison&gender=female<br> 
  GET [base]/Patient?given=Allison&city=irvine<br>
  GET [base]/Patient?family=smith&given=stevie,elisha<br>
+ Search patient with "Chalmers" appear in its family, given, suffix, prefix, etc.<br>
+ GET http://localhost:8080/frt-fhir-rest/1.0/Patient?name=Chalmers<br>
+ Search inactive patients in city Irvine District Orange State CA<br>
+ GET http://localhost:8080/frt-fhir-rest/1.0/Patient?active=false&address-city=Irvine&address-state=CA&address-district=Orange<br>
 
 * prefix search (done)<br>
   GET [base]/Patient?birthDate=gt2010-10-01<br>
   only support gt<br>
+  Search patients born before or on 2010-12-22.<br>
+  GET http://localhost:8080/frt-fhir-rest/1.0/Patient?birthdate=le2010-12-22<br>
 
 * modifier search (done)<br>
   GET [base]/Patient?given:contains=eve<br>
   GET [base]/Patient?given:exact=Eve<br>
   onlye support contains or exact<br> 
-
+  Find active patient(s) with Chalmers in its family name.<br>
+  GET http://localhost:8080/frt-fhir-rest/1.0/Patient?active=true&family:contains=Chalmers<br>
 ### References
 * HAPI Test Server: http://fhirtest.uhn.ca/
 * Epic Test Server: https://open.epic.com/Interface/FHIR
