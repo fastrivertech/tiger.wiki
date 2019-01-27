@@ -57,6 +57,13 @@ The search patterns are listed below:<br>
   onlye support contains or exact<br> 
   **Example: Find active patient(s) with Chalmers in its family name.**<br>
   GET http://localhost:8080/frt-fhir-rest/1.0/Patient?active=true&family:contains=Chalmers<br>
+
+### Search support scope ###
+* Support resource search parameters of primitive types: string, boolean, date, number (int, long, double, float, etc.)
+* Support modifiers: EXACT/CONTAINS for string search
+* Support comparator: GE, NE, LE, LT, GE, GT, EB (end before), SA (start after) for numeric quantities, and date as well, AP (aproximate) not supported
+* Support resource search with predicates on complex type attributes e.g. Patient.name (FHIR type HumanName), Patient.address (FHIR type Address), Patient.identifier (FHIR type Identifier), Patient.telecom (ContactPoint), Patient.communication, Patient.contact.
+
 ### References
 * HAPI Test Server: http://fhirtest.uhn.ca/
 * Epic Test Server: https://open.epic.com/Interface/FHIR
