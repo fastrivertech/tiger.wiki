@@ -49,7 +49,8 @@ The search patterns are listed below:<br>
   only support gt<br>
   **Example: Search patients born before or on 2010-12-22.**<br>
   GET http://localhost:8080/frt-fhir-rest/1.0/Patient?birthdate=le2010-12-22<br>
-
+  **Example: Date range, search patients born between 2010-01-01 and 2013-01-01, and family name is exactly Chalmers003**<br> 
+  GET http://localhost:8080/frt-fhir-rest/1.0/Patient?birthdate=ge2010-01-01&birthdate=le2013-01-01&family:exact=Chalmers003<br>
 * modifier search (done)<br>
   GET [base]/Patient?given:contains=eve<br>
   GET [base]/Patient?given:exact=Eve<br>
