@@ -26,7 +26,7 @@ The search patterns are listed below:<br>
 * _id search (done)<br>
  GET [base]/Patient?_id=1234<br>
  **Example: Search for patient with ID = PARAM-TEST-0001**<br>
- GET http://localhost:8080/frt-fhir-rest/1.0/Patient?id=PARAM-TEST-0001<br>
+ GET http://localhost:8080/frt-fhir-rest/1.0/Patient?_id=PARAM-TEST-0001<br>
 * identifier search (done)<br>
   GET [base]/Patient?identifier=[base]/patient|2345<br>
 
