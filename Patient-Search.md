@@ -66,7 +66,7 @@ The search patterns are listed below:<br>
 
 Full search scope please refer to : https://www.hl7.org/fhir/search.html<br>
 
-##Lower hanging features:##<br>
+**Lower hanging features:**<br>
 * _summary support
 * _text, meta._Lastupdated (need to relax Resource.meta to VARCHAR)
 * generally, in order to search into attributes of complex type, it requires that the corresponding database table columns be relaxed into VARCHAR type instead of CLOB type.
