@@ -64,6 +64,14 @@ The search patterns are listed below:<br>
 * Support comparator: GE, NE, LE, LT, GE, GT, EB (end before), SA (start after) for numeric quantities, and date as well, AP (aproximate) not supported
 * Support resource search with predicates on complex type attributes e.g. Patient.name (FHIR type HumanName), Patient.address (FHIR type Address), Patient.identifier (FHIR type Identifier), Patient.telecom (ContactPoint), Patient.communication, Patient.contact.
 
+Full search scope please refer to : https://www.hl7.org/fhir/search.html<br>
+
+##Lower hanging features:##<br>
+* _summary support
+* _text, meta._Lastupdated (need to relax Resource.meta to VARCHAR)
+* generally, in order to search into attributes of complex type, it requires that the corresponding database table columns be relaxed into VARCHAR type instead of CLOB type.
+
+
 ### References
 * HAPI Test Server: http://fhirtest.uhn.ca/
 * Epic Test Server: https://open.epic.com/Interface/FHIR
