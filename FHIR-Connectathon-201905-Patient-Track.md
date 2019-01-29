@@ -11,8 +11,8 @@ Pre-Requisites
 
 Level 1
 1) Register a new patient <br> 
-&emsp;* Action: The patient resource logical Id is unique and can be assigned by either a client or the server. 
-&emsp;* Bonus Point #1: The patient resource has an extension(s). => does not say whether a child object needs to be extended.  
+&emsp;&diams; Action: The patient resource logical Id is unique and can be assigned by either a client or the server. 
+&emsp;&diams; Bonus Point #1: The patient resource has an extension(s). => does not say whether a child object needs to be extended.  
 2) Update a patient
 * Action: Retrieve the patient by its logical Id, then update it.
 * Bonus Point #1: Update a patient that has extensions, but leaving the extension untouched  
