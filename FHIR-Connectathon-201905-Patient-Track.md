@@ -28,3 +28,8 @@ Patient Track 201901: http://wiki.hl7.org/index.php?title=201901_Patient_Track<b
 &emsp;&diams; Action: Delete the patient with a given logical id, failed to search for the patient by its id. 
 
 <b>Level 2</b>
+&emsp;<b>Pre-Requisites</b>
+&emsp;1) Use a single TestScript to test FHIR server
+
+1) Register/Create a patient
+
