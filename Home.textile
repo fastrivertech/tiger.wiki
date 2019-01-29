@@ -13,15 +13,10 @@ This is the project Agile plan page.
 
 <b>Epic2: Patient Resource End2End (status: in progress)</b>
 * Sprint1: Setup Splice Machine community edition (status: done) <br>
-
 * Sprint2: Basic framework of patient resource End2End  (status: done) <br>
-
 * Sprint3: Read and create operation FHIR compliance (status: done) <br>
-
-* Sprint4: Support all elements of Patient Resource with array and object serialization and deserialization (status: done)
-
+* Sprint4: Support elements array and object serialization and deserialization (status: done)
 * Sprint5: Support resource, system resource and domain resource tables (status: done)  
-
 * Sprint6: Support extensions of resource and element
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Extend patient resource and patient elements -> (status: done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Extend child objects and child object elements -> Owner: Charles Ye 
