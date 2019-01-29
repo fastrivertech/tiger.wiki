@@ -35,3 +35,12 @@ This is the project Agile plan page.
 
 <b>Epic7: Analytics API</b> (TBD)<br>
 
+<b>Epic8: Demo</b>
+* Sprint1: Switch to SP community edition
+* Sprint2: Move to AWS cloud
+* Sprint3: Enhance RealTime Discovery App
+* Sprint4: Enhance DataLake App
+* Sprint5: Patient Volume
+
+
+
