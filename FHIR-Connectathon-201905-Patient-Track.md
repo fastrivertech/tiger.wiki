@@ -14,11 +14,11 @@ Level 1
 &emsp;&diams; Action: The patient resource logical Id is unique and can be assigned by either a client or the server.<br> 
 &emsp;&diams; Bonus Point #1: The patient resource has an extension(s). => does not say whether a child object needs to be extended.  
 2) Update a patient <br>
-&emsp;&diams; Action: Retrieve the patient by its logical Id, then update it.
-&emsp;&diams; Bonus Point #1: Update a patient that has extensions, but leaving the extension untouched  
+&emsp;&diams; Action: Retrieve the patient by its logical Id, then update it.<br>
+&emsp;&diams; Bonus Point #1: Update a patient that has extensions, but leaving the extension untouched<br>  
 &emsp;&diams; Bonus Point #2: Update a patient that has extensions, but updating the extension also  
 3) Retrieve patient history <br>
-&emsp;&diams; Action: Search the history of a patient 
+&emsp;&diams; Action: Search the history of a patient<br> 
 &emsp;&diams; Bonus Point #1: The UI allows the user to display previous versions of the patient. => need to understand more    
 4) Search for a patient on name <br>
 &emsp;&diams; Action: Search for patients with a given name   
