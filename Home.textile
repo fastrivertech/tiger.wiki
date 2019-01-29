@@ -22,14 +22,15 @@ This is the project Agile plan page.
 &emsp;&diams; Story2:  Extend child objects and child object elements -> Owner: Charles Ye 
 * Sprint7: Setup Splice Machine Enterprise Edition (status: in progress) -> Owner: Charles Ye
 &emsp;&diams; Story1:  Install and setup Splice Machine Enterprise Edition
-&emsp;&emsp;&diams; Story2:  Create the fhir schema 
+&emsp;&diams; Story2:  Create the fhir schema 
 
 <b>Epic3: FHIR Connectathon 2019 May Profiles</b>
-&emsp;&emsp;201901 Patient Track: http://wiki.hl7.org/index.php?title=201901_Patient_Track<br>
+&emsp;&diams;201901 Patient Track: http://wiki.hl7.org/index.php?title=201901_Patient_Track<br>
 
 <b>Epic4: FHIR Stream Flow</b> (status: done)<br>
+
 <b>Epic5: UI and Monitoring</b> -> Owner: Jim Fu
-&emsp;&emsp;&emsp;&emsp;&diams; Story1: Dashboard from FhirTopic<br>
+* Sprint1: Dashboard from FhirTopic<br>
 
 <b>Epic6: Data Lake Service</b> (status: done)<br>
 
