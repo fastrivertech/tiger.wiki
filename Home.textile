@@ -48,31 +48,8 @@ https://www.hl7.org/fhir/http.html#create 3.1.0.8 create - ETA 01/28 -> The coml
 &emsp;&emsp;&emsp;&emsp;&diams; Story7: FHIR API Doc application -> Owner: Charles Ye (done)
 <br>
 * Sprint4: Support all elements of Patient Resource with array and object serialization and deserialization (<b>by 12/31, status: DONE</b>)
-&emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read flat attributes -> Owner: Jim Fu (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read patient_identifier -> Owner: Jim Fu [[ETAs|Spring4 Tasks ETAs: Jim Fu]] (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read patient_humanname -> Jim Fu (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story4: Persist and read patient_contactpoint -> Jim Fu (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story5: Persist and read patient_address -> Jim Fu [[ETAs|Spring4 Tasks ETAs: Jim Fu]] 
-(done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story6: Persist and read patient_codeableconcept -> Jim Fu [[ETAs| Spring4 Tasks ETAs: Jim Fu]] (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story7: Persist and read patient_attachment -> Jim Fu (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story8: Persist and read patient_contact -> Jim Fu (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story9: Persist and read patient_animal -> Jim Fu (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story10: Persist and read patient_communication -> Jim Fu (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story11: Persist and read patient_reference -> Jim Fu [[ETAs| Spring4 Tasks ETAs: Jim Fu]]  
- (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story12: Persist and read patient_link -> Jim Fu (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story13: EclipseLink/TopLink framework -> Charles Ye (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story14: Transaction manager
-&emsp;&emsp;&emsp;&emsp;&diams; Story15: Framework for serializing and deserializing complex data types -> Jim Fu (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story16: Framework for supporting collection/array data types -> Jim Fu (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story17: JSON parser for any FHIR complex data types, or any non-domain messages based on HAPI parser -> Jim Fu (done)
 <br>
 * Sprint5: Support resource, system resource and domain resource tables (<b>by 01/09</b>)  
-&emsp;&emsp;&emsp;&emsp;&diams; Story1: Persist and read resource table -> Jim Fu (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story2: Persist and read system resource table
-&emsp;&emsp;&emsp;&emsp;&diams; Story3: Persist and read domain resource table -> Jim Fu (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story4: Investigate HAPI parser for Open Issue 6 -> Jim Fu (done)
 <br>
 * Sprint6: Support extensions of resource and element (<b>by 01/06</b>)
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Extend patient resource and patient elements -> Owner: Charles Ye (done)
@@ -86,20 +63,11 @@ https://www.hl7.org/fhir/http.html#create 3.1.0.8 create - ETA 01/28 -> The coml
 201901 Patient Track: http://wiki.hl7.org/index.php?title=201901_Patient_Track
 <br>
 <b>Epic4: FHIR Stream Flow</b> (<b>by 01/15 for demo version</b>) -> Owner: Charles Ye (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story1: Setup a Kafka locally and document it (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story2: Create a script of creating, cleaning and dropping FhirTopic (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story3: Fhir Rest -> FhirTopic -> Fhir DR Service (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story4: Setup upstream application to feed stream messages (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story5: Setup stream moinitoring manager (done)
-&emsp;&emsp;&emsp;&emsp;&diams; Story6: Create a Fhir stream discovery application (done)
 <br>
 <b>Epic5: UI and Monitoring</b> (<b>by 02/15 for demo version</b>) -> Owner: Jim Fu
 &emsp;&emsp;&emsp;&emsp;&diams; Story1: Dashboard from FhirTopic
 <br>
 <b>Epic6: Data Lake Service</b> (<b>by 01/26 for demo version</b>) -> Owner: Charles
-&emsp;&emsp;&emsp;&emsp;&diams; Story1: Setup HDFS (done) 
-&emsp;&emsp;&emsp;&emsp;&diams; Story2: Create a script for creating/initilaizing/cleaning/dropping Fhir HDFS data structure (in progress)
-&emsp;&emsp;&emsp;&emsp;&diams; Story3: Fhir Rest -> FhirTopic -> Fhir DL Service (done)
 <br>
 <b>Epic7: Analytics API</b>
 * TBD<br>
