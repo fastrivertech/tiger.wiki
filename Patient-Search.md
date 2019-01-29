@@ -33,6 +33,9 @@ The search patterns are listed below:<br>
 * Flat attribute search (done)<br>
   **Example: Search inactive patient whose birth date is not 1974-12-25**<br>
   GET http://localhost:8080/frt-fhir-rest/1.0/Patient?active=false&birthdate=ne1974-12-25<br>
+* Search the narrative of a resource<br>
+  **Example: Search patients whose narrative (in parent Domain Resource) contains 'Chalmers'<br>
+  GET http://localhost:8080/frt-fhir-rest/1.0/Patient?_text:contains=Chalmers<br>
 
 * string search (done)<br>
  GET [base]/Patient?given=eve<br>
