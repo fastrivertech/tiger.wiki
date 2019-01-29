@@ -8,6 +8,7 @@ Pre-Requisites
 4) FHIR server SHALL support Bundle resource
 5) FHIR server SHALL support the history of a resource
 6) FHIR server SHALL support a soft deletion
+7) SHALL use TestScript resources to test FHIR server: https://touchstone.aegis.net/touchstone/
 
 Level 1
 1) Register a new patient <br> 
