@@ -2,8 +2,12 @@
 Patient Track 201901: http://wiki.hl7.org/index.php?title=201901_Patient_Track<br>
 
 Pre-Requisites
-1) FHIR server SHALL support the capabilities interaction: http://build.fhir.org/http.html#capabilities
-2) Recommended testing server: http://wiki.hl7.org/index.php?title=Publicly_Available_FHIR_Servers_for_testing
+1) FHIR R4
+2) FHIR server SHALL support the capabilities interaction: http://build.fhir.org/http.html#capabilities
+3) Recommended testing server: http://wiki.hl7.org/index.php?title=Publicly_Available_FHIR_Servers_for_testing
+4) FHIR server SHALL support Bundle resource
+5) FHIR server SHALL support the history of a resource
+6) FHIR server SHALL support a soft deletion
 
 Level 1
 1) Register a new patient. 
@@ -16,6 +20,9 @@ Level 1
 3) Retrieve patient history
 * Action: Search the history of a patient 
 * Bonus Point #1: The UI allows the user to display previous versions of the patient. => need to understand more    
-4) 
+4) Search for a patient on name
+* Action: Search for patients with a given name   
+5) Delete a patient
+* Action: Delete the patient with a given logical id, failed to search for the patient by its id. 
 
 Level 2
