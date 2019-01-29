@@ -35,12 +35,12 @@ This is the project Agile plan page.
 
 <b>Epic7: Analytics API</b> (TBD)<br>
 
-<b>Epic8: Demo</b>
-* Sprint1: Switch to SP community edition
-* Sprint2: Move to AWS cloud
-* Sprint3: Enhance RealTime Discovery App
-* Sprint4: Enhance DataLake App
-* Sprint5: Patient Volume
+<b>Epic8: Post Demo</b>
+* Sprint1: Switch to SP community edition (2 days)
+* Sprint2: Move to AWS cloud (3 days)
+* Sprint3: Enhance RealTime Discovery App (5 days)
+* Sprint4: Enhance DataLake App (5 days)
+* Sprint5: Patient Volume (4 days)
 
 
 
