@@ -1,7 +1,6 @@
-
 Patient Track 201901: http://wiki.hl7.org/index.php?title=201901_Patient_Track<br>
 
-Pre-Requisites
+<b>Pre-Requisites</b>
 1) Code Refactoring
 2) FHIR R4
 3) Recommended testing server: http://wiki.hl7.org/index.php?title=Publicly_Available_FHIR_Servers_for_testing
