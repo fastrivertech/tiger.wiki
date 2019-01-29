@@ -24,8 +24,7 @@ This is the project Agile plan page.
 &emsp;&diams; Story1:  Install and setup Splice Machine Enterprise Edition
 &emsp;&diams; Story2:  Create the fhir schema 
 
-<b>Epic3: FHIR Connectathon 2019 May Profiles</b>
-* 201901 Patient Track: http://wiki.hl7.org/index.php?title=201901_Patient_Track<br>
+<b>Epic3: FHIR Connectathon 2019 May Profiles</b><br>
 
 <b>Epic4: FHIR Stream Flow</b> (status: done)<br>
 
