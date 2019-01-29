@@ -25,7 +25,7 @@ This is the project Agile plan page.
 &emsp;&diams; Story2:  Create the fhir schema 
 
 <b>Epic3: FHIR Connectathon 2019 May Profiles</b>
-&emsp;&diams;201901 Patient Track: http://wiki.hl7.org/index.php?title=201901_Patient_Track<br>
+* 201901 Patient Track: http://wiki.hl7.org/index.php?title=201901_Patient_Track<br>
 
 <b>Epic4: FHIR Stream Flow</b> (status: done)<br>
 
@@ -35,5 +35,5 @@ This is the project Agile plan page.
 <b>Epic6: Data Lake Service</b> (status: done)<br>
 
 <b>Epic7: Analytics API</b>
-* TBD<br>
+* TBD
 
