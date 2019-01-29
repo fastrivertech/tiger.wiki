@@ -10,7 +10,7 @@ Pre-Requisites
 6) FHIR server SHALL support a soft deletion
 
 Level 1
-1) Register a new patient. 
+1) Register a new patient <br> 
 &emsp;* Action: The patient resource logical Id is unique and can be assigned by either a client or the server. 
 &emsp;* Bonus Point #1: The patient resource has an extension(s). => does not say whether a child object needs to be extended.  
 2) Update a patient
