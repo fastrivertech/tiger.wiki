@@ -33,5 +33,5 @@ This is the project Agile plan page.
 
 <b>Epic6: Data Lake Service</b> (status: done)<br>
 
-<b>Epic7: Analytics API</b> (tbd)<br>
+<b>Epic7: Analytics API</b> (TBD)<br>
 
