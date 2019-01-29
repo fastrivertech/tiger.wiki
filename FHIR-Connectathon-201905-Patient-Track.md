@@ -31,6 +31,6 @@ Patient Track 201901: http://wiki.hl7.org/index.php?title=201901_Patient_Track<b
 &emsp;<b>Pre-Requisites</b><br>
 &emsp;1) Use a single TestScript to test FHIR server
 
-1) Register/Create a patient
-&emsp;&diams; Pass all assertions and validations which include (a) HTTP status returned is 201 (Created), (b) returned format matches sent format, (c) patient can be retrieved and HTTP status 200 (OK) is returned, (d) retrieved patient format matches sent format and (e) conforms to base FHIR Patient profile.
+1) Register/Create a patient<br>
+&emsp;&diams; Pass all assertions and validations which include (a) HTTP status returned is 201 (Created), (b) returned format matches sent format, (c) patient can be retrieved and HTTP status 200 (OK) is returned, (d) retrieved patient format matches sent format and (e) conforms to base FHIR Patient profile.=> need to support profile
 
