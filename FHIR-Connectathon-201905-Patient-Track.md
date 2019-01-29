@@ -3,16 +3,16 @@ Patient Track 201901: http://wiki.hl7.org/index.php?title=201901_Patient_Track<b
 
 Pre-Requisites
 1) FHIR R4
-2) FHIR server SHALL support the capabilities interaction: http://build.fhir.org/http.html#capabilities
-3) Recommended testing server: http://wiki.hl7.org/index.php?title=Publicly_Available_FHIR_Servers_for_testing
+2) Recommended testing server: http://wiki.hl7.org/index.php?title=Publicly_Available_FHIR_Servers_for_testing
+3) FHIR server SHALL support the capabilities interaction: http://build.fhir.org/http.html#capabilities
 4) FHIR server SHALL support Bundle resource
 5) FHIR server SHALL support the history of a resource
 6) FHIR server SHALL support a soft deletion
 
 Level 1
 1) Register a new patient. 
-* Action: The patient resource logical Id is unique and can be assigned by either a client or the server. 
-* Bonus Point #1: The patient resource has an extension(s). => does not say whether a child object needs to be extended.  
+&emsp;* Action: The patient resource logical Id is unique and can be assigned by either a client or the server. 
+&emsp;* Bonus Point #1: The patient resource has an extension(s). => does not say whether a child object needs to be extended.  
 2) Update a patient
 * Action: Retrieve the patient by its logical Id, then update it.
 * Bonus Point #1: Update a patient that has extensions, but leaving the extension untouched  
