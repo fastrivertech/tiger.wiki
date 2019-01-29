@@ -30,10 +30,8 @@ This is the project Agile plan page.
 <b>Epic4: FHIR Stream Flow</b> (status: done)<br>
 
 <b>Epic5: UI and Monitoring</b> -> Owner: Jim Fu
-* Sprint1: Dashboard from FhirTopic<br>
 
 <b>Epic6: Data Lake Service</b> (status: done)<br>
 
-<b>Epic7: Analytics API</b>
-* TBD
+<b>Epic7: Analytics API</b> (tbd)<br>
 
