@@ -16,30 +16,29 @@ This is the project Agile plan page.
 
 * Sprint2: Basic framework of patient resource End2End  (status: done) <br>
 
-* Sprint3: Read and create operation FHIR compliance -> Owner: Jim Fu ETA 01/28
+* Sprint3: Read and create operation FHIR compliance (status: done) <br>
 
-* Sprint4: Support all elements of Patient Resource with array and object serialization and deserialization (<b>by 12/31, status: DONE</b>)
+* Sprint4: Support all elements of Patient Resource with array and object serialization and deserialization (status: done)
 
-* Sprint5: Support resource, system resource and domain resource tables (<b>by 01/09</b>)  
+* Sprint5: Support resource, system resource and domain resource tables (status: done)  
 
-* Sprint6: Support extensions of resource and element (<b>by 01/06</b>)
-&emsp;&emsp;&emsp;&emsp;&diams; Story1:  Extend patient resource and patient elements -> Owner: Charles Ye (done)
+* Sprint6: Support extensions of resource and element
+&emsp;&emsp;&emsp;&emsp;&diams; Story1:  Extend patient resource and patient elements -> (status: done)
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Extend child objects and child object elements -> Owner: Charles Ye 
 
-* Sprint7: Setup Splice Machine Enterprise Edition (<b>status: in progress</b>) -> Owner: Charles Ye
+* Sprint7: Setup Splice Machine Enterprise Edition (status: in progress) -> Owner: Charles Ye
 &emsp;&emsp;&emsp;&emsp;&diams; Story1:  Install and setup Splice Machine Enterprise Edition
 &emsp;&emsp;&emsp;&emsp;&diams; Story2:  Create the fhir schema 
 
 <b>Epic3: FHIR Connectathon 2019 May Profiles</b>
-201901 Patient Track: http://wiki.hl7.org/index.php?title=201901_Patient_Track
-<br>
-<b>Epic4: FHIR Stream Flow</b> (<b>by 01/15 for demo version</b>) -> Owner: Charles Ye (done)
-<br>
-<b>Epic5: UI and Monitoring</b> (<b>by 02/15 for demo version</b>) -> Owner: Jim Fu
-&emsp;&emsp;&emsp;&emsp;&diams; Story1: Dashboard from FhirTopic
-<br>
-<b>Epic6: Data Lake Service</b> (<b>by 01/26 for demo version</b>) -> Owner: Charles
-<br>
+&emsp;&emsp;201901 Patient Track: http://wiki.hl7.org/index.php?title=201901_Patient_Track<br>
+
+<b>Epic4: FHIR Stream Flow</b> (status: done)<br>
+<b>Epic5: UI and Monitoring</b> -> Owner: Jim Fu
+&emsp;&emsp;&emsp;&emsp;&diams; Story1: Dashboard from FhirTopic<br>
+
+<b>Epic6: Data Lake Service</b> (status: done)<br>
+
 <b>Epic7: Analytics API</b>
 * TBD<br>
 
