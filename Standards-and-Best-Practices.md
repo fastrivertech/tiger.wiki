@@ -12,7 +12,7 @@ https://wiki.sei.cmu.edu/confluence/display/java/SEI+CERT+Oracle+Coding+Standard
 * Security Software  Vulnerabilities Prevention
 * Defensive Programming
 * Offensive Programming
-* Programming Design Principles
+* Programming Design Principles SOLID<br>
 http://pl.cs.jhu.edu/oose/lectures/design-principles.shtml
 https://www.oodesign.com/design-principles.html
 * PHI Handling
