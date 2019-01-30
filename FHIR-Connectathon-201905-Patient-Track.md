@@ -43,5 +43,14 @@ Patient Track 201901: http://wiki.hl7.org/index.php?title=201901_Patient_Track<b
 4) Read patient history<br>
 &emsp;&diams; Criteria: Pass all assertions and validations which include (a) HTTP status returned is 200 (OK), (b) HTTP Header Content-Type is returned with correct value, (c) returned resource type is Bundle, (d) the returned Bundle conforms to the base FHIR Bundle profile, (e) the Bundle type is history, (f) the Bundle contains at least 2 entries and (g) the Bundle total value matches the number of entries
 5) Read patient version<br>
-&emsp;&diams; Criteria:l passes all assertions and validations for both versions of the patient which include (a) HTTP status returned is 200 (OK), (b) HTTP Header Content-Type is returned with correct value, (c) returned resource conforms to base FHIR Patient profile => need to support profile?
-6) 
+&emsp;&diams; Criteria: Pass all assertions and validations for both versions of the patient which include (a) HTTP status returned is 200 (OK), (b) HTTP Header Content-Type is returned with correct value, (c) returned resource conforms to base FHIR Patient profile => need to support profile?
+6) Search patient with multiple criteria<br>
+&emsp;&diams; Action: Search for patients by identifier, given and family name
+&emsp;&diams; Criteria: Pass all assertions and validations which include (a) HTTP status returned is 200 (OK), (b) HTTP Header Content-Type is returned with correct value, (c) returned resource type is Bundle, (d) the returned Bundle conforms to the base FHIR Bundle profile, (e) the Bundle type is searchset, and (f) the Bundle total value matches the number of entries.
+7) Delete/Remove a patient<br>
+&emsp;&diams; Criteria: Pass all assertions and validations which include (a) HTTP status returned is 204 (No Content), (b) after attempting to read patient an HTTP status 410 (Gone) is returned, and (c) after attempting to search patient an HTTP status 200 (OK) is returned, the HTTP Content-Type is returned with the correct value, returned resource type is Bundle, and the returned Bundle contains no entries.
+8)
+9)
+
+
+
