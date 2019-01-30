@@ -25,9 +25,10 @@ This is the project Agile plan page.
 &emsp;&diams; Story2:  Create the fhir schema 
 
 <b>Epic3: FHIR Connectathon 201905 Patient Track</b><br>
-&emsp;&diams; Story1: query code refactoring (Jim,?)
-&emsp;&diams; Story2: update tech stack, clean up codes, tag (Charles, 1 day) 
-&emsp;&diams; Story3: highlevel design (Charles, 2 day)
+&emsp;&diams; Story1: splice machine (Jim, done)
+&emsp;&diams; Story2: query code refactoring (Jim,?)
+&emsp;&diams; Story3: update tech stack, clean up codes, tag (Charles, 1 day) 
+&emsp;&diams; Story4: highlevel design (Charles, 2 day)
 
 <b>Epic4: FHIR Stream Flow</b> (status: done)<br>
 
