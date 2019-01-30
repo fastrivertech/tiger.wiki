@@ -11,7 +11,9 @@ https://wiki.sei.cmu.edu/confluence/display/seccode/Top+10+Secure+Coding+Practic
 https://wiki.sei.cmu.edu/confluence/display/java/SEI+CERT+Oracle+Coding+Standard+for+Java
 * Security Software  Vulnerabilities Prevention
 * Defensive Programming
+https://wiki.sei.cmu.edu/confluence/display/java/2.+Defensive+Programming
 * Offensive Programming
+
 * Programming Design Principles SOLID<br>
 http://pl.cs.jhu.edu/oose/lectures/design-principles.shtml
 https://www.oodesign.com/design-principles.html
