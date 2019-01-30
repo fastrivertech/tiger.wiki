@@ -34,8 +34,8 @@ Patient Track 201901: http://wiki.hl7.org/index.php?title=201901_Patient_Track<b
 
 1) Register/Create a patient<br>
 &emsp;&diams; Criteria: Pass all assertions and validations which include (a) HTTP status returned is 201 (Created), (b) returned format matches sent format (?), (c) patient can be retrieved and HTTP status 200 (OK) is returned, (d) retrieved patient format matches sent format (?) and (e) conforms to base FHIR Patient profile => need to support profile?
-2) Modify/Update a patient
-&emsp;&diams; Action: Update an existing patient on the FHIR server with a new birth date
+2) Modify/Update a patient<br>
+&emsp;&diams; Action: Update an existing patient on the FHIR server with a new birth date<br>
 &emsp;&diams; Criteria: Pass all assertions and validations which include (a) HTTP status returned is 200 (OK), (b) HTTP Header Content-Type is returned with correct value, (c) updated patient can be retrieved and HTTP status 200 (OK) is returned, (d) retrieved patient conforms to base FHIR Patient profile => need to support profile?
 
 
