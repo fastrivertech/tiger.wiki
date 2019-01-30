@@ -1,12 +1,12 @@
 ### Tech Stacks
-* Java 10+ 
-* Java EE 8
-* EclispeLink 2.7
-  JPA 2.2 - JSR 338
-  JAXB 2.3 - JSR 222
-  Java API for JSON Processing (JSON-P) 1.0 - JSR 353
-  Service Data Objects (SDO) 2.11 - JSR 235
-* Jersey 2.27 
+&emsp;&diams;Java 10+ 
+&emsp;&diams;Java EE 8
+&emsp;&diams;EclispeLink 2.7<br>
+  JPA 2.2 - JSR 338<br>
+  JAXB 2.3 - JSR 222<br>
+  Java API for JSON Processing (JSON-P) 1.0 - JSR 353<br>
+  Service Data Objects (SDO) 2.11 - JSR 235<br>
+&emsp;&diams;Jersey 2.27<br> 
   JAX-RS 2.1
 * Tomcat 9.0.12
 * HAPI FHIR 3.4.0
