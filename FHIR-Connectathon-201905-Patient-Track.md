@@ -9,8 +9,9 @@ Patient Track 201901: http://wiki.hl7.org/index.php?title=201901_Patient_Track<b
 6)  FHIR server SHALL support Bundle resource
 7)  FHIR server SHALL support the history of a resource
 8)  FHIR server SHALL support a soft deletion
-9)  SHALL use TestScript resources to test FHIR server: https://touchstone.aegis.net/touchstone/
-10) FHIR server SHALL support profile (?)
+9)  FHIR server SHALL support the versioning of a resource (level 2)
+10)  SHALL use TestScript resources to test FHIR server: https://touchstone.aegis.net/touchstone (level 2)
+11)  FHIR server SHALL support profile (?) (level 2)
 
 <b>Level 1</b>
 1) Register a new patient <br> 
@@ -37,6 +38,10 @@ Patient Track 201901: http://wiki.hl7.org/index.php?title=201901_Patient_Track<b
 2) Modify/Update a patient<br>
 &emsp;&diams; Action: Update an existing patient on the FHIR server with a new birth date<br>
 &emsp;&diams; Criteria: Pass all assertions and validations which include (a) HTTP status returned is 200 (OK), (b) HTTP Header Content-Type is returned with correct value, (c) updated patient can be retrieved and HTTP status 200 (OK) is returned, (d) retrieved patient conforms to base FHIR Patient profile => need to support profile?
-
-
-
+3) Read a patient
+&emsp;&diams; Criteria: Pass all assertions and validations which include (a) HTTP status returned is 200 (OK), (b) HTTP Header Content-Type is returned with correct value, (c) retrieved patient conforms to base FHIR Patient profile => need to support profile?
+4) Read patient history
+&emsp;&diams; Criteria: Pass all assertions and validations which include (a) HTTP status returned is 200 (OK), (b) HTTP Header Content-Type is returned with correct value, (c) returned resource type is Bundle, (d) the returned Bundle conforms to the base FHIR Bundle profile, (e) the Bundle type is history, (f) the Bundle contains at least 2 entries and (g) the Bundle total value matches the number of entries
+5) Read patient version
+&emsp;&diams; Criteria:l passes all assertions and validations for both versions of the patient which include (a) HTTP status returned is 200 (OK), (b) HTTP Header Content-Type is returned with correct value, (c) returned resource conforms to base FHIR Patient profile => need to support profile?
+6) 
