@@ -1,5 +1,5 @@
 ### Tech Stacks
-* Java 10+ 
+*Java 10+ 
 * Java EE 8
 * EclispeLink 2.7
   JPA 2.2 - JSR 338
