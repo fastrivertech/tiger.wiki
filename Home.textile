@@ -26,7 +26,7 @@ This is the project Agile plan page.
 
 <b>Epic3: FHIR Connectathon 201905 Patient Track</b><br>
 &emsp;&diams; Story1: splice machine (Jim, done)
-&emsp;&diams; Story2: query code refactoring (Jim,?)
+&emsp;&diams; Story2: query code refactoring (Jim, 2 days ETA EOB 01/31)
 &emsp;&diams; Story3: update tech stack, clean up codes, tag (Charles, 2 day) 
 &emsp;&diams; Story4: highlevel design (Charles, 2 day)
 
