@@ -1,6 +1,9 @@
 
-High Level Scope
-* FHIR Patient Track
-* FHIR and MPI Integration
-* SaaS
+High-Level Product Scope:
+* FHIR Connectathon Patient Track (Level 1 / Level 2)
+* FHIR and MPI Integration (Oracle OHMPI)
+** Define and implement MPI operations: $macth, $merge/$unmerge, $link/$unlink, $ 
+* Big Data Storage (SP) for scale-out
+* Could/SaaS/AWS/Oracle Cloud
 * Patient Administration Portal
+
