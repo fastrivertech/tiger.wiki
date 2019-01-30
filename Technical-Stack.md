@@ -13,6 +13,7 @@
 &emsp;&diams; Cloudera 5.13.0/HDFS/HIVE/HBase/Impala/SparkSQL/SparkStream<br> 
 &emsp;&diams; Splice Machine 2.7.0.1852<br>
 &emsp;&diams; Kafka 2.12-2.1.0<br>
+&emsp;&diams; Apache Derby 10.14.2.0<br>
 <br>
 &emsp;&diams; Kudu<br>
 &emsp;&diams; Akka/NiFi<br>
