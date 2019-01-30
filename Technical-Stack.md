@@ -22,14 +22,14 @@
 &emsp;&diams; OpenStack/Angular IS<br>
 &emsp;&diams; R/Python<br>
 
-### Dev Environment
-* Maven 3.5.4
-* Swagger 2.0.39
-* SVN / SlikSvn 1.9.7 / TortoiseSVN 1.10.1
+### Build Environment<br>
+&emsp;&diams; Maven 3.5.4<br>
+&emsp;&diams; Swagger 2.0.39<br>
+&emsp;&diams; SVN / SlikSvn 1.9.7 / TortoiseSVN 1.10.1<br>
 
-* Jira
-* Husdon 
-* Maven Artifactory
-* Sonar
-* Mockito
+&emsp;&diams; Jira<br>
+&emsp;&diams; Husdon<br> 
+&emsp;&diams; Maven Artifactory<br>
+&emsp;&diams; Sonar<br>
+&emsp;&diams; Mockito<br>
 
