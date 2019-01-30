@@ -1,13 +1,13 @@
 ### Tech Stacks
-&emsp;&diams;Java 10+ 
-&emsp;&diams;Java EE 8
+&emsp;&diams;Java 10+<br> 
+&emsp;&diams;Java EE 8<br>
 &emsp;&diams;EclispeLink 2.7<br>
-  JPA 2.2 - JSR 338<br>
-  JAXB 2.3 - JSR 222<br>
-  Java API for JSON Processing (JSON-P) 1.0 - JSR 353<br>
-  Service Data Objects (SDO) 2.11 - JSR 235<br>
+&emsp;&emsp;&emsp;JPA 2.2 - JSR 338<br>
+&emsp;&emsp;&emsp;JAXB 2.3 - JSR 222<br>
+&emsp;&emsp;&emsp;Java API for JSON Processing (JSON-P) 1.0 - JSR 353<br>
+&emsp;&emsp;&emsp;Service Data Objects (SDO) 2.11 - JSR 235<br>
 &emsp;&diams;Jersey 2.27<br> 
-  JAX-RS 2.1
+  JAX-RS 2.1<br>
 * Tomcat 9.0.12
 * HAPI FHIR 3.4.0
 
