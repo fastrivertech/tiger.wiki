@@ -10,10 +10,12 @@
 &emsp;&emsp;&emsp;JAX-RS 2.1<br>
 &emsp;&diams; Tomcat 9.0.12<br>
 &emsp;&diams; HAPI FHIR 3.4.0<br>
+&emsp;&diams; Cloudera 5.13.0/HDFS/HIVE/HBase/Impala/SparkSQL/SparkStream<br> 
+&emsp;&diams; Splice Machine 2.7.0.1852<br>
+&emsp;&diams; Kafka 2.12-2.1.0<br>
 <br>
-&emsp;&diams; Cloudera/HDFS/HIVE/HBase/Impala/SparkSQL/SparkStream<br> 
-&emsp;&diams; Kudu/Splice Machine<br>
-&emsp;&diams; Kafka/Akka/NiFi<br>
+&emsp;&diams; Kudu<br>
+&emsp;&diams; Akka/NiFi<br>
 &emsp;&diams; Spring Boot/Spring Data JDBC<br>
 &emsp;&diams; Jersey/Apache CXF/RESTful<br>
 &emsp;&diams; XML/JSON<br>
