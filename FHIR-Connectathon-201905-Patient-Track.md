@@ -49,9 +49,9 @@ Patient Track 201901: http://wiki.hl7.org/index.php?title=201901_Patient_Track<b
 &emsp;&diams; Criteria: Pass all assertions and validations which include (a) HTTP status returned is 200 (OK), (b) HTTP Header Content-Type is returned with correct value, (c) returned resource type is Bundle, (d) the returned Bundle conforms to the base FHIR Bundle profile, (e) the Bundle type is searchset, and (f) the Bundle total value matches the number of entries.
 7) Delete/Remove a patient<br>
 &emsp;&diams; Criteria: Pass all assertions and validations which include (a) HTTP status returned is 204 (No Content), (b) after attempting to read patient an HTTP status 410 (Gone) is returned, and (c) after attempting to search patient an HTTP status 200 (OK) is returned, the HTTP Content-Type is returned with the correct value, returned resource type is Bundle, and the returned Bundle contains no entries.
-8) Non-Versioning Opeartion<br>
+8) Non-versioning patient operation with a single TestScript execution<br>
 &emsp;&diams; Action: Perform all of the test scenarios listed above on the FHIR server which include (1) create a patient, (2) update the patients birth date, (3) retrieve the current patient, (4) search for the patient by identifier, given and family name and (5) delete the patient
-9) 
-
+9) All patient operation with a single TestScript execution<br> 
+&emsp;&diams; Action: Perform all of the test scenarios listed above on the FHIR server which include (1) create a patient, (2) update the patients birth date, (3) retrieve the current patient, (4) retrieve the patient history, (5) retrieve each version of the patient, (6) search for the patient by identifier, given and family name and (7) delete the patient.
 
 
