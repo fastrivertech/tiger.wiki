@@ -38,10 +38,10 @@ Patient Track 201901: http://wiki.hl7.org/index.php?title=201901_Patient_Track<b
 2) Modify/Update a patient<br>
 &emsp;&diams; Action: Update an existing patient on the FHIR server with a new birth date<br>
 &emsp;&diams; Criteria: Pass all assertions and validations which include (a) HTTP status returned is 200 (OK), (b) HTTP Header Content-Type is returned with correct value, (c) updated patient can be retrieved and HTTP status 200 (OK) is returned, (d) retrieved patient conforms to base FHIR Patient profile => need to support profile?
-3) Read a patient
+3) Read a patient<br>
 &emsp;&diams; Criteria: Pass all assertions and validations which include (a) HTTP status returned is 200 (OK), (b) HTTP Header Content-Type is returned with correct value, (c) retrieved patient conforms to base FHIR Patient profile => need to support profile?
-4) Read patient history
+4) Read patient history<br>
 &emsp;&diams; Criteria: Pass all assertions and validations which include (a) HTTP status returned is 200 (OK), (b) HTTP Header Content-Type is returned with correct value, (c) returned resource type is Bundle, (d) the returned Bundle conforms to the base FHIR Bundle profile, (e) the Bundle type is history, (f) the Bundle contains at least 2 entries and (g) the Bundle total value matches the number of entries
-5) Read patient version
+5) Read patient version<br>
 &emsp;&diams; Criteria:l passes all assertions and validations for both versions of the patient which include (a) HTTP status returned is 200 (OK), (b) HTTP Header Content-Type is returned with correct value, (c) returned resource conforms to base FHIR Patient profile => need to support profile?
 6) 
