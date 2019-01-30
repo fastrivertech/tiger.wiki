@@ -1,12 +1,21 @@
 ### Tech Stacks
-* Java 10+ / Java Stream
-* HAPI FHIR
-* Cloudera/HDFS/HIVE/HBase/Impala/Spark SQL /Spark Stream 
+* Java 10+ 
+* Java EE 8
+* EclispeLink 2.7
+  JPA 2.2 - JSR 338
+  JAXB 2.3 - JSR 222
+  Java API for JSON Processing (JSON-P) 1.0 - JSR 353
+  Service Data Objects (SDO) 2.11 - JSR 235
+* Jersey 2.27 
+  JAX-RS 2.1
+* Tomcat 9.0.12
+* HAPI FHIR 3.4.0
+
+* Cloudera/HDFS/HIVE/HBase/Impala/SparkSQL/SparkStream 
 * Kudu/Splice Machine
 * Kafka/Akka/NiFi
 * Spring Boot/Spring Data JDBC
 * Jersey/Apache CXF/RESTful
-* Tomcat
 * XML/JSON
 * NodeJS/CSS3/HTML5
 * Banana/Kabana UI/Solr
@@ -14,12 +23,13 @@
 * R/Python
 
 ### Dev Environment
-* Maven
+* Maven 3.5.4
+* Swagger 2.0.39
+* SVN / SlikSvn 1.9.7 / TortoiseSVN 1.10.1
+
 * Jira
-* SVN
 * Husdon 
 * Maven Artifactory
 * Sonar
-* Swagger
 * Mockito
 
