@@ -1,5 +1,5 @@
 ### Tech Stacks
-&emsp;&diams; Java 10+<br> 
+&emsp;&diams; Java 11+<br> 
 &emsp;&diams; Java EE 8<br>
 &emsp;&diams; EclispeLink 2.7<br>
 &emsp;&emsp;&emsp;JPA 2.2 - JSR 338<br>
