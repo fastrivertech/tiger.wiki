@@ -1,7 +1,7 @@
 ### Tech Stacks
 &emsp;&diams; Java 11+<br> 
 &emsp;&diams; Java EE 8<br>
-&emsp;&diams; EclispeLink 2.7<br>
+&emsp;&diams; EclispeLink 2.7.2<br>
 &emsp;&emsp;&emsp;JPA 2.2 - JSR 338<br>
 &emsp;&emsp;&emsp;JAXB 2.3 - JSR 222<br>
 &emsp;&emsp;&emsp;Java API for JSON Processing (JSON-P) 1.0 - JSR 353<br>
