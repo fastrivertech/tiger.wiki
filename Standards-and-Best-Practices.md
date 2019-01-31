@@ -13,7 +13,7 @@ https://wiki.sei.cmu.edu/confluence/display/java/SEI+CERT+Oracle+Coding+Standard
 * Defensive Programming
 https://wiki.sei.cmu.edu/confluence/display/java/2.+Defensive+Programming
 * Offensive Programming
-
+http://codingsoul.de/2016/07/05/coding-principles-the-difference-between-defensive-and-offensive-programming/
 * Programming Design Principles SOLID<br>
 http://pl.cs.jhu.edu/oose/lectures/design-principles.shtml
 https://www.oodesign.com/design-principles.html
