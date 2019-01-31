@@ -15,7 +15,7 @@ https://wiki.sei.cmu.edu/confluence/display/java/2.+Defensive+Programming
 * Offensive Programming
 http://codingsoul.de/2016/07/05/coding-principles-the-difference-between-defensive-and-offensive-programming/
 * Programming Design Principles SOLID<br>
-http://pl.cs.jhu.edu/oose/lectures/design-principles.shtml
+http://pl.cs.jhu.edu/oose/lectures/design-principles.shtml <br>
 https://www.oodesign.com/design-principles.html
 * PHI Handling
 * RESTful API Standards and Best Practice<br>
