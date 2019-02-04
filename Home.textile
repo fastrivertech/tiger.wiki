@@ -18,7 +18,7 @@ This is the project Agile plan page.
 * Sprint4: Support elements array and object serialization and deserialization (done)
 * Sprint5: Support resource, system resource and domain resource tables (done)  
 * Sprint6: Support extensions of resource and element
-&emsp;&diams; Story1:  Extend patient resource and patient elements -> (done)
+&emsp;&diams; Story1:  Extend patient resource and patient elements (done)
 &emsp;&diams; Story2:  Extend child objects and child object elements
 * Sprint7: Setup Splice Machine Enterprise Edition (status: in progress)
 &emsp;&diams; Story1:  Install and setup Splice Machine Enterprise Edition
@@ -39,7 +39,7 @@ This is the project Agile plan page.
 <b>Epic7: Analytics API</b> (TBD)<br>
 
 <b>Epic8: Post Demo</b>
-* Sprint1: Switch to SP community edition (2 days - done)
+* Sprint1: Switch to SP community edition (done)
 * Sprint2: Re-factor search code and comprehensive test of all supported parameters (base: Patient) (2 days)
 * Sprint3: Move to AWS cloud (3 days)
 * Sprint4: Enhance RealTime Discovery App (5 days)
