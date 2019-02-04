@@ -2,7 +2,7 @@ Patient Track 201901: http://wiki.hl7.org/index.php?title=201901_Patient_Track<b
 
 <b>Pre-Requisites</b>
 1)  Code Refactoring (done partially)
-2)  FHIR R4
+2)  FHIR R4 (3 days)
 3)  Recommended testing server: http://wiki.hl7.org/index.php?title=Publicly_Available_FHIR_Servers_for_testing
 4)  JSON format only
 5)  FHIR server SHALL support the capabilities interaction: http://build.fhir.org/http.html#capabilities (5 days)
