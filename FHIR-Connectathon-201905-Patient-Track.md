@@ -1,16 +1,16 @@
 Patient Track 201901: http://wiki.hl7.org/index.php?title=201901_Patient_Track<br>
 
 <b>Pre-Requisites</b>
-1)  Code Refactoring
+1)  Code Refactoring (done partially)
 2)  FHIR R4
 3)  Recommended testing server: http://wiki.hl7.org/index.php?title=Publicly_Available_FHIR_Servers_for_testing
 4)  JSON format only
-5)  FHIR server SHALL support the capabilities interaction: http://build.fhir.org/http.html#capabilities
-6)  FHIR server SHALL support Bundle resource
-7)  FHIR server SHALL support the history of a resource
-8)  FHIR server SHALL support a soft deletion
-9)  FHIR server SHALL support the versioning of a resource (level 2)
-10)  SHALL use TestScript resources to test FHIR server: https://touchstone.aegis.net/touchstone (level 2)
+5)  FHIR server SHALL support the capabilities interaction: http://build.fhir.org/http.html#capabilities (5 days)
+6)  FHIR server SHALL support Bundle resource (2 days)
+7)  FHIR server SHALL support the history of a resource (5 days)
+8)  FHIR server SHALL support a soft deletion (2 days)
+9)  FHIR server SHALL support the versioning of a resource (level 2) (refer to 7)
+10)  SHALL use TestScript resources to test FHIR server: https://touchstone.aegis.net/touchstone (level 2) (5 days)
 11)  FHIR server SHALL support profile (?) (level 2)
 
 <b>Level 1</b>
