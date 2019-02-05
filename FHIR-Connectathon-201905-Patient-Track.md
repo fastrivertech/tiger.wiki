@@ -7,7 +7,7 @@ Patient Track 201901: http://wiki.hl7.org/index.php?title=201901_Patient_Track<b
 4)  JSON format only
 5)  FHIR server SHALL support the capabilities interaction: http://build.fhir.org/http.html#capabilities (5 days)
 6)  FHIR server SHALL support Bundle resource (done)
-7)  FHIR server SHALL support the history of a resource (5 days: transaction table + transaction manager)
+7)  FHIR server SHALL support the history of a resource (5 days: transaction table (done) + transaction manager)
 8)  FHIR server SHALL support the versioning of a resource (level 2) (refer to 7)
 9)  FHIR server SHALL support a soft deletion (2 days: resource extension)
 10) SHALL use TestScript resources to test FHIR server: https://touchstone.aegis.net/touchstone (level 2) (5 days)
