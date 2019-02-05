@@ -14,19 +14,19 @@ Patient Track 201901: http://wiki.hl7.org/index.php?title=201901_Patient_Track<b
 11) FHIR server SHALL support profile (?) (level 2)
 
 <b>Level 1</b>
-1) Register a new patient <br> 
+1) Register a new patient <br> (2 days)
 &emsp;&diams; Action: The patient resource logical Id is unique and can be assigned by either a client or the server.<br> 
 &emsp;&diams; Bonus Point #1: The patient resource has an extension(s). => does not say whether a child object needs to be extended.  
-2) Update a patient <br>
+2) Update a patient <br> (2 days)
 &emsp;&diams; Action: Retrieve the patient by its logical Id, then update it.<br>
 &emsp;&diams; Bonus Point #1: Update a patient that has extensions, but leaving the extension untouched<br>  
 &emsp;&diams; Bonus Point #2: Update a patient that has extensions, but updating the extension also  
 3) Retrieve patient history <br>
 &emsp;&diams; Action: Search the history of a patient<br> 
 &emsp;&diams; Bonus Point #1: The UI allows the user to display previous versions of the patient. => need to understand more    
-4) Search for a patient on name <br>
+4) Search for a patient on name <br> (3 days)
 &emsp;&diams; Action: Search for patients with a given name   
-5) Delete a patient <br>
+5) Delete a patient <br> (1 days)
 &emsp;&diams; Action: Delete the patient with a given logical id, failed to search for the patient by its id. 
 
 <b>Level 2</b><br>
