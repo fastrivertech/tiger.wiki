@@ -5,7 +5,7 @@ Patient Track 201901: http://wiki.hl7.org/index.php?title=201901_Patient_Track<b
 2)  FHIR R4 (3 days)
 3)  Recommended testing server: http://wiki.hl7.org/index.php?title=Publicly_Available_FHIR_Servers_for_testing
 4)  JSON format only
-5)  FHIR server SHALL support the capabilities interaction: http://build.fhir.org/http.html#capabilities (5 days)
+5)  FHIR server SHALL support the capabilities interaction: http://build.fhir.org/http.html#capabilities (4 days)
 6)  FHIR server SHALL support Bundle resource (done)
 7)  FHIR server SHALL support the history of a resource (5 days: transaction table (done) + transaction manager)
 8)  FHIR server SHALL support the versioning of a resource (level 2) (refer to 7)
@@ -17,7 +17,7 @@ Patient Track 201901: http://wiki.hl7.org/index.php?title=201901_Patient_Track<b
 1) Register a new patient (2 days) <br> 
 &emsp;&diams; Action: The patient resource logical Id is unique and can be assigned by either a client or the server.<br> 
 &emsp;&diams; Bonus Point #1: The patient resource has an extension(s). => does not say whether a child object needs to be extended.  
-2) Update a patient (2 days) <br> 
+2) Update a patient (3 days) <br> 
 &emsp;&diams; Action: Retrieve the patient by its logical Id, then update it.<br>
 &emsp;&diams; Bonus Point #1: Update a patient that has extensions, but leaving the extension untouched<br>  
 &emsp;&diams; Bonus Point #2: Update a patient that has extensions, but updating the extension also  
