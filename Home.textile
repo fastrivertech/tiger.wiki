@@ -40,7 +40,6 @@ This is the project Agile plan page.
 
 <b>Epic8: Post Demo</b>
 * Switch to SP community edition (done)
-* Re-factor search code and comprehensive test of all supported parameters (base: Patient) (2 days)
 * Move to AWS cloud (3 days)
 * Enhance RealTime Discovery App (5 days)
 * Enhance DataLake App (5 days)
