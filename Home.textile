@@ -45,7 +45,3 @@ This is the project Agile plan page.
 * Sprint4: Enhance RealTime Discovery App (5 days)
 * Sprint5: Enhance DataLake App (5 days)
 * Sprint6: Patient Volume (4 days)
-* Sprint7: Patient track TestScript:
-
-
-
