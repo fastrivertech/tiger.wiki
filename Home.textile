@@ -39,9 +39,9 @@ This is the project Agile plan page.
 <b>Epic7: Analytics API</b> (TBD)<br>
 
 <b>Epic8: Post Demo</b>
-* Sprint1: Switch to SP community edition (done)
-* Sprint2: Re-factor search code and comprehensive test of all supported parameters (base: Patient) (2 days)
-* Sprint3: Move to AWS cloud (3 days)
-* Sprint4: Enhance RealTime Discovery App (5 days)
-* Sprint5: Enhance DataLake App (5 days)
-* Sprint6: Patient Volume (4 days)
+* Switch to SP community edition (done)
+* Re-factor search code and comprehensive test of all supported parameters (base: Patient) (2 days)
+* Move to AWS cloud (3 days)
+* Enhance RealTime Discovery App (5 days)
+* Enhance DataLake App (5 days)
+* Patient Volume (4 days)
