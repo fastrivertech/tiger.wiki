@@ -9,7 +9,7 @@ This is the project Agile plan page.
 <b>Epic5: UI and Monitoring</b><br>
 <b>Epic6: Data Lake Service</b> (done)<br>
 <b>Epic7: Analytics API</b><br>
-<b>Epic8: Post Demo</b><br>
+<b>Epic8: Post Demo</b>
 * Switch to SP community edition (done)
 * Move to AWS cloud (3 days)
 * Enhance RealTime Discovery App (5 days)
