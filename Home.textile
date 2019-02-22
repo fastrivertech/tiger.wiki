@@ -2,17 +2,17 @@ Welcome to Tiger project!
 
 This is the project Agile plan page.
 
-<b>Epic1: High-Level Design (done)</b>
-<b>Epic2: Patient Resource End2End (done)</b>
-<b>Epic3: FHIR Connectathon 201905 Patient Track</b><br>
+<b>Epic1: High-Level Design</b> (done)<br>
+<b>Epic2: Patient Resource End2End</b> (done)<br>
+<b>Epic3: FHIR Connectathon 201905 Patient Track</b> (in progress)<br>
 <b>Epic4: FHIR Stream Flow</b> (done)<br>
-<b>Epic5: UI and Monitoring</b>
+<b>Epic5: UI and Monitoring</b><br>
 <b>Epic6: Data Lake Service</b> (done)<br>
-<b>Epic7: Analytics API</b> (TBD)<br>
-<b>Epic8: Post Demo</b>
+<b>Epic7: Analytics API</b><br>
+<b>Epic8: Post Demo</b><br>
 * Switch to SP community edition (done)
 * Move to AWS cloud (3 days)
 * Enhance RealTime Discovery App (5 days)
 * Enhance DataLake App (5 days)
-* Patient Volume (4 days)
-<b>Epic9: FHIR Based Patient Registry</b>
+* Patient Volume (4 days)<br>
+<b>Epic9: FHIR Based Patient Registry</b><br>
