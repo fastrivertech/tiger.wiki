@@ -1,7 +1,5 @@
 Welcome to Tiger project! 
 
-This is the project Agile plan page.
-
 <b>Epic1: High-Level Design</b> (done)<br>
 <b>Epic2: Patient Resource End2End</b> (done)<br>
 <b>Epic3: FHIR Connectathon 201905 Patient Track</b> (in progress)<br>
