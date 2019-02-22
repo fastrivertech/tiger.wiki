@@ -26,3 +26,5 @@ This is the project Agile plan page.
 * Enhance RealTime Discovery App (5 days)
 * Enhance DataLake App (5 days)
 * Patient Volume (4 days)
+
+<b>Epic9: FHIR Based Patient Registry</b>
