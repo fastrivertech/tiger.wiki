@@ -4,18 +4,7 @@ This is the project Agile plan page.
 
 <b>Epic1: High-Level Design (done)</b>
 
-<b>Epic2: Patient Resource End2End (status: in progress)</b>
-* Sprint1: Setup Splice Machine community edition (done) <br>
-* Sprint2: Basic framework of patient resource End2End  (done) <br>
-* Sprint3: Patient Search (done) <br>
-* Sprint4: Support elements array and object serialization and deserialization (done)
-* Sprint5: Support resource, system resource and domain resource tables (done)  
-* Sprint6: Support extensions of resource and element
-&emsp;&diams; Story1:  Extend patient resource and patient elements (done)
-&emsp;&diams; Story2:  Extend child objects and child object elements
-* Sprint7: Setup Splice Machine Enterprise Edition (status: in progress)
-&emsp;&diams; Story1:  Install and setup Splice Machine Enterprise Edition
-&emsp;&diams; Story2:  Create the fhir schema 
+<b>Epic2: Patient Resource End2End (done)</b>
 
 <b>Epic3: FHIR Connectathon 201905 Patient Track</b><br>
 &emsp;&diams; Story1: splice machine (done)
