@@ -32,3 +32,6 @@ http://cxf.apache.org/<br>
 **Tools**<br>
 https://www.lucidchart.com
 
+** SyntheaTM Patient Generator<br>
+https://github.com/synthetichealth/synthea
+https://synthetichealth.github.io/synthea/
