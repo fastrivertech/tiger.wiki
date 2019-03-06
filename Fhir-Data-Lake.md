@@ -3,7 +3,9 @@
    https://www.cloudera.com/downloads/quickstart_vms/5-13.html
 
 2) Download and Install Oracle VirtualBox 6.0.4 Windows Platform 
-  https://www.virtualbox.org/wiki/Downloads
+   https://www.virtualbox.org/wiki/Downloads
 
 3) Load Cloudera Quickstart VM 5.13 from Oracle VirtualBox by Increasing Memory to 8GB
 
+4) Create FRT Fhir Patient Data Lake Root Folder
+   hadoop fs -mkdir -r /user/cloudera/frt/datalake/patient
