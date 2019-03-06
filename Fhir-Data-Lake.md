@@ -18,4 +18,4 @@
 *    http://localhost:7180
 *    userId/password: cloudera/cloudera
 
-7) Enable Kafka 
+7) Install Kafka
