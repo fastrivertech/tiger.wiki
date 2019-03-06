@@ -1,0 +1,7 @@
+
+1) Download and Install QuickStarts for CDH 5.13 Virtual Box Platform
+   https://www.cloudera.com/downloads/quickstart_vms/5-13.html
+
+2) Download and Install Oracle VirtualBox 6.0.4 Windows Platform 
+  https://www.virtualbox.org/wiki/Downloads
+
