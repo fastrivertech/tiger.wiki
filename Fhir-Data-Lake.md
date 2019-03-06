@@ -14,4 +14,8 @@
 5) Create FRT Fhir Patient Data Lake Root Folder
    hadoop fs -mkdir -r /user/cloudera/frt/datalake/fhir/patient
 
-6) Enable Kafka 
+6) Access to Cloudera Manager 
+   http://localhost:7180
+   userId/password: cloudera/cloudera
+
+7) Enable Kafka 
