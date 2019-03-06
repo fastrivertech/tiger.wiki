@@ -5,3 +5,5 @@
 2) Download and Install Oracle VirtualBox 6.0.4 Windows Platform 
   https://www.virtualbox.org/wiki/Downloads
 
+3) Load Cloudera Quickstart VM 5.13 from Oracle VirtualBox by Increasing Memory to 8GB
+
