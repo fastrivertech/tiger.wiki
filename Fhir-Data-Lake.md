@@ -8,4 +8,4 @@
 3) Load Cloudera Quickstart VM 5.13 from Oracle VirtualBox by Increasing Memory to 8GB
 
 4) Create FRT Fhir Patient Data Lake Root Folder
-   hadoop fs -mkdir -r /user/cloudera/frt/datalake/fhir/Patient
+   hadoop fs -mkdir -r /user/cloudera/frt/datalake/fhir/patient
