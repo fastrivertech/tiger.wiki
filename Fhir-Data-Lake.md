@@ -9,5 +9,9 @@
 *    Memory to 8GB
 *    Number of CPU to 2 
 
-4) Create FRT Fhir Patient Data Lake Root Folder
+4) Run Launch Cloudera Express on Desktop
+
+5) Create FRT Fhir Patient Data Lake Root Folder
    hadoop fs -mkdir -r /user/cloudera/frt/datalake/fhir/patient
+
+6) Enable Kafka 
