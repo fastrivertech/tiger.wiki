@@ -15,7 +15,7 @@
    hadoop fs -mkdir -r /user/cloudera/frt/datalake/fhir/patient
 
 6) Access to Cloudera Manager 
-   http://localhost:7180
-   userId/password: cloudera/cloudera
+*    http://localhost:7180
+*    userId/password: cloudera/cloudera
 
 7) Enable Kafka 
