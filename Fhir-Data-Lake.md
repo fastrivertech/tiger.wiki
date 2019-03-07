@@ -38,6 +38,10 @@
    * default port 9092 and broker.id = 0
    
 10) Install Kafka from Parcel (Optional)
-   * Refer to the section of Installing or Upgrading Kafka from a Parcel:
-     https://www.cloudera.com/documentation/kafka/latest/topics/kafka_installing.html
-   * Add Remote Parcel Repository URL:http://archive.cloudera.com/kafka/parcels/3.0.0/
+    * Refer to the section of Installing or Upgrading Kafka from a Parcel:
+      https://www.cloudera.com/documentation/kafka/latest/topics/kafka_installing.html
+    * Add Remote Parcel Repository URL:http://archive.cloudera.com/kafka/parcels/3.0.0/
+
+11)  Access Between VirtualBox and Host
+     * Set Adapter 1 NAT 
+     * Set Adpater 2 Host-only Adapter
