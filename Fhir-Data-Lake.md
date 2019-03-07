@@ -18,4 +18,17 @@
    * http://localhost:7180
    * userId/password: cloudera/cloudera
 
-7) Install Kafka
+7) Upgrade to CDH 5.13.0-1.CHD5.13.0.p0.29  
+   * Download and activate from Hosts/Parcels/ of Cloudera Manager
+   * Restart Service
+ 
+8) Disable Services Unneeded 
+   Hue/Impala/Key-Value Store/Oozie/Solr/Sqoop1/Sqoop2  
+
+9) Install Kafka from command line
+   * sudo yum clean all
+   * sudo yum install kafka
+   * sudo yum install kafka-server
+   * sudo service kafka-server start/stop
+   * setting under /etc/kafka/conf/server.properties
+ 
