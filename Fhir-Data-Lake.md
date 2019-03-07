@@ -33,7 +33,7 @@
    * setting under /etc/kafka/conf/server.properties
    * default port 9092 and broker.id = 0
    
-10) Install Kafka from Parcel
+10) Install Kafka from Parcel (Optional)
    * Refer to the section of Installing or Upgrading Kafka from a Parcel:
      https://www.cloudera.com/documentation/kafka/latest/topics/kafka_installing.html
    * Add Remote Parcel Repository URL:http://archive.cloudera.com/kafka/parcels/3.0.0/
