@@ -25,7 +25,9 @@
 8) Disable Services Unneeded 
    * Hue/Impala/Key-Value Store/Oozie/Solr/Sqoop1/Sqoop2  
 
-9) Install Kafka from command line
+9) Install Kafka from the command line
+   * Refer to the section of Installing or Upgrading Kafka from a Parcel:
+     https://www.cloudera.com/documentation/kafka/latest/topics/kafka_installing.html
    * sudo yum clean all
    * sudo yum install kafka
    * sudo yum install kafka-server
