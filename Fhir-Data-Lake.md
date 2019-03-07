@@ -34,6 +34,7 @@
    * sudo service kafka-server start/stop
    * default configuration under /etc/kafka/conf/server.properties
    * default data under /var/lib/kafka
+   * default binaries under /usr/bin
    * default port 9092 and broker.id = 0
    
 10) Install Kafka from Parcel (Optional)
