@@ -31,4 +31,5 @@
    * sudo yum install kafka-server
    * sudo service kafka-server start/stop
    * setting under /etc/kafka/conf/server.properties
- 
+   * default port 9092 and broker.id = 0
+   
