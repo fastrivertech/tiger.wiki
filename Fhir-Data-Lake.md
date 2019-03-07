@@ -12,7 +12,7 @@
 4) Run Launch Cloudera Express on Desktop
 
 5) Create FRT Fhir Patient Data Lake Root Folder
-   hadoop fs -mkdir -r /user/cloudera/frt/datalake/fhir/patient
+   * hadoop fs -mkdir -r /user/cloudera/frt/datalake/fhir/patient
 
 6) Access to Cloudera Manager 
    * http://localhost:7180
@@ -23,7 +23,7 @@
    * Restart Service
  
 8) Disable Services Unneeded 
-   Hue/Impala/Key-Value Store/Oozie/Solr/Sqoop1/Sqoop2  
+   * Hue/Impala/Key-Value Store/Oozie/Solr/Sqoop1/Sqoop2  
 
 9) Install Kafka from command line
    * sudo yum clean all
