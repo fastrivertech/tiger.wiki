@@ -49,7 +49,7 @@
 12)  Create Shared Folder between VirtualBox and Host
      * create a shared folder from Oracle VM VirtualBox Manager/Settings/Shared Folders 
        with Folder Name = 'shared' and enabled Auto-mount and Make permanent
-     * run command on VM
+     * run command on VM: 
        sudo mount -t vboxsf /home/cloudera/shared shared
 
          
