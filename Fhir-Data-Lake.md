@@ -12,6 +12,7 @@
 4) Run Launch Cloudera Express on Desktop
 
 5) Create FRT Fhir Patient Data Lake Root Folder
+   * disable safemode: sudo -u hdfs hdfs dfsadmin -safemode leave
    * hadoop fs -mkdir -r /user/cloudera/frt/datalake/fhir/patient
 
 6) Access to Cloudera Manager 
