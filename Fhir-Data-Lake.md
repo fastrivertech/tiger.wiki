@@ -33,10 +33,12 @@
    * sudo yum install kafka
    * sudo yum install kafka-server
    * sudo service kafka-server start/stop
-   * default configuration under /etc/kafka/conf/server.properties
+   * configuration under /etc/kafka/conf/server.properties
+   * reset default port 9092 and broker.id = 0
+   * resset listeners=PLAINTEXT:192.168.56.103:9092
+   * restart kafka-server
    * default data under /var/lib/kafka
    * default binaries under /usr/bin
-   * default port 9092 and broker.id = 0
    
 10) Install Kafka from Parcel (Optional)
     * Refer to the section of Installing or Upgrading Kafka from a Parcel:
