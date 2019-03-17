@@ -39,7 +39,8 @@
    * restart kafka-server
    * default data under /var/lib/kafka
    * default binaries under /usr/bin
-   
+   * default logs under /var/log/kafka
+
 10) Install Kafka from Parcel (Optional)
     * Refer to the section of Installing or Upgrading Kafka from a Parcel:
       https://www.cloudera.com/documentation/kafka/latest/topics/kafka_installing.html
