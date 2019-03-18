@@ -16,7 +16,7 @@
 * [FRT_HOME]\stream\scripts\create-discovery-topic.bat
 
 ### Feed Fhir Messages to FhirTopic
-* Put messages in file in [FRT_HOME]\data
+* Put messages (patient.json) in [FRT_HOME]\data
 * [FRT_HOME]\bin\fhir-stream-writer.bat ..\data
 
 ### Start Fhir Discovery
