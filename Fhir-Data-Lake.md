@@ -41,6 +41,9 @@
    * default binaries under /usr/bin
    * default logs under /var/log/kafka
 
+   * default spark configuration under /etc/spark
+   * default spark installation under /usr/lib/spark
+
 10) Install Kafka from Parcel (Optional)
     * Refer to the section of Installing or Upgrading Kafka from a Parcel:
       https://www.cloudera.com/documentation/kafka/latest/topics/kafka_installing.html
