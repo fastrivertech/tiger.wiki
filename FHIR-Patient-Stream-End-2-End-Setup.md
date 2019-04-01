@@ -41,7 +41,7 @@ control-center is [UP] <br>
   * CLI v5.1.2, Server v5.1.2 located at http://localhost:8088
   * type show topics to see all the created KAFKA topics (including internal topics)
   * Create KSQL stream from topic:
-> CREATE STREAM FHIR_PATIENT_STREAM_GREAT \ <br>
+> CREATE STREAM FHIR_PATIENT_STREAM \ <br>
    (resourceType VARCHAR, \ <br>
    id VARCHAR, \ <br>
    text VARCHAR, \ <br>
@@ -63,6 +63,13 @@ control-center is [UP] <br>
    link VARCHAR  ) \ <br>
   WITH (KAFKA_TOPIC='FhirTopic', \ <br>
         VALUE_FORMAT='JSON'); <br>
+    * Create KSQL aggregate tables, as shown below:
+> CREATE TABLE PATIENT_GENDER_GRP_TABLE AS \ <br>
+  SELECT gender, \ <br>
+         COUNT(*) \ <br>
+  FROM FHIR_PATIENT_STREAM \ <br>
+  WINDOW SESSION (120 SECONDS) \ <br>
+  GROUP BY gender; <br>
 
 # Grafana Monitor Data Flows (Analytics)
 # Download Grafana from : https://grafana.com/grafana/download
