@@ -13,22 +13,23 @@
 > [ec2-user@ip-172-31-35-66 bin]$ ./confluent start <br>
 This CLI is intended for development only, not for production <br>
 https://docs.confluent.io/current/cli/index.html <br>
-
-Using CONFLUENT_CURRENT: /tmp/confluent.QNUGgvqc
-Starting zookeeper
-zookeeper is [UP]
-Starting kafka
-kafka is [UP]
-Starting schema-registry
-schema-registry is [UP]
-Starting kafka-rest
-kafka-rest is [UP]
-Starting connect
-connect is [UP]
-Starting ksql-server
-ksql-server is [UP]
-Starting control-center
-control-center is [UP]
+<br>
+Using CONFLUENT_CURRENT: /tmp/confluent.QNUGgvqc <br>
+Starting zookeeper <br>
+zookeeper is [UP] <br>
+Starting kafka <br>
+kafka is [UP] <br>
+Starting schema-registry <br>
+schema-registry is [UP] <br>
+Starting kafka-rest <br>
+kafka-rest is [UP] <br>
+Starting connect <br>
+connect is [UP] <br>
+Starting ksql-server <br>
+ksql-server is [UP] <br>
+Starting control-center <br>
+control-center is [UP] <br>
+ <br>
 
 # Create Data Flows
 # Grafana Monitor Data Flows (Analytics)
