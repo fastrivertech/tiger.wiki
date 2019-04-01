@@ -43,6 +43,7 @@ control-center is [UP] <br>
 sudo yum localinstall grafana-6.0.2-1.x86_64.rpm <br>
 # Start Grafana:
 > sudo service grafana-server start <br>
+# open Grafana URL in a browser (e.g. on a remote machine): http://ec2-54-245-16-111.us-west-2.compute.amazonaws.com:3000
 
 ## Create Patient Stream Analytics Dashboard
 
