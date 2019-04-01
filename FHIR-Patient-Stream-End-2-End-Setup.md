@@ -120,7 +120,7 @@ ksql> show tables;<br>
     * From Control Center Web GUI or
     * Using Confluent CLI: 
       * Go to Confluent Install Dir<br>
-> ./bin/kafka-topics --zookeeper localhost:2181 --create --topic FhirTopic \ <br>
+> bin/kafka-topics --zookeeper localhost:2181 --create --topic FhirTopic \ <br>
    --partitions 1 --replication-factor 1 <br>
       * Response looks like below:<br>
 > Created topic "FhirTopic"<br>
