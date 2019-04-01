@@ -120,24 +120,20 @@ ksql> show tables;<br>
     * From Control Center Web GUI or
     * Using Confluent CLI: 
       * Go to Confluent Install Dir<br>
-> ./bin/kafka-topics --zookeeper localhost:2181 --create --topic FhirTopic \ <br>
->    --partitions 1 --replication-factor 1 <br>
-
-      * Response looks like below:<br>
-> Created topic "FhirTopic"<br>
-
-    * Customize Schema Registry Config and File Sink Connect Config to Use JSON Format:
-      * cd <CONFLUENT-HOME>
-      * cp ./etc/schema-registry/connect-avro-standalone.properties ./etc/schema-registry/connect-json-standalone.properties
-      * open connect-json-standalone.properties in an editor
-      * locate the following parameters and make the changes as shown below:
-      * FROM:
-
+        * ./bin/kafka-topics --zookeeper localhost:2181 --create --topic FhirTopic --partitions 1 --replication-factor 1
+      * Response looks like below:
+        * Created topic "FhirTopic"
+      * Customize Schema Registry Config and File Sink Connect Config to Use JSON Format:
+        * cd <CONFLUENT-HOME>
+        * cp ./etc/schema-registry/connect-avro-standalone.properties ./etc/schema-registry/connect-json-standalone.properties
+        * open connect-json-standalone.properties in an editor
+        * locate the following parameters and make the changes as shown below:<br>
+> FROM:<br>
 > key.converter=io.confluent.connect.avro.AvroConverter<br>
 > key.converter.schema.registry.url=http://localhost:8081<br>
 > value.converter=io.confluent.connect.avro.AvroConverter<br>
 > value.converter.schema.registry.url=http://localhost:8081<br>
-      * TO:
+> TO:
 > key.converter=org.apache.kafka.connect.json.JsonConverter<br>
 > key.converter.schema.registry.url=http://localhost:8081<br>
 > key.converter.schemas.enable=false<br>
