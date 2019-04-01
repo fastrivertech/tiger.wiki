@@ -94,7 +94,27 @@ SELECT  \ <br>
    managingOrganization, \ <br>
    link \ <br>
 FROM FHIR_PATIENT_STREAM <br>
-
+   * Show Topics:<br>
+> ksql> show topics;<br>
+ Kafka Topic              | Registered | Partitions | Partition Replicas | Consumers | ConsumerGroups <br>
+---------------------------------------------------------------------------------------------------<br>
+FHIR_PATIENT_STREAM_DATA  | true       | 4          | 1                  | 0         | 0           <br>
+FhirTopic2                | true       | 1          | 1                  | 3         | 3           <br>
+PATIENT_GENDER_GRP_TABLE  | true       | 4          | 1                  | 0         | 0           <br>
+------------------------------------------------------------------------------------------<br>
+   * Show Streams:<br>
+> ksql> show streams; <br>
+ Stream Name              | Kafka Topic              | Format <br>
+-------------------------------------------------------------- <br>
+ FHIR_PATIENT_STREAM_DATA | FHIR_PATIENT_STREAM_DATA | JSON <br>
+ FHIR_PATIENT_STREAM      | FhirTopic2               | JSON <br>
+-------------------------------------------------------------- <br>
+   * Show Tables:<br>
+ksql> show tables;<br>
+ Table Name               | Kafka Topic              | Format | Windowed <br>
+------------------------------------------------------------------------- <br>
+ PATIENT_GENDER_GRP_TABLE | PATIENT_GENDER_GRP_TABLE | JSON   | true <br>
+------------------------------------------------------------------------- <br>
 
 # Grafana Monitor Data Flows (Analytics)
 # Download Grafana from : https://grafana.com/grafana/download
