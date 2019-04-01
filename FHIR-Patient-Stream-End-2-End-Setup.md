@@ -35,6 +35,34 @@ control-center is [UP] <br>
   * Where you can check system metrics, create KAFKA topics, KSQL streams/aggregate tables, KAFKA connects
  
 # Create Data Flows
+* From KAFKA CLI
+  * cd /home/ec2-user/confluent-5.1.2/bin
+  * ./ksql - this will enter ksql CLI mode - CLI will connect to KSQL server at: 
+  * CLI v5.1.2, Server v5.1.2 located at http://localhost:8088
+  * type show topics to see all the created KAFKA topics (including internal topics)
+  * Create KSQL stream from topic:
+> CREATE STREAM FHIR_PATIENT_STREAM_GREAT \ <br>
+   (resourceType VARCHAR, \ <br>
+   id VARCHAR, \ <br>
+   text VARCHAR, \ <br>
+   identifier VARCHAR, \ <br>
+   active BOOLEAN, \ <br>
+   name VARCHAR, \ <br>
+   telecom VARCHAR, \ <br>
+   gender VARCHAR, \ <br>
+   birthDate VARCHAR, \ <br>
+   _birthDate VARCHAR, \ <br>
+   deceaseBoolean BOOLEAN, \ <br>
+   address VARCHAR, \ <br>
+   photo VARCHAR, \ <br>
+   maritalStatus VARCHAR, \ <br>
+   contact VARCHAR, \ <br>
+   animal VARCHAR, \ <br>
+   communication VARCHAR, \ <br>
+   managingOrganization VARCHAR, \ <br>
+   link VARCHAR  ) \ <br>
+  WITH (KAFKA_TOPIC='FhirTopic', \ <br>
+        VALUE_FORMAT='JSON'); <br>
 
 # Grafana Monitor Data Flows (Analytics)
 # Download Grafana from : https://grafana.com/grafana/download
