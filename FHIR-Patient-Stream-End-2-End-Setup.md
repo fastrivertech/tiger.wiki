@@ -71,6 +71,30 @@ control-center is [UP] <br>
   FROM FHIR_PATIENT_STREAM \ <br>
   WINDOW SESSION (120 SECONDS) \ <br>
   GROUP BY gender; <br>
+   * Create KSQL CSAS (Create Stream As Select) with a destination topic name:<br>
+> CREATE STREAM FHIR_PATIENT_STREAM_DATA WITH (VALUE_FORMAT='JSON') AS \ <br>
+SELECT  \ <br>
+   resourceType, \ <br>
+   id, \ <br>
+   text, \ <br>
+   identifier, \ <br>
+   active, \ <br>
+   name, \ <br>
+   telecom, \ <br>
+   gender, \ <br>
+   birthDate, \ <br>
+   _birthDate, \ <br>
+   deceaseBoolean, \ <br>
+   address, \ <br>
+   photo, \ <br>
+   maritalStatus, \ <br>
+   contact, \ <br>
+   animal, \ <br>
+   communication, \ <br>
+   managingOrganization, \ <br>
+   link \ <br>
+FROM FHIR_PATIENT_STREAM <br>
+
 
 # Grafana Monitor Data Flows (Analytics)
 # Download Grafana from : https://grafana.com/grafana/download
