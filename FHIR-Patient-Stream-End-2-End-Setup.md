@@ -123,11 +123,11 @@ ksql> show tables;<br>
         * ./bin/kafka-topics --zookeeper localhost:2181 --create --topic FhirTopic --partitions 1 --replication-factor 1
       * Response looks like below:
         * Created topic "FhirTopic"
-      * Customize Schema Registry Config and File Sink Connect Config to Use JSON Format:
-        * cd <CONFLUENT-HOME>
-        * cp ./etc/schema-registry/connect-avro-standalone.properties ./etc/schema-registry/connect-json-standalone.properties
-        * open connect-json-standalone.properties in an editor
-        * locate the following parameters and make the changes as shown below:<br>
+  * Customize Schema Registry Config and File Sink Connect Config to Use JSON Format:
+    * cd <CONFLUENT-HOME>
+    * cp ./etc/schema-registry/connect-avro-standalone.properties ./etc/schema-registry/connect-json-standalone.properties
+    * Open connect-json-standalone.properties in an editor
+    * Locate the following parameters and make the changes as shown below:<br>
 > FROM:<br>
 > key.converter=io.confluent.connect.avro.AvroConverter<br>
 > key.converter.schema.registry.url=http://localhost:8081<br>
