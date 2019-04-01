@@ -39,12 +39,13 @@ control-center is [UP] <br>
 # Grafana Monitor Data Flows (Analytics)
 # Download Grafana from : https://grafana.com/grafana/download
 # Pick OS, e.g. linux 
-> wget https://dl.grafana.com/oss/release/grafana-6.0.2-1.x86_64.rpm <br>
-sudo yum localinstall grafana-6.0.2-1.x86_64.rpm <br>
+* wget https://dl.grafana.com/oss/release/grafana-6.0.2-1.x86_64.rpm
+* sudo yum localinstall grafana-6.0.2-1.x86_64.rpm <br>
 # Start Grafana:
-> sudo service grafana-server start <br>
-# open Grafana URL in a browser (e.g. on a remote machine): http://ec2-54-245-16-111.us-west-2.compute.amazonaws.com:3000
-
-## Create Patient Stream Analytics Dashboard
+* sudo service grafana-server start
+# Open Grafana URL in a browser (e.g. on a remote machine):
+* http://ec2-54-245-16-111.us-west-2.compute.amazonaws.com:3000
+  
+# Create Patient Stream Analytics Dashboard
 
 
