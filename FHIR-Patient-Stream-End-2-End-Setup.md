@@ -149,8 +149,7 @@ ksql> show tables;<br>
 > connector.class=FileStreamSink
 > tasks.max=1
 > file=/home/ec2-user/TOPIC_TO_FILE_SINK.txt
-> topics=FhirTopic2
-    * Add parameter settings as shown: <br> 
+> topics=FhirTopic2 <br>    * Add parameter settings as shown: <br> 
 > key.converter=org.apache.kafka.connect.storage.StringConverter
 > key.converter.schemas.enable=false
 > value.converter=org.apache.kafka.connect.json.JsonConverter
