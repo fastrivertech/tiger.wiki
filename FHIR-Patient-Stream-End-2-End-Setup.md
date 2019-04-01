@@ -13,7 +13,6 @@
 > [ec2-user@ip-172-31-35-66 bin]$ ./confluent start <br>
 This CLI is intended for development only, not for production <br>
 https://docs.confluent.io/current/cli/index.html <br>
-<br>
 Using CONFLUENT_CURRENT: /tmp/confluent.QNUGgvqc <br>
 Starting zookeeper <br>
 zookeeper is [UP] <br>
