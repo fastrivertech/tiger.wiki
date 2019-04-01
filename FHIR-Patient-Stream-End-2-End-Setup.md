@@ -111,7 +111,7 @@ PATIENT_GENDER_GRP_TABLE  | true       | 4          | 1                  | 0    
 -------------------------------------------------------------- <br>
    * Show Tables:<br>
 ksql> show tables;<br>
- Table Name               | Kafka Topic              | Format | Windowed <br>
+> Table Name               | Kafka Topic              | Format | Windowed <br>
 ------------------------------------------------------------------------- <br>
  PATIENT_GENDER_GRP_TABLE | PATIENT_GENDER_GRP_TABLE | JSON   | true <br>
 ------------------------------------------------------------------------- <br>
