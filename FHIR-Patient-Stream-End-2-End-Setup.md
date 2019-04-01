@@ -31,8 +31,8 @@ control-center is [UP] <br>
  <br>
 
 * Go to Control Center 
-  ** open URL in a browser (e.g. on a remote machine): http://ec2-54-245-16-111.us-west-2.compute.amazonaws.com:9021
-  ** Where you can check system metrics, create KAFKA topics, KSQL streams/aggregate tables, KAFKA connects
+  * Open URL in a browser (e.g. on a remote machine): http://ec2-54-245-16-111.us-west-2.compute.amazonaws.com:9021
+  * Where you can check system metrics, create KAFKA topics, KSQL streams/aggregate tables, KAFKA connects
  
 # Create Data Flows
 
