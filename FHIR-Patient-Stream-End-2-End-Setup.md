@@ -123,7 +123,7 @@ ksql> show tables;<br>
         * ./bin/kafka-topics --zookeeper localhost:2181 --create --topic FhirTopic --partitions 1 --replication-factor 1
       * Response looks like below:
         * Created topic "FhirTopic"
-  * Customize Schema Registry Config and File Sink Connect Config to Use JSON Format:
+  * Customize Schema Registry Config For JSON Format:
     * cd <CONFLUENT-HOME>
     * cp ./etc/schema-registry/connect-avro-standalone.properties ./etc/schema-registry/connect-json-standalone.properties
     * Open connect-json-standalone.properties in an editor
@@ -140,6 +140,21 @@ ksql> show tables;<br>
 > value.converter=org.apache.kafka.connect.json.JsonConverter<br>
 > value.converter.schema.registry.url=http://localhost:8081<br>
 > value.converter.schemas.enable=false<br>
+  * Customize KAFKA File Sink Connect Config For JSON Format:
+    * cd <CONFLUENT-HOME>
+    * cp ./etc/kafka/connect-file-sink.properties ./etc/kafka/connect-file-sink-no-schemas.properties
+    * Open connect-file-sink-no-schemas.properties in an editor
+    * Set connect name, class, task.max, file(destination), and source topic as below:<br>
+> name=fhir-patient-file-sink
+> connector.class=FileStreamSink
+> tasks.max=1
+> file=/home/ec2-user/TOPIC_TO_FILE_SINK.txt
+> topics=FhirTopic2
+    * Add parameter settings as shown: <br> 
+> key.converter=org.apache.kafka.connect.storage.StringConverter
+> key.converter.schemas.enable=false
+> value.converter=org.apache.kafka.connect.json.JsonConverter
+> value.converter.schemas.enable=false
 
 # From FhirToipic To JDBC Sink
 
