@@ -122,8 +122,10 @@ ksql> show tables;<br>
       * Go to Confluent Install Dir<br>
 > ./bin/kafka-topics --zookeeper localhost:2181 --create --topic FhirTopic \ <br>
    --partitions 1 --replication-factor 1 <br>
+
       * Response looks like below:<br>
 > Created topic "FhirTopic"<br>
+
     * Customize Schema Registry Config and File Sink Connect Config to Use JSON Format:<br>
       * cp <CONFLUENT-HOME>/etc/schema-registry/connect-avro-standalone.properties <CONFLUENT-HOME>/etc/schema-registry/connect-json-standalone.properties
       * locate the following parameters and make the changes shown below:<br>
