@@ -10,9 +10,9 @@
   * No need to customize the properties files for now, full confluent platform (including various services) should start out of the box
 # Start Confluent Platform
   * Go to /home/ec2-user/confluent-5.1.2/bin, and run ./confluent start
-> [ec2-user@ip-172-31-35-66 bin]$ ./confluent start
-This CLI is intended for development only, not for production
-https://docs.confluent.io/current/cli/index.html
+> [ec2-user@ip-172-31-35-66 bin]$ ./confluent start <br>
+This CLI is intended for development only, not for production <br>
+https://docs.confluent.io/current/cli/index.html <br>
 
 Using CONFLUENT_CURRENT: /tmp/confluent.QNUGgvqc
 Starting zookeeper
