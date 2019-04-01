@@ -137,7 +137,6 @@ ksql> show tables;<br>
 > key.converter.schema.registry.url=http://localhost:8081<br>
 > value.converter=io.confluent.connect.avro.AvroConverter<br>
 > value.converter.schema.registry.url=http://localhost:8081<br>
-
       * TO:
 > key.converter=org.apache.kafka.connect.json.JsonConverter<br>
 > key.converter.schema.registry.url=http://localhost:8081<br>
