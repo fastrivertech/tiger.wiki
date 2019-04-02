@@ -8,7 +8,7 @@
   * Go to /home/ec2-user/confluent-5.2.0/bin, chmod +x * - make all shell scripts executable
   * Go to /home/ec2-user/confluent-5.2.0/etc, here are all configuration properties files for all the services
   * No need to customize the properties files for now, full confluent platform (including various services) should start out of the box
-  * Install JDK 8u201 X64 or above
+  * Install JDK 8u201 X64 or above <br>
     sudo rpm -ivh jdk-8u201-linux-x64.rpm
 
 # Start Confluent Platform
