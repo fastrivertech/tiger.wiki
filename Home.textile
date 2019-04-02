@@ -15,15 +15,15 @@ Welcome to Tiger project!
 * Enhance DataLake App (5 days)
 * Patient Volume (4 days)<br>
   * Big Demo Tasks 
-    1.  Write Confluent installation Instructions (JF)
-    2.  Write Grafana installation Instructions (JF)
-    3.  Write a Bundle Extractor that extracts each patient resource into a flat JSON file (CYE)
-    4.  Use the Synthea tool to create a set of patient records ( starting with 1K) (CYE)
-    5.  Run the Bundle Extractor (CYE)
-    6.  Create generalPractitioner.csv ( starting with three entries) 
-    7.  Create managingOrganization.csv ( starting with three entries)
+    1.  Write Confluent installation Instructions (JF/Done)
+    2.  Write Grafana installation Instructions (JF/Done)
+    3.  Write a Bundle Extractor that extracts each patient resource into a flat JSON file (CYE/Done)
+    4.  Use the Synthea tool to create a set of patient records ( starting with 1K) (CYE/Done)
+    5.  Run the Bundle Extractor (CYE/Done)
+    6.  Create generalPractitioner.csv ( starting with three entries) (CYE) 
+    7.  Create managingOrganization.csv ( starting with three entries) (CYE)
     8.  Create FhirTopic data flow in Confluent/KSQL 
     9.  Create FhirDiscoveryTopic data flow in Confluent/KSQL
-    10. Integrate KSQL/Kafka topic9s) with Grafana UI (either through Grafana plugin or MySQL)
+    10. Integrate KSQL/Kafka topic9s) with Grafana UI (either through Grafana plugin or MySQL) (JF)
     11. Create real-time charts
     12. Create batch charts
