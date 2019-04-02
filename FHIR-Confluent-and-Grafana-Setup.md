@@ -1,5 +1,5 @@
 # Confluent Platform (KAFKA/KSQL)
-# Install Confluent Platform (linux)
+# Install Confluent Platform (Linux)
   * Download Confluent Platform (community version): https://www.confluent.io/download/
   * Choose "Self Managed Software" (e.g. community version : 5.2.0), click Download
   * Choose download format, e.g. tar.gz, provide email, click Download - download start
@@ -9,6 +9,7 @@
   * Go to /home/ec2-user/confluent-5.2.0/etc, here are all configuration properties files for all the services
   * No need to customize the properties files for now, full confluent platform (including various services) should start out of the box
   * Install JDK 8u201 X64 or above
+    sudo rpm -ivh jdk-8u201-linux-x64.rpm
 
 # Start Confluent Platform
   * Go to /home/ec2-user/confluent-5.1.2/bin, and run ./confluent start
