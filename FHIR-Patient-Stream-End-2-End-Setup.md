@@ -155,6 +155,17 @@ ksql> show tables;<br>
 > key.converter.schemas.enable=false
 > value.converter=org.apache.kafka.connect.json.JsonConverter
 > value.converter.schemas.enable=false
+* Start File Sink Connect:<br>
+> ./bin/connect-standalone ./etc/schema-registry/connect-json-standalone.properties \
+>       ./etc/kafka/connect-file-sink-no-schemas.properties
+* Observe stdout until connect worker started successfully
+  * Command can be started in back ground and stdout redirected to a trace file and tail -f the trace file
+  * If connect start aborted due to "address already in use", the reason could be that confluent start already started a kafka-connect component, use confluent stop connect, then try to start connect as instructed in previous step
+* Deploy FRT service pack e.g. under /home/ec2-user/frt_services
+* Create a sample data directory e.g./home/ec2-user/frt_services/data, and copy sample patient json files there
+* cd  /home/ec2-user/frt_services/bin
+* ./fhir-stream-write.sh ../data, and observe stdout for patient json published to "FhirTopic"
+* Observe /home/ec2-user/TOPIC_TO_FILE_SINK.txt - all the patient json strings are appended
 
 # From FhirToipic To JDBC Sink
 
