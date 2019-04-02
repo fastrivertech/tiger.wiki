@@ -156,7 +156,8 @@ ksql> show tables;<br>
 # From FhirToipic To JDBC Sink
 
 # Grafana Monitor Data Flows (Analytics)
-  * Download Grafana from : https://grafana.com/grafana/download
+  * Download and install Grafana from: https://grafana.com/grafana/download
+    * sudo yum install wget 
     * wget https://dl.grafana.com/oss/release/grafana-6.0.2-1.x86_64.rpm
     * sudo yum localinstall grafana-6.0.2-1.x86_64.rpm <br>
   * Start Grafana:
