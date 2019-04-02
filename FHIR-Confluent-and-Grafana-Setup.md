@@ -8,7 +8,8 @@
   * Go to /home/ec2-user/confluent-5.2.0/bin, chmod +x * - make all shell scripts executable
   * Go to /home/ec2-user/confluent-5.2.0/etc, here are all configuration properties files for all the services
   * No need to customize the properties files for now, full confluent platform (including various services) should start out of the box
-  * Install jDK
+  * Install JDK 8u201 X64 or above
+
 # Start Confluent Platform
   * Go to /home/ec2-user/confluent-5.1.2/bin, and run ./confluent start
 > [ec2-user@ip-172-31-35-66 bin]$ ./confluent start <br>
