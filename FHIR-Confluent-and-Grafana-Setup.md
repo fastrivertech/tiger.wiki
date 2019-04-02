@@ -12,26 +12,9 @@
     sudo rpm -ivh jdk-8u201-linux-x64.rpm
 
 # Start Confluent Platform
-  * Go to /home/ec2-user/confluent-5.1.2/bin, and run ./confluent start
-> [ec2-user@ip-172-31-35-66 bin]$ ./confluent start <br>
-This CLI is intended for development only, not for production <br>
-https://docs.confluent.io/current/cli/index.html <br>
-Using CONFLUENT_CURRENT: /tmp/confluent.QNUGgvqc <br>
-Starting zookeeper <br>
-zookeeper is [UP] <br>
-Starting kafka <br>
-kafka is [UP] <br>
-Starting schema-registry <br>
-schema-registry is [UP] <br>
-Starting kafka-rest <br>
-kafka-rest is [UP] <br>
-Starting connect <br>
-connect is [UP] <br>
-Starting ksql-server <br>
-ksql-server is [UP] <br>
-Starting control-center <br>
-control-center is [UP] <br>
- <br>
+  * Go to /home/ec2-user/confluent-5.1.2/bin
+  * Run ./confluent start
+    (This CLI is intended for development only, not for production)
 
 * Go to Control Center 
   * Open URL in a browser (e.g. on a remote machine): http://ec2-54-245-16-111.us-west-2.compute.amazonaws.com:9021
