@@ -146,7 +146,9 @@ ksql> show tables;<br>
 >       ./etc/kafka/connect-file-sink-no-schemas.properties
 * Observe stdout until connect worker started successfully
   * Command can be started in back ground and stdout redirected to a trace file and tail -f the trace file
-  * If connect start aborted due to "address already in use", the reason could be that confluent start already started a kafka-connect component, use confluent stop connect, then try to start connect as instructed in previous step
+  * If connect start aborted due to "address already in use", the reason could be that confluent start already started a 
+    kafka-connect component, use confluent stop connect, then try to start connect as instructed in previous step
+  * ./confluent stop connect
 * Deploy FRT service pack e.g. under /home/ec2-user/frt_services
 * Create a sample data directory e.g./home/ec2-user/frt_services/data, and copy sample patient json files there
 * cd  /home/ec2-user/frt_services/bin
