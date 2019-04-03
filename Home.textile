@@ -26,16 +26,14 @@ Welcome to Tiger project!
         6.3 create FileStreamSourceConnector
         6.4 create FhirPractitioner table
     7.  Create managingOrganization source (CYE)
-        ** create managingOrganization.csv
-        ** create FhirOrganization topic 
-        ** create FileStreamSourceConnector
-        ** create FhirOrganization table 
-
+        7.1 create managingOrganization.csv
+        7.2 create FhirOrganization topic 
+        7.3 create FileStreamSourceConnector
+        7.4 create FhirOrganization table 
     8.  Create FhirTopic data flow in Confluent/KSQL 
     9.  Create FhirDiscoveryTopic data flow in Confluent/KSQL
     10. Integrate KSQL/Kafka topics) with Grafana UI (either through Grafana plugin or MySQL) (JF)
-        ** create FileStreamSinkConnector
-        ** create JDBCStreamSinkConnector 
-
+        10.1 create FileStreamSinkConnector
+        10.2 create JDBCStreamSinkConnector 
     11. Create real-time charts
     12. Create batch charts
