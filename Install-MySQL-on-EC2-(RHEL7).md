@@ -56,10 +56,16 @@ e.g. /home/ec2-user/software
   * To Work around: shell>sudo emacs /etc/my.cnf, and change the below lines:
 >   [mysqld]
 > ...
-> # Remove leading # to revert to previous value for default_authentication_plugin,
-> # this will increase compatibility with older clients. For background, see:
-> # https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html#sysvar_default_\
+> ##Remove leading # to revert to previous value for default_authentication_plugin,
+> ##this will increase compatibility with older clients. For background, see:
+> ##https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html#sysvar_default_\
 > ##authentication_plugin
 > default-authentication-plugin=mysql_native_password
 > ...
   * Restart mysqld, shell>sudo service mysqld restart
+  * Login mysql CLI as mysql root
+  * Create a user using native password as authentication method as shown below:
+> CREATE USER 'frt2'@'localhost'IDENTIFIED WITH mysql_native_password BY 'F@stR1ver@USA';
+> CREATE USER 'frt2'@'%'IDENTIFIED WITH mysql_native_password BY 'F@stR1ver@USA';
+> and GRANT PRIVILEGES as shown in previous text...
+> and FLUSH PRIVILEGES before exit mysql CLI
