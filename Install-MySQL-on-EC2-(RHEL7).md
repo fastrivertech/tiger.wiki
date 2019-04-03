@@ -1,3 +1,4 @@
+# YUM RPM REPO INSTALL STEPS:
 Assume all the installation needed artifacts are first downloaded in a staging area:
 e.g. /home/ec2-user/software
 
@@ -44,4 +45,8 @@ e.g. /home/ec2-user/software
    * mysql-cli>CREATE TABLE FHIR_METRICS (PT_KEY VARCHAR(128), PT_RS VARCHAR(1024), PRIMARY KEY PT_KEY);
 9. For Comprehensive MySQL Reference: https://dev.mysql.com/doc/refman/8.0/en/
 
-   
+# JDBC Handy Info:
+  * URL = jdbc:mysql://ec2-54-245-16-111.us-west-2.compute.amazonaws.com:3306/FHIR_DB?user=frt&password=F@stR1ver@USA
+  * USER = frt
+  * PASSWORD = F@stR1ver@USA
+  * JDBC Driver Class Name: com.mysql.jdbc.Driver
