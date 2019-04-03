@@ -70,16 +70,17 @@ e.g. /home/ec2-user/software
 > and GRANT PRIVILEGES as shown in previous text...
 > and FLUSH PRIVILEGES before exit mysql CLI
   * Verify the user frt2 is the one that is good for use with Grafana:
-> mysql> select user, plugin from mysql.user;
-> +------------------+-----------------------+
-> | user             | plugin                |
-> +------------------+-----------------------+
-> | demo             | caching_sha2_password |
-> | frt              | caching_sha2_password |
-> | frt2             | mysql_native_password |
-> | mysql.infoschema | caching_sha2_password |
-> | mysql.session    | caching_sha2_password |
-> | mysql.sys        | caching_sha2_password |
-> | root             | caching_sha2_password |
-> +------------------+-----------------------+
-> 7 rows in set (0.00 sec)
+> mysql> select user, plugin from mysql.user;<br>
+> +------------------+-----------------------+<br>
+> | user             | plugin                |<br>
+> +------------------+-----------------------+<br>
+> | demo             | caching_sha2_password |<br>
+> | frt              | caching_sha2_password |<br>
+> | frt2             | mysql_native_password |<br>
+> | mysql.infoschema | caching_sha2_password |<br>
+> | mysql.session    | caching_sha2_password |<br>
+> | mysql.sys        | caching_sha2_password |<br>
+> | root             | caching_sha2_password |<br>
+> +------------------+-----------------------+<br>
+> 7 rows in set (0.00 sec)<br>
+
