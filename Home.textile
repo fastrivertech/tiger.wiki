@@ -21,7 +21,7 @@ Welcome to Tiger project!
     4.  Use the Synthea tool to create a set of patient records ( starting with 1K) (CYE/Done)
     5.  Run the Bundle Extractor (CYE/Done)
     6.  Integrate generalPractitioner source (CYE) 
-        * create generalPractitioner.csv 
+        ** create generalPractitioner.csv 
         * create FhirPractitioner topic 
         * create FileStreamSourceConnector
         * create FhirPractitioner table 
