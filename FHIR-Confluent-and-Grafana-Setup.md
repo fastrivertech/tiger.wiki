@@ -157,7 +157,7 @@ ksql> show tables;<br>
 
 # From FhirToipic To JDBC Sink
 
-# Grafana Monitor Data Flows (Analytics)
+# Install Grafana 
   * Download and install Grafana from: https://grafana.com/grafana/download
     * sudo yum install wget 
     * wget https://dl.grafana.com/oss/release/grafana-6.0.2-1.x86_64.rpm
@@ -168,6 +168,5 @@ ksql> show tables;<br>
     * http://ec2-54-245-16-111.us-west-2.compute.amazonaws.com:3000 <br>
     (default userid/password: admin/admin)
 
-# Create Patient Stream Analytics Dashboard
 
 
