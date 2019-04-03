@@ -17,6 +17,7 @@ Welcome to Tiger project!
   * Big Demo Tasks 
     1.  Write Confluent installation Instructions (JF/Done)
     2.  Write Grafana installation Instructions (JF/Done)
+    3.  Write MySQL installation Instructions (JF) 
     3.  Write a Bundle Extractor that extracts each patient resource into a flat JSON file (CYE/Done)
     4.  Use the Synthea tool to create a set of patient records ( starting with 1K) (CYE/Done)
     5.  Run the Bundle Extractor (CYE/Done)
@@ -32,8 +33,11 @@ Welcome to Tiger project!
         7.4 create FhirOrganization table 
     8.  Create FhirTopic data flow in Confluent/KSQL 
     9.  Create FhirDiscoveryTopic data flow in Confluent/KSQL
-    10. Integrate KSQL/Kafka topics) with Grafana UI (either through Grafana plugin or MySQL) (JF)
+    10. Integrate KSQL/Kafka topics) with Grafana UI (either through Grafana plugin or MySQL)
         10.1 create FileStreamSinkConnector
-        10.2 create JDBCStreamSinkConnector 
+        10.2 create JDBCStreamSinkConnector (CYE)
+        10.3 Create a simple schema on MySQL: id:String, name: string  (JF)
+        10.4 Feed some records  (JF)
+        10.5 Create some charts in Grafana UI using these records   (JF)
     11. Create real-time charts
     12. Create batch charts
