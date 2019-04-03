@@ -20,10 +20,20 @@ Welcome to Tiger project!
     3.  Write a Bundle Extractor that extracts each patient resource into a flat JSON file (CYE/Done)
     4.  Use the Synthea tool to create a set of patient records ( starting with 1K) (CYE/Done)
     5.  Run the Bundle Extractor (CYE/Done)
-    6.  Create generalPractitioner.csv ( starting with three entries) (CYE) 
+    6.  Integrate generalPractitioner source (CYE) 
+        * create generalPractitioner.csv 
+        * create FhirPractitioner topic 
+        * create FileStreamSourceConnector
+        * create FhirPractitioner table 
     7.  Create managingOrganization.csv ( starting with three entries) (CYE)
+        * create managingOrganization.csv
+        * create FhirOrganization topic 
+        * create FileStreamSourceConnector
+        * create FhirOrganization table 
     8.  Create FhirTopic data flow in Confluent/KSQL 
     9.  Create FhirDiscoveryTopic data flow in Confluent/KSQL
-    10. Integrate KSQL/Kafka topic9s) with Grafana UI (either through Grafana plugin or MySQL) (JF)
+    10. Integrate KSQL/Kafka topics) with Grafana UI (either through Grafana plugin or MySQL) (JF)
+        * create FileStreamSinkConnector
+        * create JDBCStreamSinkConnector 
     11. Create real-time charts
     12. Create batch charts
