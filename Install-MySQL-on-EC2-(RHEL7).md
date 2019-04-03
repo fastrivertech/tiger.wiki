@@ -50,3 +50,16 @@ e.g. /home/ec2-user/software
   * USER = frt
   * PASSWORD = F@stR1ver@USA
   * JDBC Driver Class Name: com.mysql.jdbc.Driver
+# MySQL 8.0 Authentication Re-Configure For Grafana
+  * MySQL 8.0 by default use new authentication plugin "caching_sha2_password"
+  * This will make Grafana unhappy when MySQL Datasource added and when you test Data Source by clicking "Save & Test" button - Error: this authentication plugin is not supported
+  * To Work around: shell>sudo emacs /etc/my.cnf, and change the below lines:
+>   [mysqld]
+> ...
+> # Remove leading # to revert to previous value for default_authentication_plugin,
+> # this will increase compatibility with older clients. For background, see:
+> # https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html#sysvar_default_\
+> ##authentication_plugin
+> default-authentication-plugin=mysql_native_password
+> ...
+  * Restart mysqld, shell>sudo service mysqld restart
