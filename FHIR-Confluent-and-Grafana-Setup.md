@@ -20,7 +20,7 @@
   * Open URL in a browser (e.g. on a remote machine): http://ec2-54-245-16-111.us-west-2.compute.amazonaws.com:9021
   * Where you can check system metrics, create KAFKA topics, KSQL streams/aggregate tables, KAFKA connects
  
-# Create Data Flows
+# Create Kafka Topics and KSQL Streams and Tables
 * From KAFKA CLI
   * cd /home/ec2-user/confluent-5.1.2/bin
   * ./ksql - this will enter ksql CLI mode - CLI will connect to KSQL server at: 
@@ -101,7 +101,7 @@ ksql> show tables;<br>
 ------------------------------------------------------------------------- <br>
  PATIENT_GENDER_GRP_TABLE | PATIENT_GENDER_GRP_TABLE | JSON   | true <br>
 ------------------------------------------------------------------------- <br>
-# From FhirTopic To File Sink
+# From FhirTopic Source To File Sink
   * Create KAFKA Topic: FhirTopic
     * From Control Center Web GUI or
     * Using Confluent CLI: 
@@ -155,7 +155,7 @@ ksql> show tables;<br>
 * ./fhir-stream-write.sh ../data, and observe stdout for patient json published to "FhirTopic"
 * Observe /home/ec2-user/TOPIC_TO_FILE_SINK.txt - all the patient json strings are appended
 
-# From FhirToipic To JDBC Sink
+# From FhirToipic Source To JDBC Sink
 
 # Install Grafana 
   * Download and install Grafana from: https://grafana.com/grafana/download
@@ -168,5 +168,5 @@ ksql> show tables;<br>
     * http://ec2-54-245-16-111.us-west-2.compute.amazonaws.com:3000 <br>
     (default userid/password: admin/admin)
 
-
+# Install MySQL
 
