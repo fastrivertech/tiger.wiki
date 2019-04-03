@@ -5,24 +5,43 @@ e.g. /home/ec2-user/software
    * URL: https://centos.pkgs.org/7/mysql-8.0-x86_64/mysql80-community-release-el7-1.noarch.rpm.html
    * rpm file:  mysql80-community-release-el7-2.noarch.rpm
 2. Install the yum repository:
-   * sudo yum localinstall -y mysql80-community-release-el7-2.noarch.rpm
+   * shell>sudo yum localinstall -y mysql80-community-release-el7-2.noarch.rpm
    * this is not the mysqld but the yum repository for mysqlserver rpm download/install
 3. Install mysql from yum repository:
    * Also can refer to MySQL Dev instructions: https://dev.mysql.com/doc/mysql-repo-excerpt/5.6/en/linux-installation-yum-repo.html
-   * sudo yum install mysql-community-server
+   * shell>sudo yum install mysql-community-server
 4. Start mysqld:
-   * sudo service mysqld start
+   * shell>sudo service mysqld start ... or
+   * shell>sudo service mysqld stop ... or
+   * shell>sudo service mysqld restart
 5. Get the initial root user password from /var/log/mysqld.log:
-   * sudo cat /var/log/mysqld.log | grep "temporary password"
+   * shell>sudo cat /var/log/mysqld.log | grep "temporary password"
    * the server log excerpt containing the password looks like below:
 > ...
 > .0.15) initializing of server in progress as process 29316
 > 2019-03-30T02:08:10.199207Z 5 [Note] [MY-010454] [Server] A temporary password is gene\
 > rated for root@localhost: zLOmzjdji1<-
 > ....
-6. Login to mysql CLI:
+6. Login to mysql CLI (as root):
    * Check mysqld status, e.g. shell> sudo service mysqld status
-   * sudo su - switch to linux root (or sudo every command that need role elevation)
-   * sudo mysql -u root -p <the temp passwd>
+   * shell>sudo su - switch to linux root (or sudo every command that need role elevation)
+   * shell>sudo mysql -u root -p <the temp passwd>
 7. In mysql CLI, do the following:
+   * For comprehensive instructions for create user account (allow connect from any host), create DB, grant privileges, etc.
+   * Check out: https://dev.mysql.com/doc/refman/8.0/en/resetting-permissions.html
+   * Login mysql and connect to mysqld as mysql root user (as detailed in step 6.)
+   * Change password for mysql root user: shell>ALTER USER 'root'@'localhost' IDENTIFIED BY 'F@stR1ver@USA';
+   * Create another user for admin operations:
+   * mysql-cli>CREATE USER 'frt'@'localhost' IDENTIFIED BY 'F@stR1ver@USA';
+   * mysql-cli>CREATE USER 'frt'@'%' IDENTIFIED BY 'F@stR1ver@USA';
+   * mysql-cli>CREATE DATABASE FHIR_DB;
+   * mysql-cli>GRANT ALL PRIVILEGES ON *.* TO 'frt'@'localhost';
+   * mysql-cli>GRANT ALL PRIVILEGES ON *.* TO 'frt'@'%';
+   * mysql-cli>FLUSH PRIVILEGES;
+   * mysql-cli>exit;
+8. Login mysql CLI as non root user 'frt': shell>mysql -u frt -p <passwd>
+   * mysql-cli>USE FHIR_DB;
+   * mysql-cli>CREATE TABLE FHIR_METRICS (PT_KEY VARCHAR(128), PT_RS VARCHAR(1024), PRIMARY KEY PT_KEY);
+9. For Comprehensive MySQL Reference: https://dev.mysql.com/doc/refman/8.0/en/
 
+   
