@@ -22,18 +22,18 @@ Welcome to Tiger project!
     5.  Run the Bundle Extractor (CYE/Done)
     6.  Integrate generalPractitioner source (CYE) 
         ** create generalPractitioner.csv 
-        * create FhirPractitioner topic 
-        * create FileStreamSourceConnector
-        * create FhirPractitioner table 
+        ** create FhirPractitioner topic 
+        ** create FileStreamSourceConnector
+        ** create FhirPractitioner table 
     7.  Create managingOrganization.csv ( starting with three entries) (CYE)
-        * create managingOrganization.csv
-        * create FhirOrganization topic 
-        * create FileStreamSourceConnector
-        * create FhirOrganization table 
+        ** create managingOrganization.csv
+        ** create FhirOrganization topic 
+        ** create FileStreamSourceConnector
+        ** create FhirOrganization table 
     8.  Create FhirTopic data flow in Confluent/KSQL 
     9.  Create FhirDiscoveryTopic data flow in Confluent/KSQL
     10. Integrate KSQL/Kafka topics) with Grafana UI (either through Grafana plugin or MySQL) (JF)
-        * create FileStreamSinkConnector
-        * create JDBCStreamSinkConnector 
+        ** create FileStreamSinkConnector
+        ** create JDBCStreamSinkConnector 
     11. Create real-time charts
     12. Create batch charts
