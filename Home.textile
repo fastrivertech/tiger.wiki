@@ -24,7 +24,7 @@ Welcome to Tiger project!
         ** create generalPractitioner.csv 
         ** create FhirPractitioner topic 
         ** create FileStreamSourceConnector
-        ** create FhirPractitioner table 
+        ** create FhirPractitioner table <br>
     7.  Create managingOrganization.csv ( starting with three entries) (CYE)
         ** create managingOrganization.csv
         ** create FhirOrganization topic 
