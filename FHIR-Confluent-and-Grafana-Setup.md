@@ -1,4 +1,3 @@
-# Confluent Platform (KAFKA/KSQL)
 # Install Confluent Platform (Linux)
   * Download Confluent Platform (community version): https://www.confluent.io/download/
   * Choose "Self Managed Software" (e.g. community version : 5.2.0), click Download
