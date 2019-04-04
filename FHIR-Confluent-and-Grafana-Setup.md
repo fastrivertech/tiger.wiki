@@ -19,7 +19,7 @@
   * Open URL in a browser (e.g. on a remote machine): http://ec2-54-245-16-111.us-west-2.compute.amazonaws.com:9021
   * Where you can check system metrics, create KAFKA topics, KSQL streams/aggregate tables, KAFKA connects
 
-# Excise demo
+# Exercise Demo
   Goto tiger/frt-demo/template and follow the README.txt 
  
 # Install Grafana 
