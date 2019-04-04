@@ -169,4 +169,4 @@ ksql> show tables;<br>
     (default userid/password: admin/admin)
 
 # Install MySQL
-
+  * Check out wiki page: https://github.com/fastrivertech/tiger/wiki/Install-MySQL-on-EC2-(RHEL7)
