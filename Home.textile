@@ -14,30 +14,6 @@ Welcome to Tiger project!
 * Enhance RealTime Discovery App (5 days)
 * Enhance DataLake App (5 days)
 * Patient Volume (4 days)<br>
-  * Big Demo Tasks 
-    1.  Write Confluent installation Instructions (JF/Done)
-    2.  Write Grafana installation Instructions (JF/Done)
-    3.  Write MySQL installation Instructions (JF/Done) 
-    3.  Write a Bundle Extractor that extracts each patient resource into a flat JSON file (CYE/Done)
-    4.  Use the Synthea tool to create a set of patient records ( starting with 1K) (CYE/Done)
-    5.  Run the Bundle Extractor (CYE/Done)
-    6.  Integrate generalPractitioner source (CYE) 
-        6.1 create generalPractitioner.csv 
-        6.2 create FhirPractitioner topic 
-        6.3 create FileStreamSourceConnector
-        6.4 create FhirPractitioner table
-    7.  Create managingOrganization source (CYE)
-        7.1 create managingOrganization.csv
-        7.2 create FhirOrganization topic 
-        7.3 create FileStreamSourceConnector
-        7.4 create FhirOrganization table 
-    8.  Create FhirTopic data flow in Confluent/KSQL 
-    9.  Create FhirDiscoveryTopic data flow in Confluent/KSQL
-    10. Integrate KSQL/Kafka topics) with Grafana UI (either through Grafana plugin or MySQL)
-        10.1 create FileStreamSinkConnector
-        10.2 create JDBCStreamSinkConnector (CYE)
-        10.3 Create a simple schema on MySQL: id:String, name: string  (JF/Done)
-        10.4 Feed some records  (JF/Done)
-        10.5 Create some charts in Grafana UI using these records   (JF/Done)
-    11. Create real-time charts
-    12. Create batch charts
+  * FHIR Stream Analytics Tasks 
+    1. Story1: Patient Count By State / List of state (JF)  
+    2. Story2: Patient Count By Organization / List of organization (CYE)
