@@ -22,17 +22,21 @@
 > END WHILE;<br>
 > END;<br>
 > //<br>
-> CREATE TABLE IF NOT EXISTS FHIR_METRICS_001 (ID BIGINT NOT NULL AUTO_INCREMENT, TS TIMESTAMP, GENDER VARCHAR(8), COUNT BIGINT, PRIMARY KEY (ID));<br>
+> CREATE TABLE IF NOT EXISTS FHIR_METRICS_001 
+  (ID BIGINT NOT NULL AUTO_INCREMENT,<br> 
+   TS TIMESTAMP, <br>
+   GENDER VARCHAR(8), <br>
+   COUNT BIGINT, PRIMARY KEY (ID));<br>
 > CALL DO_INSERTS();<br>
   * Run the script shell>mysql -u frt2 -p'F@stR1ver@USA' < ~/sql_scripts/feed_metrics.sql
   * Can put it in background (end command line with &)
 # Create Grafana Dashboard
   * Open Grafana in browser: http://ec2-54-245-16-111.us-west-2.compute.amazonaws.com:3000
   * Add Data Source (MySQL DS is among the supported DS), select "MySQL"
-  * From Grafana Home page, Go to "Manage Dashboard", select Add New Dashboard, a design canvas show up with 3 buttons:
-    * Add Query
-    * Choose Visualization
-    * Convert To Row
+  * From Grafana Home page, Go to "Manage Dashboard", select Add New Dashboard, a design canvas show up with 3 buttons:<br>
+    * Add Query <br>
+    * Choose Visualization <br>
+    * Convert To Row <br>
   * Click Add Query, a query builder panel shows up, in the Data Source pull down list, select the mySQL DS created
-  * Grafana automatically retrospects the table with timestamp, and numeric columns, other columns will be candidates as "metrics", in our table FHIR_METRICS_001 we have: ID AUTO INT, TS timestamp, GENDER varchar, COUNT bigint, Grafana query builder will retrospect FHIR_DB and populate query editor GUI with appropriate columns, select (confirm) TS as timestamp, GENDER as metrics, and COUNT as value, give graph panel a title: "FHIR-PATIENT-INFLUX-GENDER-COUNT", move to visualization configuration section, choose graph style: bar graph e.g. and leave everything else default, save the query and visualization settings, wait a while, dynamic graph will be showing.
-  * At dashboard showing page, at upper right corner among tool bar icons, there is a time picker pull down menu, the default is showing range : last 6 hours, you cab pull down and choose last 15 mins, to see more recent statistics.
+  * Grafana automatically retrospects the table with timestamp, and numeric columns, other columns will be candidates as "metrics", in our table FHIR_METRICS_001 we have: ID AUTO INT, TS timestamp, GENDER varchar, COUNT bigint, Grafana query builder will retrospect FHIR_DB and populate query editor GUI with appropriate columns, select (confirm) TS as timestamp, GENDER as metrics, and COUNT as value, give graph panel a title: "FHIR-PATIENT-INFLUX-GENDER-COUNT", move to visualization configuration section, choose graph style: bar graph e.g. and leave everything else default, save the query and visualization settings, wait a while, dynamic graph will be showing.<br>
+  * At dashboard showing page, at upper right corner among tool bar icons, there is a time picker pull down menu, the default is showing range : last 6 hours, you cab pull down and choose last 15 mins, to see more recent statistics.<br>
