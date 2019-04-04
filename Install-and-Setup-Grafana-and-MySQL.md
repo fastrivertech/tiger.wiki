@@ -1,28 +1,29 @@
-# Install and Setup Grafana and MySQL as detailed in: https://github.com/fastrivertech/tiger/wiki/FHIR-Confluent-and-Grafana-Setup
+# Install and Setup Grafana and MySQL 
+  as detailed in: https://github.com/fastrivertech/tiger/wiki/FHIR-Confluent-and-Grafana-Setup
 # Create MySQL Metrics Table and Populate Time Series Using Below Script:
-> USE FHIR_DB;
-> DROP PROCEDURE IF EXISTS DO_INSERTS;
-> DELIMITER //
-> CREATE PROCEDURE DO_INSERTS()
-> BEGIN
-> DECLARE genderStr VARCHAR(8);
-> DECLARE seed FLOAT;
-> DECLARE cnt INT;
-> DECLARE i INT DEFAULT 0;
-> WHILE (i <= 10000) DO
->     SET seed = RAND();
->     SET cnt = ROUND(RAND()*100);
->     IF seed > 0.5 THEN SET genderStr = 'MALE';
->     ELSE SET genderStr = 'FEMALE';
->     END IF;
->     INSERT INTO FHIR_METRICS_001 (TS, GENDER, COUNT) VALUES (NOW(), genderStr, cnt);
->     SET i = i+1;
->     DO SLEEP(20);
-> END WHILE;
-> END;
-> //
-> CREATE TABLE IF NOT EXISTS FHIR_METRICS_001 (ID BIGINT NOT NULL AUTO_INCREMENT, TS TIMESTAMP, GENDER VARCHAR(8), COUNT BIGINT, PRIMARY KEY (ID));
-> CALL DO_INSERTS();
+> USE FHIR_DB;<br>
+> DROP PROCEDURE IF EXISTS DO_INSERTS;<br>
+> DELIMITER //<br>
+> CREATE PROCEDURE DO_INSERTS()<br>
+> BEGIN<br>
+> DECLARE genderStr VARCHAR(8);<br>
+> DECLARE seed FLOAT;<br>
+> DECLARE cnt INT;<br>
+> DECLARE i INT DEFAULT 0;<br>
+> WHILE (i <= 10000) DO<br>
+>     SET seed = RAND();<br>
+>     SET cnt = ROUND(RAND()*100);<br>
+>     IF seed > 0.5 THEN SET genderStr = 'MALE';<br>
+>     ELSE SET genderStr = 'FEMALE';<br>
+>     END IF;<br>
+>     INSERT INTO FHIR_METRICS_001 (TS, GENDER, COUNT) VALUES (NOW(), genderStr, cnt);<br>
+>     SET i = i+1;<br>
+>     DO SLEEP(20);<br>
+> END WHILE;<br>
+> END;<br>
+> //<br>
+> CREATE TABLE IF NOT EXISTS FHIR_METRICS_001 (ID BIGINT NOT NULL AUTO_INCREMENT, TS TIMESTAMP, GENDER VARCHAR(8), COUNT BIGINT, PRIMARY KEY (ID));<br>
+> CALL DO_INSERTS();<br>
   * Run the script shell>mysql -u frt2 -p'F@stR1ver@USA' < ~/sql_scripts/feed_metrics.sql
   * Can put it in background (end command line with &)
 # Create Grafana Dashboard
