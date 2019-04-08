@@ -31,6 +31,10 @@
   * Open Grafana URL in a browser:
     * http://ec2-54-245-16-111.us-west-2.compute.amazonaws.com:3000 <br>
     (default userid/password: admin/admin)
+  * Install plugins
+    * sudo grafana-cli plugins install grafana-piechart-panel
+    * sudo grafana-cli plugins install grafana-clock -panel
+    * sudo service grafana-server restart
 
 # Install MySQL
   * Check out wiki page: https://github.com/fastrivertech/tiger/wiki/Install-MySQL-on-EC2-(RHEL7)
