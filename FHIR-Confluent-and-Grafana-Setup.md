@@ -33,7 +33,7 @@
     (default userid/password: admin/admin)
   * Install plugins
     * sudo grafana-cli plugins install grafana-piechart-panel
-    * sudo grafana-cli plugins install grafana-clock -panel
+    * sudo grafana-cli plugins install grafana-clock-panel
     * sudo service grafana-server restart
 
 # Install MySQL
