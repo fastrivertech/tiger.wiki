@@ -16,4 +16,5 @@ Welcome to Tiger project!
 * Patient Volume (4 days)<br>
   * FHIR Stream Analytics Tasks 
     1. Story1: Patient Count By State / List of state (JF)  
-    2. Story2: Patient Count By Organization / List of organization (CYE)
+    2. Story2: Patient Count By Organization / List of organization (CYE/done)
+    3. Story3: Patient Count By Practitioner / List of practitioner (JF)
