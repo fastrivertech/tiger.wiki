@@ -13,7 +13,7 @@
 
 5) Create FRT Fhir Patient Data Lake Root Folder
    * disable safemode: sudo -u hdfs hdfs dfsadmin -safemode leave
-   * hadoop fs -mkdir -r /user/cloudera/frt/datalake/fhir/patient
+   * hadoop fs -mkdir -p /user/cloudera/frt/datalake/fhir/patient
 
 6) Access to Cloudera Manager 
    * http://localhost:7180
