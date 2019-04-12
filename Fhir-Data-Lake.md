@@ -24,13 +24,14 @@
    * Restart Service
  
 8) Disable Services Unneeded 
-   * Hue/Impala/Key-Value Store/Oozie/Solr/Sqoop1/Sqoop2  
-
+   * Deactivate Hue/Impala/Key-Value Store/Oozie/Solr/Sqoop1/Sqoop2  
+   * Keep Hbase/HDFS/Hive/Spark/Yarn/Zookeeper active
+ 
 9) Install Kafka from the command line
    * Refer to the section of Installing or Upgrading Kafka from a Parcel:
      https://www.cloudera.com/documentation/kafka/latest/topics/kafka_installing.html
    * sudo yum clean all
-   * sudo yum install kafka
+   * sudo yum install kafka (0:0.10.2+kafka2.2.0-1.2.2.0.p0.92.el6)
    * sudo yum install kafka-server
    * sudo service kafka-server start/stop
    * configuration under /etc/kafka/conf/server.properties
