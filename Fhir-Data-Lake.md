@@ -1,4 +1,3 @@
-
 1) Download and Install QuickStarts for CDH 5.13 Virtual Box Platform
    https://www.cloudera.com/downloads/quickstart_vms/5-13.html
 
@@ -38,8 +37,9 @@
    * reset default port 9092 and broker.id = 0
    * resset listeners=PLAINTEXT:192.168.56.103:9092
    * restart kafka-server
+   * default installation folder /usr/lib/kafka
    * default data under /var/lib/kafka
-   * default binaries under /usr/bin
+   * default binaries under /usr/bin   
    * default logs under /var/log/kafka
 
    * default spark configuration under /etc/spark
