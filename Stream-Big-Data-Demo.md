@@ -4,7 +4,7 @@
 
 * Node 2: confluent-grafana EC2 / ec2-54-202-179-213.us-west-2.compute.amazonaws.com 
   install and run: Confluent (Kafka/KSQL), MySQL, and Grafana
-  install and run: frt-stream-package 
+  install and run: frt-stream-demo-package 
 
 * Node 3: local laptop
   install and run Cloudera, and frt-spark-package
