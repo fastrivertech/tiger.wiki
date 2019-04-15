@@ -12,7 +12,7 @@
 * Node 4: splice-machine EC2 / ec2-54-202-187-87.us-west-2.compute.amazonaws.com
   install and run standard alone Splice Machine, and Tomcat
 
-* Data flow<br>
+* Data Flow<br>
   [frt-service ] (on node 1) ->
   -> FhirTopic ->
   -> [Confluent Kafka -> KSQL -> MySQL -> Grafana UI] (no node 2)
