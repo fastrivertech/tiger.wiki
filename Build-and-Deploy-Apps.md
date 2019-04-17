@@ -6,7 +6,6 @@
 4. Execute mvn clean install -Dmaven.test.skip=true (false for enabling JUnit tests)<br>
 5. The built artifacts locate in:<br>
 * FHIR application as webapp (the deployable .war) - tiger\frt-fhir\fhir-rest\target\frt-fhir-rest.war<br>
-* FHIR application as Spring Boot app (the main .jar) - tiger\frt-fhir\fhir-springboot\target\frt-fhir-springboot.jar<br>
 6. Install Eclipse IDE for Java Developers Oxygen.3a Release (4.7.3a) to open any project 
 
 ### Run Junit Tests
