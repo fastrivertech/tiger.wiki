@@ -31,9 +31,15 @@
   * Open Grafana URL in a browser:
     * http://ec2-54-245-16-111.us-west-2.compute.amazonaws.com:3000 <br>
     (default userid/password: admin/admin)
-  * Install plugins
+  * Install plugins (directly from GRafana Lab)
     * sudo grafana-cli plugins install grafana-piechart-panel
     * sudo grafana-cli plugins install grafana-clock-panel
+    * sudo service grafana-server restart
+  * Install plugins (for those not registered with GRafana Lab, e.g. from github)
+    * Install GroupBarChart-panel
+    * Clone github repository into your plugin directory (e.g./var/lib/grafana/plugins)
+    * cd /var/lib/grafana/plugins
+    * sudo git clone https://github.com/gipong/grafana-groupedbarchart-panel.git
     * sudo service grafana-server restart
 
 # Install MySQL
