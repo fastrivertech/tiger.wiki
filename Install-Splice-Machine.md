@@ -6,12 +6,12 @@ https://github.com/splicemachine/spliceengine/blob/branch-2.7/platforms/std/docs
 Refer to https://doc.splicemachine.com/onprem_install_intro.html <br>
 Refer to https://github.com/splicemachine/spliceengine/blob/branch-2.7/platforms/cdh5.13.3/docs/CDH-installation.md
 
-* Download 
+* Download <br>
 https://s3.amazonaws.com/splice-releases/2.7.0.1905/cluster/parcel/cdh5.13.3/SPLICEMACHINE-2.7.0.1905.cdh5.13.3.p0.255-el6.parcel <br>
 https://s3.amazonaws.com/splice-releases/2.7.0.1905/cluster/parcel/cdh5.13.3/SPLICEMACHINE-2.7.0.1905.cdh5.13.3.p0.255-el7.parcel <br>
 https://s3.amazonaws.com/splice-releases/2.7.0.1905/cluster/parcel/cdh5.13.3/manifest.json <br>
 
-The license key: 65548115-0155-c60e-b10c-000039ae56b0
+* License key: 65548115-0155-c60e-b10c-000039ae56b0
 
 * Copy it to VM
 Execute scp -i tiger.pem C:\splice-machine\SPLICEMACHINE-2.7.0.1843.cdh5.13.3.p0.170-el7.parcel ec2-user@host:~/software
