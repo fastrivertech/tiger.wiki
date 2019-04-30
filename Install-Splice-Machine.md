@@ -11,6 +11,8 @@ https://s3.amazonaws.com/splice-releases/2.7.0.1905/cluster/parcel/cdh5.13.3/SPL
 https://s3.amazonaws.com/splice-releases/2.7.0.1905/cluster/parcel/cdh5.13.3/SPLICEMACHINE-2.7.0.1905.cdh5.13.3.p0.255-el7.parcel
 https://s3.amazonaws.com/splice-releases/2.7.0.1905/cluster/parcel/cdh5.13.3/manifest.json
 
+The license key: 65548115-0155-c60e-b10c-000039ae56b0
+
 * Copy it to VM
 Execute scp -i tiger.pem C:\splice-machine\SPLICEMACHINE-2.7.0.1843.cdh5.13.3.p0.170-el7.parcel ec2-user@host:~/software
 * Execute sha1sum SPLICEMACHINE-2.7.0.1843.cdh5.13.3.p0.170-el7.parcel | awk '{ print $1 }' > SPLICEMACHINE-2.7.0.1843.cdh5.13.3.p0.170-el7.parcel.sha1
