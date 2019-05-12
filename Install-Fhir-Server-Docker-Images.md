@@ -58,6 +58,27 @@ with body:
 
 # Run FHIR Services on EC2 Docker Compose Way
 
+1. Open a terminal
+2. Create a directory with any name, e.g. /home/ec2-user/fhir-service-compose
+3. Create a text file: docker-compose.yml
+4. Paste below into it:
+> version: '3'
+services:
+  fhir:
+    image: "fastrivertech/tomcat-fhir-server-8088:1.0"
+    ports:
+     - "8088:8088"
+    network_mode: host
+  splice:
+    image: "fastrivertech/splice-with-fhir-auto-start:1.0"
+    ports:
+     - "1527:1527"
+    network_mode: host
+
+5. Run docker compose at the directory - /home/ec2-user/fhir-service-compose like below example: <br>
+   shell-ec2-user> sudo docker-compose up
+6. Wait both servers fully started and wars deployed etc.
+
 
 
 
