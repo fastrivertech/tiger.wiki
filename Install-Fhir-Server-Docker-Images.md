@@ -56,6 +56,8 @@ with body:
 	  "id": "med-org-001",
 	  "text": {`
 
+# Run FHIR Services on EC2 Docker Compose Way
+
 
 
 
