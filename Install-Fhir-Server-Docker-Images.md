@@ -21,7 +21,8 @@ FHIR SERVER with webapps deployed : fastrivertech/tomcat-fhir-server-8088:1.0
 SPLICE MACHINE with fhir schema : fastrivertech/splice-with-fhir-auto-start:1.0
 
 # Install Docker and Docker Compose on EC2
-refere to : https://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html
+Docker Doc : https://docs.docker.com/ <br>
+Installation on EC2 : https://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html <br>
 
 # Run FHIR Services on EC2 Docker Way
 
