@@ -56,6 +56,12 @@ with body:
 	  "id": "med-org-001",
 	  "text": {`
 
+# STOP FHIR Server and Splice Machine Server
+As described in previous section, FHIR Server and Splice Machine Server started by sudo docker run -i --network host <image-id> are actually docker containers respectively, to stop them, use below command: <br>
+open a terminal: <br>
+1. find container ID using: sudo docker ps
+2. stop container using: sudo docker container stop <container-ID>
+
 # Run FHIR Services on EC2 Docker Compose Way
 
 1. Open a terminal
@@ -80,6 +86,14 @@ services: <br>
    shell-ec2-user> sudo docker-compose up
 6. Wait both servers fully started and wars deployed etc.
 7. Now Fhir Services are ready at port 8088, requests can be sent from remote machines.
+
+# STOP FHIR Server and Splice Machine Server Docker Compose Way
+1. Go to the directory where the docker-compose.yml located
+2. Run sudo docker-compose down
+3. OR just CTRL-C in the terminal where sudo docker-compose up is executed - both servers print traces to stdout, after a while, should see info display indicating respective servers stopped.
+
+THE END OF PAGE
+
 
 
 
