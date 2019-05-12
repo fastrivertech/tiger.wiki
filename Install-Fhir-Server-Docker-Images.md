@@ -25,10 +25,10 @@ refere to : https://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-b
 
 # Run FHIR Services on EC2 Docker Way
 
-open one terminal:
-shell-ec2-user> sudo docker run -i --network host fastrivertech/splice-with-fhir-auto-start:1.0
-open another terminal:
-shell-ec2-user> sudo docker run -i --network host fastrivertech/tomcat-fhir-server-8088:1.0
+open one terminal:<br>
+shell-ec2-user> sudo docker run -i --network host fastrivertech/splice-with-fhir-auto-start:1.0<br>
+open another terminal:<br>
+shell-ec2-user> sudo docker run -i --network host fastrivertech/tomcat-fhir-server-8088:1.0<br>
 
 wait until both servers fully started.
 
