@@ -25,5 +25,37 @@ refere to : https://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-b
 
 # Run FHIR Services on EC2 Docker Way
 
+open one terminal:
+shell-ec2-user> sudo docker run -i --network host fastrivertech/splice-with-fhir-auto-start:1.0
+open another terminal:
+shell-ec2-user> sudo docker run -i --network host fastrivertech/tomcat-fhir-server-8088:1.0
+
+wait until both servers fully started.
+
+from any remote host, put below URL to access tomcat page:
+http://<ec2 host full name>:8088
+
+from any http client - e.g. postname, put below URL to create a patient:
+POST http://<ec2 host full name>:8088/frt-fhir-rest/1.0/Patient?Content-Type=application/json&Accept=application/json
+with body:
+...
+example:
+POST http://ec2-34-219-222-188.us-west-2.compute.amazonaws.com:8088/frt-fhir-rest/1.0/Patient?Content-Type=application/json&Accept=application/json
+with body:
+`{
+  "resourceType": "Patient",
+  "id": "DEBUG-ISSUE-5-family-X-or-Y",
+  "meta": {
+    "versionId": "1",
+    "lastUpdated": "2013-05-28T22:12:21Z"
+  },
+  "language": "ru",
+  "contained": [
+	  {
+	  "resourceType": "Organization",
+	  "id": "med-org-001",
+	  "text": {`
+
+
 
 
