@@ -61,19 +61,20 @@ with body:
 1. Open a terminal
 2. Create a directory with any name, e.g. /home/ec2-user/fhir-service-compose
 3. Create a text file: docker-compose.yml
-4. Paste below into it:
-> version: '3' <br>
+4. Paste below into it (note docker-compose.yml is indentation significant - below '#' represent a space, e.g '###' represent 3 spaces):
+> 
+version: '3' <br>
 services: <br>
-  fhir: <br>
-    image: "fastrivertech/tomcat-fhir-server-8088:1.0" <br>
-    ports: <br>
-     - "8088:8088" <br>
-    network_mode: host <br>
-  splice: <br>
-    image: "fastrivertech/splice-with-fhir-auto-start:1.0" <br>
-    ports: <br>
-     - "1527:1527" <br>
-    network_mode: host <br>
+##fhir: <br>
+####image: "fastrivertech/tomcat-fhir-server-8088:1.0" <br>
+####ports: <br>
+######- "8088:8088" <br>
+######network_mode: host <br>
+##splice: <br>
+####image: "fastrivertech/splice-with-fhir-auto-start:1.0" <br>
+####ports: <br>
+######- "1527:1527" <br>
+####network_mode: host <br>
 
 5. Run docker compose at the directory - /home/ec2-user/fhir-service-compose like below example: <br>
    shell-ec2-user> sudo docker-compose up
