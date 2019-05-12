@@ -79,7 +79,7 @@ services: <br>
 5. Run docker compose at the directory - /home/ec2-user/fhir-service-compose like below example: <br>
    shell-ec2-user> sudo docker-compose up
 6. Wait both servers fully started and wars deployed etc.
-
+7. Now Fhir Services are ready at port 8088, requests can be sent from remote machines.
 
 
 
