@@ -22,7 +22,7 @@ SPLICE MACHINE with fhir schema : fastrivertech/splice-with-fhir-auto-start:1.0
 
 # Install Docker and Docker Compose on EC2
 Docker Doc : https://docs.docker.com/ <br>
-Install Docker on EC2 : https://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html <br>
+Install Docker on EL7 : https://docs.docker.com/install/linux/docker-ce/centos/ <br>
 Install Docker and Docker Compose on EC2 : https://gist.github.com/npearce/6f3c7826c7499587f00957fee62f8ee9
 
 # Run FHIR Services on EC2 Docker Way
