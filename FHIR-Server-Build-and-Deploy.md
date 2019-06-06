@@ -22,7 +22,7 @@
 &emsp;&ensp;set JAVA_HOME=C:\Java\jdk-10.0.2<br>
 &emsp;&ensp;set JRE_HOME=C:\Java\jre-10.0.2<br>
 &emsp;&ensp;set CATALINA_HOME=C:\apache-tomcat-9.0.12<br>
-&emsp;&ensp;set CATALINE_BASE=C:\apache-tomcat-9.0.12\base<br>
+&emsp;&ensp;set CATALINA_BASE=C:\apache-tomcat-9.0.12\base<br>
    2.3 Edit C:\apache-tomcat-9.0.12\conf\tomcat-users.xml<br>
 &emsp;&ensp;&lt;role rolename="admin-gui"/&gt;<br>
 &emsp;&ensp;&lt;role rolename="admin-script"/&gt;<br>
@@ -32,9 +32,9 @@
 &emsp;&ensp;&lt;role rolename="manager-jmx"/&gt;<br>
 &emsp;&ensp;&lt;user username="admin" password="admin" roles="admin-gui,admin-script,manager-gui,manager-status,manager-script,manager-jmx"/&gt;<br>
 2. Start Apache tomcat<br>
-   Execute C:\apache-tomcat-9.0.12\bin\catlina start<br>
+   Execute C:\apache-tomcat-9.0.12\bin\catalina start<br>
 3. Start Apache tomcat in debug mode<br>
-   Execute C:\apache-tomcat-9.0.12\bin\catlina jpda start<br>
+   Execute C:\apache-tomcat-9.0.12\bin\catalina jpda start<br>
    debug port (default) : 8000<br>
 4. Start Apache tomcat Admin Console<br>
    http://localhost:8080 with user/passwrd - admin/admin
