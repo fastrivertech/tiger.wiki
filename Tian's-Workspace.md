@@ -1,8 +1,9 @@
 
 ## Procedures for Setting up FRT Stream Demo Components: Confluent, MySQL and Grafana
-### Confluent in Ubuntu on Win10
+
 <details> <summary>Confluent in Ubuntu on Win10</summary> 
 <p>
+
 1. Install Java jdk 11:
 ~~~~ Shell
 sudo apt install default-jre
@@ -25,7 +26,8 @@ confluent-5.1.2/bin/confluent start
 </p>
 </details>
 
-### MySQL
+<details><summary>MySQL on Win10</summary><p>
+
 1. get mysql installer from https://dev.mysql.com/downloads/mysql/
 2. install it, remember to check the requirement in install process
 3. add user with username: "frt2" and password: "F@stR1ver@USA" as DBAdmin
@@ -59,13 +61,23 @@ CALL DO_INSERTS();
 ~~~~
 * Default port is 3306
 
-## Grafana
+</p>
+</details>
+
+<details><summary>Grafana on Win10</summary>
+<p>
+
 1. Get installer from https://grafana.com/grafana/download?platform=windows
 2. Install it
 3. Set things accordingly
 * Default port is 3000
 
+</p>
+</details>
+
 ## Procedures for Setting up FRT Datalake Demo Components: Cloudera, Apache Kafka
+
+
 
 
 
