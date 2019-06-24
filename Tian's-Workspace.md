@@ -1,6 +1,8 @@
 
 ## Procedures for Setting up FRT Stream Demo Components: Confluent, MySQL and Grafana
 ### Confluent in Ubuntu on Win10
+<details> <summary>Confluent in Ubuntu on Win10</summary> 
+<p>
 1. Install Java jdk 11:
 ~~~~ Shell
 sudo apt install default-jre
@@ -19,6 +21,10 @@ confluent-5.1.2/bin/confluent start
 ~~~~
 * For some reason, Kafka start is super slow, just wait.
 * Server port (default is 8000) and the connector port (default is 8090) 
+
+</p>
+</details>
+
 ### MySQL
 1. get mysql installer from https://dev.mysql.com/downloads/mysql/
 2. install it, remember to check the requirement in install process
