@@ -1,5 +1,8 @@
 
 ## Procedures for Setting up FRT Stream Demo Components: Confluent, MySQL and Grafana
+<details>
+***
+<p>
 
 ### Confluent in Ubuntu on Win10
 
@@ -69,12 +72,14 @@ CALL DO_INSERTS();
 
    * Default port is 3000
    * If cannot see data points after zoom in, change the min interval
+</p></details>
 
-
+***
 
 ## Procedures for Setting up FRT Datalake Demo Components: Cloudera, Apache Kafka
-### Cloudera
+<details><p>
 
+### Cloudera
 1. Get virtual box: https://www.virtualbox.org/wiki/Downloads
 
    * Make sure Hyper-v and Hypervisor platform are enabled in Windows features.
@@ -117,7 +122,6 @@ mkdir /home/cloudera/shared
 sudo mount -t vboxsf /home/cloudera/shared shared
 ```
 
+</p></details>
 
-
-
-
+***
