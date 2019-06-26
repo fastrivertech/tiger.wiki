@@ -83,13 +83,10 @@ CALL DO_INSERTS();
 * Will be super slow, just do something while waiting.
 5. Start Cloudera from localhost:7180 with cloudera/cloudera
 6. Disable unneeded service: Hue/Impala/Key-Value Store/Oozie/Solr/Sqoop1/Sqoop2
-7. Install and strat kafka:
+7. Install and strat kafka(do not download all updates):
 ``` bash
 sudo yum clean all
 sudo yum update
-```
-* Type N when prompt if download all update
-``` bash
 sudo yum install kafka
 yum install kafka-server
 sudo service kafka-server start
@@ -98,7 +95,7 @@ sudo service kafka-server start
 ``` bash
 vim /etc/kafka/conf/server.properties
 ```
-set listeners=PLAINTEXT:192.168.56.103:9092
+* set listeners=PLAINTEXT:192.168.56.103:9092
 
 9. Restart server:
 `sudo service kafka-server restart`
