@@ -71,12 +71,55 @@ CALL DO_INSERTS();
 2. Install it
 3. Set things accordingly
 * Default port is 3000
+* If cannot see data points after zoom in, change the min interval
 
 </p>
 </details>
 
 ## Procedures for Setting up FRT Datalake Demo Components: Cloudera, Apache Kafka
+<details><summary>Cloudera</summary>
+<p>
 
+1. Get virtual box: https://www.virtualbox.org/wiki/Downloads
+* Make sure Hyper-v and Hypervisor platform are enabled in Windows features.
+2. Get CDH Virtualbox verison: https://www.cloudera.com/downloads/quickstart_vms/5-13.html
+3. Unzip and import the file to virtualbox.
+* If freeze start startup screen, try to change chipset to ICH9
+* After centOS screen finish loading, might need to press ESC to step.
+* Repeat close and load vm might cause blue screen when memory is not sufficient. 
+4. Run Cloudera Express on desktop
+* Will be super slow, just do something while waiting.
+5. Start Cloudera from localhost:7180 with cloudera/cloudera
+6. Disable unneeded service: Hue/Impala/Key-Value Store/Oozie/Solr/Sqoop1/Sqoop2
+7. Install and strat kafka:
+``` bash
+sudo yum clean all
+sudo yum update
+```
+* Type N when prompt if download all update
+``` bash
+sudo yum install kafka
+yum install kafka-server
+sudo service kafka-server start
+```
+8. Configure
+``` bash
+vim /etc/kafka/conf/server.properties
+```
+set listeners=PLAINTEXT:192.168.56.103:9092
+
+9. Restart server:
+`sudo service kafka-server restart`
+
+10. Power off vm and set network adapter 1 to NAT and adapter 2 to host only NAT
+
+11. In vm manager, set shared folder, enable auto mount and in vm: 
+```
+mkdir /home/cloudera/shared
+sudo mount -t vboxsf /home/cloudera/shared shared
+```
+</p>
+</details>
 
 
 
