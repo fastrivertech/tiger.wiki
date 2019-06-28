@@ -80,8 +80,9 @@ CALL DO_INSERTS();
 
    * Default port is 3000
    * If cannot see data points after zoom in, change the min interval
-</p></details>
+</p>
    How to start/stop it?
+</details>
 
 ***
 
