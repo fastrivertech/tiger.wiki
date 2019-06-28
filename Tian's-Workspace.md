@@ -81,8 +81,7 @@ CALL DO_INSERTS();
    * Default port is 3000
    * If cannot see data points after zoom in, change the min interval
 </p></details>
-   how to start/stop it?
-***
+   How to start/stop it?
 
 ## Procedures for Setting up FRT Datalake Demo Components: Cloudera, Apache Kafka on Win 10
 <details>
