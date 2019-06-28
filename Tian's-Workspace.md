@@ -1,7 +1,6 @@
 
 ## Procedures for Setting up FRT Stream Demo Components: Confluent, MySQL and Grafana
 <details>
-***
 <p>
 
 ### Confluent in Ubuntu on Win10
