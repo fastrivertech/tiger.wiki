@@ -83,6 +83,8 @@ CALL DO_INSERTS();
 </p></details>
    How to start/stop it?
 
+***
+
 ## Procedures for Setting up FRT Datalake Demo Components: Cloudera, Apache Kafka on Win 10
 <details>
 <p>
