@@ -2,7 +2,9 @@
 ## Procedures for Setting up FRT Stream Demo Components: Confluent, MySQL and Grafana
 <details>
 <p>
+
 ### Install Ubuntu on Win 10
+
 1. Download Ubuntu for Win 10
 2. Install Ubuntu on Win 10
 
