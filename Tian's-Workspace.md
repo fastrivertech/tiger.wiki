@@ -1,5 +1,5 @@
 
-## Procedures for Setting up FRT Stream Demo Components: Confluent, MySQL and Grafana
+## Procedures for Setting up FRT Stream Demo Components: Confluent, MySQL and Grafana on Wind 10
 <details>
 <p>
 
@@ -11,10 +11,14 @@
 ### Confluent in Ubuntu on Win10
 
 1. Install Java jdk 11:
+   * Download Open jdk 11? or Oracle jdk 11?
+   * Unzip? 
+   * Install 
 ~~~~ diff
 sudo apt install default-jre
-sudo apt install openjdk-11-jre-headless
+sudo apt install openjdk-11-jre-headless 
 ~~~~
+
 2. Install confluent 5.2.2:
    * Download tar file from https://www.confluent.io/download/ to desired directory
    * Unzip file and set scripts executable:
@@ -27,17 +31,17 @@ chmod +x confluent-5.2.2/bin/*
 confluent-5.1.2/bin/confluent start
 ~~~~
 4) 
-   
-   * For some reason, Kafka start is super slow, just wait.
-   * Server port (default is 8000) and the connector port (default is 8090) 
+   * For some reason, Kafka start is super slow, just wait. (Can you diagnose it?)
+   * Confluent console: http://localhost:8000
+   * Connector port (default is 8090) ?
 
-
-### MySQL on Win10
+### Install MySQL on Win10
 
 1. Get mysql installer from https://dev.mysql.com/downloads/mysql/
-2. Install it, remember to check the requirement in install process
-3. Add user with username: "frt2" and password: "F@stR1ver@USA" as DBAdmin
+2. Install it (how to install?), remember to check the requirement in install process
+3. (How ?) Add user with username: "frt2" and password: "F@stR1ver@USA" as DBAdmin
 4. At mysql workbench: add new schema with name "FHIR_DB" with following code:
+   How to create FHIR_DB schema? why need to follow the script?
 ~~~~ sql
 DROP PROCEDURE IF EXISTS DO_INSERTS;
 DELIMITER //
@@ -68,20 +72,21 @@ CALL DO_INSERTS();
 5) * Default port is 3306
 
 
-### Grafana on Win10
+### Install Grafana on Win10
 
 1. Get installer from https://grafana.com/grafana/download?platform=windows
-2. Install it
+2. Install it (How ?)
 3. Set things accordingly
 
    * Default port is 3000
    * If cannot see data points after zoom in, change the min interval
 </p></details>
-
+   how to start/stop it?
 ***
 
-## Procedures for Setting up FRT Datalake Demo Components: Cloudera, Apache Kafka
-<details><p>
+## Procedures for Setting up FRT Datalake Demo Components: Cloudera, Apache Kafka on Win 10
+<details>
+<p>
 
 ### Cloudera
 1. Get virtual box: https://www.virtualbox.org/wiki/Downloads
