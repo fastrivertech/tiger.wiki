@@ -92,22 +92,28 @@ CALL DO_INSERTS();
 
 ### Cloudera
 1. Get virtual box: https://www.virtualbox.org/wiki/Downloads
-
+   File name?  
    * Make sure Hyper-v and Hypervisor platform are enabled in Windows features.
-
-2. Get CDH Virtualbox verison: https://www.cloudera.com/downloads/quickstart_vms/5-13.html
+   How to make sure?
+ 
+2. Get CDH Virtualbox verson: https://www.cloudera.com/downloads/quickstart_vms/5-13.html
+   File name?
 3. Unzip and import the file to virtualbox.
-
+   How to import?       
    * If freeze start startup screen, try to change chipset to ICH9
+     How to change it?
    * After centOS screen finish loading, might need to press ESC to step.
+     centOS? 
    * Repeat close and load vm might cause blue screen when memory is not sufficient. 
-
+   
 4. Run Cloudera Express on desktop
 
    * Will be super slow, just do something while waiting.
 
 5. Start Cloudera from localhost:7180 with cloudera/cloudera
+   How?
 6. Disable unneeded service: Hue/Impala/Key-Value Store/Oozie/Solr/Sqoop1/Sqoop2
+   How?
 7. Install and strat kafka(do not download all updates):
 ``` bash
 sudo yum clean all
