@@ -5,44 +5,53 @@
 
 ### Install Ubuntu on Win 10
 
-1. Download Ubuntu for Win 10?
-2. Install Ubuntu on Win 10?
+1. Download Ubuntu for Win 10
+   * Get app from Microsoft Store
+   * Make sure the Windows Subsystem for Linux, Hyper-V and Hypervisor Platform are enabled in setting -> "Turn Windows Feature on or off", if not, enable them all, click ok, wait for installing, then restart computer.
+   * Ubuntu system terminal is ready through Ubuntu app
+2. Use Ubuntu visit Win 10 file system
+   * file path is '/mnt/{disk_partition_name}/{path_to_file_on_windows}'
+   * Eg. "C:\Users\qinti\downloads\a.cpp" => "/mnt/c/users/qinti/downloads/a.cpp"
 
 ### Confluent in Ubuntu on Win10
 
 1. Install Java jdk 11:
-   * Download Open jdk 11? or Oracle jdk 11?
-   * Unzip? 
-   * Install 
-~~~~ diff
-sudo apt install default-jre
-sudo apt install openjdk-11-jre-headless 
-~~~~
+   * jdk 11 can be installed via manual download(oracle jdk) or command line installation(open jdk)
+   > Oracle jdk 11:
+   * Download Oracle jdk 11 from https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html via Windows.
+   * Copy file to Ubuntu from desired location in Ubuntu: `cp /mnt/c/users/{Username}/downloads/jdk-11.0.3_linux-x64_bin.tar.gz .`
+   * Unzip: `tar -xvf jdk-11.0.3_linux-x64_bin.tar.gz`
+   * Delete tar file: `rm jdk-11.0.3_linux-x64_bin.tar.gz`
+   * Install: set JAVA_HOME and CLASSPATH when needed.
+   > openjdk 11: 
+   ~~~~ diff
+   sudo apt install default-jre
+   sudo apt install openjdk-11-jre-headless 
+   ~~~~
 
 2. Install confluent 5.2.2:
    * Download tar file from https://www.confluent.io/download/ to desired directory
    * Unzip file and set scripts executable:
-~~~~ Shell
-tar -xvf confluent-5.2.2-2.12.tar.gz
-chmod +x confluent-5.2.2/bin/*
-~~~~
-3. Start Confluent:
-~~~~ 
-confluent-5.1.2/bin/confluent start
-~~~~
+   ~~~~ Shell
+   tar -xvf confluent-5.2.2-2.12.tar.gz
+   chmod +x confluent-5.2.2/bin/*
+   ~~~~
 4) 
-   * For some reason, Kafka start is super slow, just wait. (Can you diagnose it?)
+   <del> For some reason, Kafka start is super slow, just wait. (After change to my high-end PC everything is fine now) </del>
    * Confluent console: http://localhost:8000
-   * Connector port (default is 8090) ?
+   * Connector port (default is 8090) can be changed at {path}/conf/server.xml
+   * Since confluence contains tomcat server, if want to use with another tomcat server, additional port setting is needed.
+5. Start: `PATH_TO_CONFLUENCE\bin\confluence start`
+   Stop: `PATH_TO_CONFLUENCE\bin\confluence stop`
 
 ### Install MySQL on Win10
 
 1. Get mysql installer from https://dev.mysql.com/downloads/mysql/
-2. Install it (how to install?), remember to check the requirement in install process
-3. (How ?) Add user with username: "frt2" and password: "F@stR1ver@USA" as DBAdmin
-4. At mysql workbench: add new schema with name "FHIR_DB" with following code:
-   How to create FHIR_DB schema? why need to follow the script?
+2. Install it following the installer, remember to check the requirement in install process
+3. In mysql workbench->Administration(left panel)->MANAGEMENT->Users and Privileges->add account(bottom at main panel): Add user with username: "frt2" and password: "F@stR1ver@USA" with role: DBAdmin
+4. At mysql workbench->File->open new query tab: add new schema with name "FHIR_DB" with following code and execute it, this script include schema name, table name, table matadata, and a reusable procedure that insert 1000 random records:
 ~~~~ sql
+CREATE SCHEMA `FHIR_DB` ;
 DROP PROCEDURE IF EXISTS DO_INSERTS;
 DELIMITER //
 CREATE PROCEDURE DO_INSERTS()
@@ -75,13 +84,14 @@ CALL DO_INSERTS();
 ### Install Grafana on Win10
 
 1. Get installer from https://grafana.com/grafana/download?platform=windows
-2. Install it (How ?)
+2. Install it with installer(all can follow default setting)
 3. Set things accordingly
-
+4. Run grafana as service using NSSM.exe, which is in the installation directory 
+5. Stop grafana service by "Ctrl+Shift+Esc"->service->grafana(right click)->stop
    * Default port is 3000
    * If cannot see data points after zoom in, change the min interval
+
 </p>
-   How to start/stop it?
 </details>
 
 ***
@@ -91,29 +101,26 @@ CALL DO_INSERTS();
 <p>
 
 ### Cloudera
-1. Get virtual box: https://www.virtualbox.org/wiki/Downloads
-   File name?  
-   * Make sure Hyper-v and Hypervisor platform are enabled in Windows features.
-   How to make sure?
+1. Get and run virtual box installer: https://www.virtualbox.org/wiki/Downloads
+   File name: VirtualBox-6.0.8-130520-Win.exe 
+   * Make sure Hyper-v and Hypervisor platform are enabled in in setting -> "Turn Windows Feature on or off"
  
 2. Get CDH Virtualbox verson: https://www.cloudera.com/downloads/quickstart_vms/5-13.html
-   File name?
-3. Unzip and import the file to virtualbox.
-   How to import?       
-   * If freeze start startup screen, try to change chipset to ICH9
-     How to change it?
-   * After centOS screen finish loading, might need to press ESC to step.
-     centOS? 
+   * File name: cloudera-quickstart-vm-5.13.0-0-virtualbox.zip
+3. Unzip and import the unzipped file to virtualbox via virtualbox->import->choose appliance->cloudera-quickstart-vm-5.13.0-0-virtualbox-disk1.vmdk
+         
+   * If freeze start startup screen, try to change chipset to ICH9 in Settings->system->motherboard->chipset
+   * VM should start with a CentOS loading screen, after centOS loading screen finish, might need to press ESC to step.
    * Repeat close and load vm might cause blue screen when memory is not sufficient. 
    
 4. Run Cloudera Express on desktop
 
    * Will be super slow, just do something while waiting.
 
-5. Start Cloudera from localhost:7180 with cloudera/cloudera
-   How?
+5. Start Cloudera from localhost:7180 via internet browser with username/password: cloudera/cloudera
+   * start cloudera server form main page: action->start
 6. Disable unneeded service: Hue/Impala/Key-Value Store/Oozie/Solr/Sqoop1/Sqoop2
-   How?
+   * {service_name}->action->stop
 7. Install and strat kafka(do not download all updates):
 ``` bash
 sudo yum clean all
