@@ -5,8 +5,8 @@
 
 ### Install Ubuntu on Win 10
 
-1. Download Ubuntu for Win 10
-2. Install Ubuntu on Win 10
+1. Download Ubuntu for Win 10?
+2. Install Ubuntu on Win 10?
 
 ### Confluent in Ubuntu on Win10
 
