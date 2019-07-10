@@ -1,3 +1,5 @@
+
+
 ## Summary of Splice Machine self-paced training
 ### Software requirement
    | Software | Version |
@@ -35,8 +37,129 @@ right corner of task bar, it should be a small whale icon. Hover on it you shoul
    empty path annotation
    ```
    9. For training, open `localhost:8090` in web-browser to enter training.
-### Use of splice machine
 
+### Use of splice machine
+#### Import data
+   * Splice shell : `/opt/sqlshell/sqlshell.sh`
+   * Function: [IMPORT_DATA](https://doc.splicemachine.com/sqlref_sysprocs_importdata.html)   
+   ``` sql
+   call SYSCS_UTIL.IMPORT_DATA (
+	schemaName,
+	tableName,
+	insertColumnList | null,
+	fileOrDirectoryName,
+	columnDelimiter | null,
+	characterDelimiter | null,
+	timestampFormat | null,
+	dateFormat | null,
+	timeFormat | null,
+	badRecordsAllowed,
+	badRecordDirectory | null,
+	oneLineRecords | null,
+	charset | null 
+   );
+   ```
+   * Example: `call SYSCS_UTIL.IMPORT_DATA('DEV1','import_example',null,'s3a://splice-examples/import/example1.csv',null,null,null,null,null,0,null,null,null);`
+   * Other Functions: [BULK_IMPORT_HFILE](https://doc.splicemachine.com/bestpractices_ingest_bulkimport.html), [MERGE_DATA_FROM_FILE](https://doc.splicemachine.com/sqlref_sysprocs_mergedata.html); 
+   * Document: https://doc.splicemachine.com/bestpractices_ingest_import.html
+
+#### Connect with JDBC
+##### Document
+   * https://doc.splicemachine.com/tutorials_connectjdbc_intro.html
+##### Spark
+   ``` spark
+   val localJDBCURL = """jdbc:splice://localhost:1527/splicedb;user=splice;password=admin"""
+import java.sql.{DriverManager,Connection}
+var conn = DriverManager.getConnection(localJDBCURL)
+conn.setAutoCommit(false)
+var statement = conn.createStatement()
+
+def checkBalance(suppKey: Integer) : Unit = {
+    var resSet = statement.executeQuery("SELECT S_ACCTBAL FROM DEV2.SUPPLIER WHERE S_SUPPKEY = " + suppKey.toString())
+    while ( resSet.next() ) {
+        var bl = resSet.getString("S_ACCTBAL")
+        println("================ Current account balance: " + bl + " ====================");
+    }
+}
+
+   ```
+##### Python
+   * In console
+   ```
+   pip install jaydebeapi
+   ```
+   * In python
+   ``` python
+   import jaydebeapi
+>>> conn = jaydebeapi.connect("com.splicemachine.db.jdbc.ClientDriver",
+"jdbc:splice://asdsaccount-qatest4.splicemachine-qa.io:1527/splicedb",
+{'user': "yourUserId", 'password': "yourPassword", 'ssl': "basic"},
+"/Users/admin/Downloads/db-client-2.6.1.1736.jar")
+>>> curs = conn.cursor()
+>>> curs.execute('select count(1) from sys.systables')
+>>> n = curs.fetchall()
+>>> n
+[(<jpype._jclass.java.lang.Long object at 0x11fd61ad0>,)]
+>>> int(n[0][0].value)
+   ```
+##### Java
+   ``` java
+package com.splicemachine.cs.tools
+
+import java.sql.*;
+
+/**
+* Simple example that establishes a connection with splice and does a few basic JDBC operations
+*/
+public class SampleJDBC {
+public static void main(String[] arg) {
+    //JDBC Connection String - sample connects to local database
+    String dbUrl = "jdbc:splice://localhost:1527/splicedb;user=YourUserId;password=YourPassword";
+    try{
+        //For the JDBC Driver - Use the Apache Derby Client Driver
+        Class.forName("com.splicemachine.db.jdbc.ClientDriver");
+    }catch(ClassNotFoundException cne){
+        cne.printStackTrace();
+        return; //exit early if we can't find the driver
+    }
+
+    try(Connection conn = DriverManager.getConnection(dbUrl)){
+        //Create a statement
+        try(Statement statement = conn.createStatement()){
+
+            //Create a table
+            statement.execute("CREATE TABLE MYTESTTABLE(a int, b varchar(30))");
+
+            //Insert data into the table
+            statement.execute("insert into MYTESTTABLE values (1,'a')");
+            statement.execute("insert into MYTESTTABLE values (2,'b')");
+            statement.execute("insert into MYTESTTABLE values (3,'c')");
+            statement.execute("insert into MYTESTTABLE values (4,'c')");
+            statement.execute("insert into MYTESTTABLE values (5,'c')");
+
+            int counter=0;
+            //Execute a Query
+            try(ResultSet rs=statement.executeQuery("select a, b from MYTESTTABLE")){
+                while(rs.next()){
+                    counter++;
+                    int val_a=rs.getInt(1);
+                    String val_b=rs.getString(2);
+                    System.out.println("record=["+counter+"] a=["+val_a+"] b=["+val_b+"]");
+                }
+            }
+        }
+
+    }catch (SQLException se) {
+        se.printStackTrace();
+    }
+}
+   ```
+#### Advanced features
+##### Hint
+##### Analyze
+#### Analyze / Machine Learning
+##### Python lib
+##### Scala
 
 ***
 
