@@ -1,3 +1,45 @@
+## Summary of Splice Machine self-paced training
+### Software requirement
+   | Software | Version |
+   | --- | --- |
+   | Win10 64bit | patch 1903 |
+   | Docker Desktop | Community 18.09.2 |
+   | SpliceMachine | docker image /standalone:1.1.23 |
+ 
+### Skill points needed
+   * Must: SQL, Spark(Scala), python, java
+   * Option: logistic regression, machine learning theory.
+
+### What is splice machine
+   * Splice Machine is a distributed database with in memory analyze engine Spark and HDFS data storage. 
+   * Splice Machine is designed to handle large scale data storage and high concurrent data analyze.
+
+### Properties of splice machine
+Large scale, high concurrent.
+
+### Set up of splice machine
+   1. Make sure Hyper-V and Hypervisor Platform are enabled in setting -> "Turn Windows Feature on or off", if not, enable them all, click ok, wait for installing, then restart computer.
+   2. Get docker desktop from https://hub.docker.com/?overlay=onboarding
+   3. Install with downloaded installer, everything can go with default settings, for now.
+   4. Run docker desktop from exe file, it will need several minutes to start. When it is done, check the 
+right corner of task bar, it should be a small whale icon. Hover on it you should see "Docker Desktop is running".
+   5. Right click the icon -> Settings -> Advanced, make sure CPUs is at least 2 and Memory is at least 4096MB. 16384MB memory is better. Click apply and wait docker ready, hover on the icon for status.
+   6. Open cmd and run: `docker run -ti --sysctl net.ipv6.conf.all.disable_ipv6=1 --name spliceserver --hostname localhost -p 1527:1527 -p 4040:4040 -p 7078:7078 -p 8080:8080 -p 8090:8090 -p 8091:8091 -p 4041:4041 -p 8081:8081 -p 8082:8082 splicemachine/standalone:1.1.23`
+   7. After download is done, you should automatically log into the container in the /opt directory. If not, you can attach it with cmd command: `docker attach spliceserver`.
+   8. in the shell of the container, run `/opt/start-all.sh`, wait for warning show up:
+   ``` 
+   WARNING: The (sub)resource method createNote in org.apache.zeppelin.rest.NotebookRestApi contains 
+   empty path annotation.
+
+   WARNING: The (sub)resource method getNoteList in org.apache.zeppelin.rest.NotebookRestApi contains 
+   empty path annotation
+   ```
+   9. For training, open `localhost:8090` in web-browser to enter training.
+### Use of splice machine
+
+
+***
+
 
 ## Procedures for Setting up FRT Stream Demo Components: Confluent, MySQL and Grafana on Wind 10
 <details>
