@@ -156,6 +156,18 @@ public static void main(String[] arg) {
    ```
 #### Advanced features
 ##### Hint
+   * Document: https://doc.splicemachine.com/developers_tuning_queryoptimization.html
+   * Provide hints to Splice Machine query optimizer, optimizing query manually 
+   * Except joinOrder is used after From clause, use all other hints after table identifier.
+   * Hint must be end of line(eg. followed with \n)
+
+   | Hint Type	| Example | Used to Specify |
+| --- | --- | --- |
+| Index	| --splice-properties index=my_index | Which index to use or not use |
+| Join Order | --splice-properties joinOrder=fixed | Which join order to use for two tables |
+| Join Strategy | --splice-properties joinStrategy=sortmerge | How a join is processed (in conjunction with the Join Order hint) |
+| Spark	| --splice-properties useSpark=true | That you want a query to run (or not run) on Spark |
+| Delete | --splice-properties bulkDeleteDirectory='/path' | That you are deleting a large amount of data and want to bypass the normal write pipeline to speed up the deletion. |
 ##### Analyze
 #### Analyze / Machine Learning
 ##### Python lib
