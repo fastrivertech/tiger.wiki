@@ -37,6 +37,7 @@ right corner of task bar, it should be a small whale icon. Hover on it you shoul
    empty path annotation
    ```
    9. For training, open `localhost:8090` in web-browser to enter training.
+   10. To use without notebook, simply add exit to start-all.sh, before the line start zepplin.
 
 ### Use of splice machine
 #### Import data
@@ -154,6 +155,10 @@ public static void main(String[] arg) {
     }
 }
    ```
+#### Database console
+   * Access db console(spark) with localhost:4040
+   * The console is not accessible until first spark query is ran on cluster
+
 #### Advanced features
 ##### Hint
    * Document: https://doc.splicemachine.com/developers_tuning_queryoptimization.html
@@ -168,10 +173,6 @@ public static void main(String[] arg) {
 | Join Strategy | --splice-properties joinStrategy=sortmerge | How a join is processed (in conjunction with the Join Order hint) |
 | Spark	| --splice-properties useSpark=true | That you want a query to run (or not run) on Spark |
 | Delete | --splice-properties bulkDeleteDirectory='/path' | That you are deleting a large amount of data and want to bypass the normal write pipeline to speed up the deletion. |
-##### Analyze
-#### Analyze / Machine Learning
-##### Python lib
-##### Scala
 
 ***
 
