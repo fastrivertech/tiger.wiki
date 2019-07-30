@@ -2,7 +2,7 @@
 
 ## Summary of Splice Machine self-paced training
 ### Software requirement
-   | Software | Version | DL Link |
+   | Software | Version | Get |
    | --- | --- | --- |
    | Win10 64bit | patch 1903 | --- |
    | Docker Desktop | Community 18.09.2 | https://hub.docker.com/?overlay=onboarding |
@@ -28,11 +28,14 @@ right corner of task bar, it should be a small whale icon. Hover on it you shoul
 | Port | Usage | Optional |
 | --- | --- | --- |
 | 1527 | Database connection | No |
-| 4040 | Spark Console | Yes |
+| 4040 | SparkUI | Yes |
+| 4041 | SparkUI(Backup) | Yes |
 | 7078 | Spark Cluster | No |
 | 8080 | Webserver | Yes |
+| 8081 | Spark Worker | No |
+| 8082 | Spark Worker | No |
 | 8090 | Zeppelin | Yes |
-
+| 8091 | Spark Master | No |
 
    * External folder can be mounted into docker container by add `--mount type=bind,source=<source-dir>,target=<target-dir>` after `run`.
 
@@ -47,7 +50,7 @@ right corner of task bar, it should be a small whale icon. Hover on it you shoul
    ```
    9. For training, open `localhost:8090` in web-browser to enter training.
    10. To use without notebook, simply add exit to start-all.sh, before the line start zepplin.
-
+   11. To delete image, since each existing container of such images tags the image and image cannot be completely removed unless all tags have been removed, all container of such image must be doomed first, then we can use `docker rmi <imageID>` to delete local image.
 ### Use of splice machine
 #### Import data
    * Splice shell : `/opt/sqlshell/sqlshell.sh`
