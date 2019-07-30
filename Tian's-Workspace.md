@@ -2,15 +2,11 @@
 
 ## Summary of Splice Machine self-paced training
 ### Software requirement
-   | Software | Version |
-   | --- | --- |
-   | Win10 64bit | patch 1903 |
-   | Docker Desktop | Community 18.09.2 |
-   | SpliceMachine | docker image /standalone:1.1.23 |
- 
-### Skill points needed
-   * Must: SQL, Spark(Scala), python, java
-   * Option: logistic regression, machine learning theory.
+   | Software | Version | DL Link |
+   | --- | --- | --- |
+   | Win10 64bit | patch 1903 | --- |
+   | Docker Desktop | Community 18.09.2 | https://hub.docker.com/?overlay=onboarding |
+   | SpliceMachine | docker image /standalone:1.1.23 | via Docker Desktop |
 
 ### What is splice machine
    * Splice Machine is a distributed database with in memory analyze engine Spark and HDFS data storage. 
@@ -26,7 +22,20 @@ Large scale, high concurrent.
    4. Run docker desktop from exe file, it will need several minutes to start. When it is done, check the 
 right corner of task bar, it should be a small whale icon. Hover on it you should see "Docker Desktop is running".
    5. Right click the icon -> Settings -> Advanced, make sure CPUs is at least 2 and Memory is at least 4096MB. 16384MB memory is better. Click apply and wait docker ready, hover on the icon for status.
-   6. Open cmd and run: `docker run -ti --sysctl net.ipv6.conf.all.disable_ipv6=1 --name spliceserver --hostname localhost -p 1527:1527 -p 4040:4040 -p 7078:7078 -p 8080:8080 -p 8090:8090 -p 8091:8091 -p 4041:4041 -p 8081:8081 -p 8082:8082 splicemachine/standalone:1.1.23`
+   6. Open cmd and run: `docker run -ti --sysctl net.ipv6.conf.all.disable_ipv6=1 --name spliceserver --hostname localhost -p 1527:1527 -p 4040:4040 -p 7078:7078 -p 8080:8080 -p 8090:8090 -p 8091:8091 -p 4041:4041 -p 8081:8081 -p 8082:8082 splicemachine/standalone:1.1.23`.
+   7. Port usage:
+
+| Port | Usage | Optional |
+| --- | --- | --- |
+| 1527 | Database connection | No |
+| 4040 | Spark Console | Yes |
+| 7078 | Spark Cluster | No |
+| 8080 | Webserver | Yes |
+| 8090 | Zeppelin | Yes |
+
+
+   * External folder can be mounted into docker container by add `--mount type=bind,source=<source-dir>,target=<target-dir>` after `run`.
+
    7. After download is done, you should automatically log into the container in the /opt directory. If not, you can attach it with cmd command: `docker attach spliceserver`.
    8. in the shell of the container, run `/opt/start-all.sh`, wait for warning show up:
    ``` 
