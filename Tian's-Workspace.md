@@ -22,6 +22,7 @@ Large scale, high concurrent.
    4. Run docker desktop from exe file, it will need several minutes to start. When it is done, check the 
 right corner of task bar, it should be a small whale icon. Hover on it you should see "Docker Desktop is running".
    5. Right click the icon -> Settings -> Advanced, make sure CPUs is at least 2 and Memory is at least 4096MB. 16384MB memory is better. Click apply and wait docker ready, hover on the icon for status.
+   11. To delete previously installed image, since each existing container of such images tags the image and image cannot be completely removed unless all tags have been removed, all container of such image must be doomed first, checking by `docker ps -a` and rm container by `docker rm <container>` accordingly, then we can use `docker rmi <imageID>` to delete local image.
    6. Open cmd and run: `docker run -ti --sysctl net.ipv6.conf.all.disable_ipv6=1 --name spliceserver --hostname localhost -p 1527:1527 -p 4040:4040 -p 7078:7078 -p 8080:8080 -p 8090:8090 -p 8091:8091 -p 4041:4041 -p 8081:8081 -p 8082:8082 splicemachine/standalone:1.1.23`.
    7. Port usage:
 
@@ -50,7 +51,7 @@ right corner of task bar, it should be a small whale icon. Hover on it you shoul
    ```
    9. For training, open `localhost:8090` in web-browser to enter training.
    10. To use without notebook, simply add exit to start-all.sh, before the line start zepplin.
-   11. To delete image, since each existing container of such images tags the image and image cannot be completely removed unless all tags have been removed, all container of such image must be doomed first, then we can use `docker rmi <imageID>` to delete local image.
+   
 ### Use of splice machine
 #### Import data
    * Splice shell : `/opt/sqlshell/sqlshell.sh`
