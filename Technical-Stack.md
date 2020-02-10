@@ -41,3 +41,4 @@
 &emsp;&diams; Oracle WebLogic Server<br>
 &emsp;&diams; Docker<br>
 &emsp;&diams; Kubernetes<br>
+&emsp;&diams; OpenShift<br>
