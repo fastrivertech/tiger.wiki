@@ -39,11 +39,10 @@
 ### Application Containers<br>
 &emsp;&diams; Apache Tomcat Server<br>
 &emsp;&diams; Oracle WebLogic Server<br>
-
-### [Container Repository](https://searchitoperations.techtarget.com/definition/container-repository?src=6018723&asrc=EM_ERU_123351064&utm_content=eru-rd2-control&utm_medium=EM&utm_source=ERU&utm_campaign=20200210_ERU%20Transmission%20for%2002/10/2020%20(UserUniverse:%20674496))<br>
-
-A container repository is a collection of related container images used to provide different versions of an application. A container typically consists of a container image, which is a file that has anything that a piece of software may need to run such as Docker Hub and Docker Images. Container image repositories are an integral element of development and deployment practices that make use of containers and PaaS environments. <br>
-
 &emsp;&diams; Docker<br>
 &emsp;&diams; Kubernetes<br>
 &emsp;&diams; OpenShift<br>
+
+### [Container Repository](https://searchitoperations.techtarget.com/definition/container-repository?src=6018723&asrc=EM_ERU_123351064&utm_content=eru-rd2-control&utm_medium=EM&utm_source=ERU&utm_campaign=20200210_ERU%20Transmission%20for%2002/10/2020%20(UserUniverse:%20674496))<br>
+
+A **container repository** is a collection of related container images used to provide different versions of an application. A container typically consists of a container image, which is a file that has anything that a piece of software may need to run such as Docker Hub and Docker Images. Container image repositories are an integral element of development and deployment practices that make use of containers and PaaS environments.  A **container registry** is a collection of repositories made to store container images.<br>
