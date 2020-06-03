@@ -39,9 +39,9 @@
 4. Start Apache tomcat Admin Console<br>
    http://localhost:8080 with user/passwrd - admin/admin
    
-   APP URL:
-   http://localhost:8080/frt-fhir-doc/apidocs
-   http://localhost:8080/frt-fhir-rest/1.0/Patient
+   APP URL:<br>
+   http://localhost:8080/frt-fhir-doc/apidocs<br>
+   http://localhost:8080/frt-fhir-rest/1.0/Patient<br>
 
 ### Deploy FHIR application as webapp
 1. Drop frt-fhir-rest.war to C:\apache-tomcat-9.0.12\webapps
