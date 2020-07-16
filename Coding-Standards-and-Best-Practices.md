@@ -16,6 +16,7 @@ https://wiki.sei.cmu.edu/confluence/display/java/SEI+CERT+Oracle+Coding+Standard
 http://pl.cs.jhu.edu/oose/lectures/design-principles.shtml 
 https://www.oodesign.com/design-principles.html
 * PHI Handling
+* HIPAA
 * RESTful API Standards and Best Practice
 https://www.oreilly.com/library/view/restful-java-patterns/9781783287963/
 * Java Coding Standards
