@@ -15,13 +15,13 @@
 * Data Flow<br>
   [frt-service ] (on node 1) ->
   -> FhirTopic ->
-  -> [Confluent Kafka -> KSQL -> MySQL -> Grafana UI] (no node 2)
+  -> [Confluent Kafka -> KSQL -> MySQL -> Grafana UI] (on node 2)
 
   [frt-service ] (on node 1) -> 
   -> FhirTopic -> 
-  -> [ frt-fhir-ingestor -> data lake -> frt-fhir-analytics] (node 3) -> 
+  -> [ frt-fhir-ingestor -> data lake -> frt-fhir-analytics] (on node 3) -> 
   -> FhirDlTopic -> 
-  -> [Confluent Kafka -> KSQL -> MySQL -> Grafana UI] (no node 2)
+  -> [Confluent Kafka -> KSQL -> MySQL -> Grafana UI] (on node 2)
 
 
 
