@@ -20,15 +20,15 @@ The demo requires three packages:
 *   install and run: standard alone Splice Machine
 
 ### Data Flow<br>
-  [frt-service ] (on node 1) <br>
+  [frt-service ] (on **Node 1**) <br>
   -> **FhirTopic** <br>
-  -> [Confluent Kafka -> KSQL -> MySQL -> Grafana UI] (on node 2)<br>
+  -> [Confluent Kafka -> KSQL -> MySQL -> Grafana UI] (on **Node 2**)<br>
 
-  [frt-service ] (on node 1) <br>
+  [frt-service ] (on **Node 1**) <br>
   -> **FhirTopic** <br>
-  -> [ frt-fhir-ingestor -> Data Lake -> frt-fhir-analytics] (on node 3) <br>
+  -> [ frt-fhir-ingestor -> Data Lake -> frt-fhir-analytics] (on **Node 3**) <br>
   -> **FhirDlTopic** <br>
-  -> [Confluent Kafka -> KSQL -> MySQL -> Grafana UI] (on node 2) <br>
+  -> [Confluent Kafka -> KSQL -> MySQL -> Grafana UI] (on **Node 2**) <br>
 
 
 
