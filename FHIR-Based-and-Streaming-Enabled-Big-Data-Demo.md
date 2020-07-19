@@ -24,7 +24,7 @@ The demo requires three packages:
 
   [frt-service ] (on node 1) <br>
   -> FhirTopic <br>
-  -> [ frt-fhir-ingestor -> data lake -> frt-fhir-analytics] (on node 3) <br>
+  -> [ frt-fhir-ingestor -> Data Lake -> frt-fhir-analytics] (on node 3) <br>
   -> FhirDlTopic <br>
   -> [Confluent Kafka -> KSQL -> MySQL -> Grafana UI] (on node 2) <br>
 
