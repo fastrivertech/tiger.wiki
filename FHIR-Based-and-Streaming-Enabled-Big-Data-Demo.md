@@ -17,7 +17,7 @@ The demo requires three packages:
 *   install and run: frt-spark-package 
 
 ### Optional Node 4: splice-machine EC2 
-  install and run standard alone Splice Machine, and Tomcat
+*   install and run: standard alone Splice Machine
 
 ### Data Flow<br>
   [frt-service ] (on node 1) <br>
