@@ -4,20 +4,20 @@ The demo requires three packages:
 * frt-stream-package-1.0.0-SNAPSHOT
 * frt-spark-package-1.0.0-SNAPSHOT
 
-* Node 1: local laptop
+###  Node 1: local laptop
   install and run: frt-service-package
 
-* Node 2: confluent-grafana EC2 
+### Node 2: confluent-grafana EC2 
   install and run: Confluent (Kafka/KSQL), MySQL, and Grafana
   install and run: frt-stream-package 
 
-* Node 3: local laptop
+### Node 3: local laptop
   install and run Cloudera, and frt-spark-package
 
-* Optional Node 4: splice-machine EC2 
+### Optional Node 4: splice-machine EC2 
   install and run standard alone Splice Machine, and Tomcat
 
-* Data Flow<br>
+### Data Flow<br>
   [frt-service ] (on node 1) ->
   -> FhirTopic ->
   -> [Confluent Kafka -> KSQL -> MySQL -> Grafana UI] (on node 2)
