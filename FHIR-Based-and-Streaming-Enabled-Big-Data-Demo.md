@@ -19,13 +19,13 @@ The demo requires three packages:
 
 ### Data Flow<br>
   [frt-service ] (on node 1) <br>
-  -> FhirTopic <br>
+  -> **FhirTopic** <br>
   -> [Confluent Kafka -> KSQL -> MySQL -> Grafana UI] (on node 2)<br>
 
   [frt-service ] (on node 1) <br>
-  -> FhirTopic <br>
+  -> **FhirTopic** <br>
   -> [ frt-fhir-ingestor -> Data Lake -> frt-fhir-analytics] (on node 3) <br>
-  -> FhirDlTopic <br>
+  -> **FhirDlTopic** <br>
   -> [Confluent Kafka -> KSQL -> MySQL -> Grafana UI] (on node 2) <br>
 
 
