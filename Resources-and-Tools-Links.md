@@ -32,6 +32,9 @@ https://spark.apache.org/releases/spark-release-2-0-0.html<br>
 **Apache CXF**<br>
 http://cxf.apache.org/<br>
 
+**Apache Derby**<br>
+https://db.apache.org/derby/
+
 **Tools**<br>
 https://www.lucidchart.com
 
