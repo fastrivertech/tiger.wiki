@@ -1,15 +1,15 @@
 
-### Demo requires three packages
+### Demo Requires Three Packages
 * frt-service-package-1.0.0-SNAPSHOT
 * frt-stream-package-1.0.0-SNAPSHOT
 * frt-spark-package-1.0.0-SNAPSHOT
 
 ### Amazon EC2 Image
-confluent-grafana: need t2.xlarge/100GB Disk <br>
-Change host address after restart the EC2 instance
-* ksql
-* kafka
-* confluent-control-center
+* confluent-grafana: need t2.xlarge/100GB Disk <br>
+* change host address after restart the EC2 instance
+> * ksql
+> * kafka
+> * confluent-control-center
 
 ###  Node 1: local laptop
 *   install and run: Tomcat and Derby
