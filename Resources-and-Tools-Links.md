@@ -13,6 +13,9 @@ https://tomcat.apache.org/
 **Jersey**<br>
 https://jersey.github.io/documentation/2.27/
 
+**Eclipse**<br>
+https://projects.eclipse.org/projects/ee4j.eclipselink/releases/2.7.4
+
 **Spring Framework**<br>
 https://spring.io/projects/spring-data-jdbc/<br>
 https://spring.io/projects/spring-boot<br>
