@@ -24,6 +24,7 @@
 &emsp;&diams; Banana/Kabana UI/Solr<br>
 &emsp;&diams; OpenStack/Angular IS<br>
 &emsp;&diams; R/Python<br>
+&emsp;&diams; Oracle Coherence DIstributed Caching
 
 ### Build Environment<br>
 &emsp;&diams; Maven 3.5.4<br>
