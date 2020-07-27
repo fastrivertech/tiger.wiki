@@ -36,6 +36,7 @@
 &emsp;&diams; Maven Artifactory<br>
 &emsp;&diams; Sonar<br>
 &emsp;&diams; Mockito<br>
+&emsp;&diams; JMeter<br>
 
 ### Application Containers<br>
 &emsp;&diams; Apache Tomcat Server<br>
