@@ -30,6 +30,9 @@ https://www.scottpantall.com/2017/09/12/four-principles-object-oriented-programm
 * RESTful API Standards and Best Practice
 https://www.oreilly.com/library/view/restful-java-patterns/9781783287963/
 
+* Java 9-14 Features 
+https://www.journaldev.com/24601/java-11-features
+
 * Java Coding Standards
 https://www.oracle.com/technetwork/java/javase/overview/codeconvtoc-136057.html
 
