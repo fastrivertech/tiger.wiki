@@ -22,6 +22,9 @@ https://wiki.sei.cmu.edu/confluence/display/java/SEI+CERT+Oracle+Coding+Standard
 http://pl.cs.jhu.edu/oose/lectures/design-principles.shtml 
 https://www.oodesign.com/design-principles.html
 
+* OOP Principles
+https://www.scottpantall.com/2017/09/12/four-principles-object-oriented-programming-examples-java/
+
 * PHI Handling
 
 * RESTful API Standards and Best Practice
