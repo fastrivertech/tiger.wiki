@@ -36,9 +36,8 @@ https://www.journaldev.com/24601/java-11-features
 * Java Coding Standards
 https://www.oracle.com/technetwork/java/javase/overview/codeconvtoc-136057.html
 
-* Java 9, OSGi and the Future of Modularity <b>
-  Java Platform Module System (JPMS): 
-  A Module is a group of closely related packages and resources along with a new module descriptor file
+* Java 9, OSGi and the Future of Modularity
+Java Platform Module System (JPMS):  A Module is a group of closely related packages and resources along with a new module descriptor file
 
 * JavaScript Coding Standards
 https://www.w3schools.com/js/js_conventions.asp
