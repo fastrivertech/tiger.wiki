@@ -9,5 +9,4 @@ https://fire-pit.mihin.org/qhin-acrs/user-login
 http://wiki.hl7.org/index.php?title=Publicly_Available_FHIR_Servers_for_testing
 
 ### Inferno
-https://inferno.healthit.gov/
-https://infernotest.healthit.gov/
+https://inferno.healthit.gov/ and https://infernotest.healthit.gov/
