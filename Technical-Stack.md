@@ -37,6 +37,7 @@
 &emsp;&diams; Sonar<br>
 &emsp;&diams; Mockito<br>
 &emsp;&diams; JMeter<br>
+&emsp;&diams; YourKit Java Profiler<br>
 
 ### Application Containers<br>
 &emsp;&diams; Apache Tomcat Server<br>
