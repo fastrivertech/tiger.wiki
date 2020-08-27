@@ -21,30 +21,26 @@ FHIR SERVER with webapps deployed : fastrivertech/tomcat-fhir-server-8088:1.0
 SPLICE MACHINE with fhir schema : fastrivertech/splice-with-fhir-auto-start:1.0
 
 # Install Docker Engine and Docker Compose on EC2 
-Environment: AWS EC2 t2.xlarge
+## Environment
+* AWS EC2 t2.xlarge REL 7.6
+* cat /etc/os-release
+## Reference
+* https://docs.docker.com/engine/install/centos/
 
-Install Docker CE 
+## Install Docker Engine
+* sudo yum install -y yum-utils device-mapper-persistent-data lvm2
+* sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
+* sudo yum install -y http://mirror.centos.org/centos/7/extras/x86_64/Packages/container-selinux-2.107-1.el7_6.noarch.rpm
 
-$ sudo yum install -y yum-utils device-mapper-persistent-data lvm2
-$ sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
+## Install Docker Engine
+* sudo yum install docker-ce docker-ce-cli containerd.io
 
-INSTALL DOCKER CE
+## Start Docker Engine
+* sudo systemctl start docker
 
-Install the latest version of Docker CE and containerd, 
-or go to the next step to install a specific version:
+## Verify Docker Engine
+* sudo docker run hello-world
 
-$ sudo yum install docker-ce docker-ce-cli containerd.io
-
-If prompted to accept the GPG key, verify that the fingerprint matches 060A 61C5 1B55 8A7F 742B 77AA C52F EB6B 621E 9F35, and if so, accept it.
-
-Start Docker.
-
-$ sudo systemctl start docker
-Verify that Docker CE is installed correctly by running the hello-world image.
-
-$ sudo docker run hello-world
-
-Install Docker on EL7 can follow the instructions from the link: https://docs.docker.com/install/linux/docker-ce/centos/ <br>
 
 # Run FHIR Services on EC2 Docker Way
 
