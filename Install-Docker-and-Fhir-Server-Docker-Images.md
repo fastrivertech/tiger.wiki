@@ -37,8 +37,9 @@ SPLICE MACHINE with fhir schema : fastrivertech/splice-with-fhir-auto-start:1.0
 ### Install Docker Engine
 * sudo yum install docker-ce docker-ce-cli containerd.io
 
-### Start Docker Engine
+### Start or Stop Docker Engine
 * sudo systemctl start docker
+* sudo systemctl  stop docker
 
 ### Verify Docker Engine
 * sudo docker run hello-world
