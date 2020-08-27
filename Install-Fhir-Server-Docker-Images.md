@@ -24,10 +24,12 @@ SPLICE MACHINE with fhir schema : fastrivertech/splice-with-fhir-auto-start:1.0
 ## Environment
 * AWS EC2 t2.xlarge REL 7.6
 * cat /etc/os-release
-## Reference
+
+## Install Docker Engine
+### Reference
 * https://docs.docker.com/engine/install/centos/
 
-### Install Docker Engine
+### Prerequisites
 * sudo yum install -y yum-utils device-mapper-persistent-data lvm2
 * sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
 * sudo yum install -y http://mirror.centos.org/centos/7/extras/x86_64/Packages/container-selinux-2.107-1.el7_6.noarch.rpm
