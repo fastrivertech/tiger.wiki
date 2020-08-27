@@ -20,23 +20,12 @@ P: F@stR1ver@USA
 FHIR SERVER with webapps deployed : fastrivertech/tomcat-fhir-server-8088:1.0
 SPLICE MACHINE with fhir schema : fastrivertech/splice-with-fhir-auto-start:1.0
 
-# Install Docker and Docker Compose on EC2
-Install Docker CE (Using docker's repository)
+# Install Docker Engine and Docker Compose on EC2 
+Environment: AWS EC2 t2.xlarge
 
-Set up Docker’s repositories and install from them:
-Before you install Docker CE for the first time on a new host machine, 
-you need to set up the Docker repository. 
-Afterward, you can install and update Docker from the repository.
-
-SET UP THE REPOSITORY
-Install required packages. 
-yum-utils provides the yum-config-manager utility, 
-and device-mapper-persistent-data and lvm2 are required by the devicemapper storage driver.
+Install Docker CE 
 
 $ sudo yum install -y yum-utils device-mapper-persistent-data lvm2
-
-Use the following command to set up the stable repository.
-
 $ sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
 
 INSTALL DOCKER CE
