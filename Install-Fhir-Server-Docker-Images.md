@@ -20,7 +20,7 @@ P: F@stR1ver@USA
 FHIR SERVER with webapps deployed : fastrivertech/tomcat-fhir-server-8088:1.0
 SPLICE MACHINE with fhir schema : fastrivertech/splice-with-fhir-auto-start:1.0
 
-# Install Docker Engine and Docker Compose on EC2 
+# Install Docker Engine on EC2 
 ## Environment
 * AWS EC2 t2.xlarge REL 7.6
 * cat /etc/os-release
