@@ -25,6 +25,9 @@ https://www.oodesign.com/design-principles.html
 * OOP Principles
 https://www.scottpantall.com/2017/09/12/four-principles-object-oriented-programming-examples-java/
 
+* Design Patterns
+https://en.wikipedia.org/wiki/Software_design_pattern
+
 * PHI Handling
 
 * RESTful API Standards and Best Practice
