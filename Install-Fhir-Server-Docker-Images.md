@@ -20,27 +20,29 @@ P: F@stR1ver@USA
 FHIR SERVER with webapps deployed : fastrivertech/tomcat-fhir-server-8088:1.0
 SPLICE MACHINE with fhir schema : fastrivertech/splice-with-fhir-auto-start:1.0
 
-# Install Docker Engine on EC2 
+# Install Docker Engine and Docker Compose on EC2 
 ## Environment
 * AWS EC2 t2.xlarge REL 7.6
 * cat /etc/os-release
 ## Reference
 * https://docs.docker.com/engine/install/centos/
 
-## Install Docker Engine
+### Install Docker Engine
 * sudo yum install -y yum-utils device-mapper-persistent-data lvm2
 * sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
 * sudo yum install -y http://mirror.centos.org/centos/7/extras/x86_64/Packages/container-selinux-2.107-1.el7_6.noarch.rpm
 
-## Install Docker Engine
+### Install Docker Engine
 * sudo yum install docker-ce docker-ce-cli containerd.io
 
-## Start Docker Engine
+### Start Docker Engine
 * sudo systemctl start docker
 
-## Verify Docker Engine
+### Verify Docker Engine
 * sudo docker run hello-world
 
+## Install Docker Compose
+* TBD
 
 # Run FHIR Services on EC2 Docker Way
 
