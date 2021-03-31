@@ -16,3 +16,5 @@ Core Technologies (Patent Pending)
 * Extensible FHIR RDBMS Tables
 * FHIR/HL7 Schema on Read on HDFS
 * FHIR/HL7 Schema on Read on Stream 
+
+(images/arch-0.jpg)
