@@ -9,6 +9,7 @@ FHIR-Based Healthcare Data Repository
 * Raw FHIR/HL7 on Data Lake/HDFS
 * Schema on Write and Read
 * FHIR MPI 
+
 Core Technologies (Patent Pending)
 * Policy-Based Global Transaction Management 
 * FHIR Schema on HDFS / Splice Machine
