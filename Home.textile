@@ -1,2 +1,11 @@
 Welcome to Tiger project! 
     
+FHIR-Based Healthcare Data Repository
+* FHIR-Based
+* Real-Time Streaming-Enabled
+* Native Big Data
+* Public Analytics APIs Enabling Deep Learning and AI-Based Real-time Streaming Analytics 
+* FHIR Typed Relational Tables on HDFS
+* Raw FHIR/HL7 on Data Lake/HDFS
+* Schema on Write and Read
+* FHIR MPI 
