@@ -17,4 +17,4 @@ Core Technologies (Patent Pending)
 * FHIR/HL7 Schema on Read on HDFS
 * FHIR/HL7 Schema on Read on Stream 
 
-[[https://github.com/fastrivertech/tiger/blob/master/images/arch-0.jpg]]
+[[https://github.com/fastrivertech/tiger/blob/master/images/arch-0.jpg = 250x]]
