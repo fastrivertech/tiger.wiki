@@ -13,7 +13,7 @@ FHIR-Based Healthcare Data Repository
 Core Technologies 
 * Policy-Based Global Transaction Management (Patent Pending) 
 * FHIR Schema on HDFS / Splice Machine
-* Extensible FHIR RDBMS Tables(Patent Pending)
+* Extensible FHIR RDBMS Tables (Patent Pending)
 * FHIR/HL7 Schema on Read on HDFS
 * FHIR/HL7 Schema on Read on Stream 
 
