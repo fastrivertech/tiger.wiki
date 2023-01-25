@@ -24,5 +24,5 @@ Core Technologies
 [[https://github.com/fastrivertech/tiger/blob/master/images/arch-3.jpg]]
 
 Patents
-* POLICY-BASED DISTRIBUTED TRANSACTIONAL PROCESSING IN A DISTRIBUTED SYSTEM (#16/246954, Pending)
+* Policy-Based Distributed Transactional Processing in a Distributed System (#16/246954, Pending)
 * Methods and Systems to Efficiently Process Extensions of Relational Tables in a Database (#16/228769, Pending)
