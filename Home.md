@@ -15,8 +15,8 @@ Core Technologies
 * Policy-Based Global Transaction Management (Patent Pending) 
 * FHIR Schema on HDFS / Splice Machine
 * Extensible FHIR RDBMS Tables (Patent Pending)
-* FHIR/HL7 Schema on Read on HDFS
-* FHIR/HL7 Schema on Read on Stream 
+* FHIR/HL7 Schema on Read-on HDFS
+* FHIR/HL7 Schema on Read-on Stream 
 
 [[https://github.com/fastrivertech/tiger/blob/master/images/arch-0.jpg]]
 [[https://github.com/fastrivertech/tiger/blob/master/images/arch-1.jpg]]
@@ -25,4 +25,5 @@ Core Technologies
 
 Patents
 * POLICY-BASED DISTRIBUTED TRANSACTIONAL PROCESSING IN A DISTRIBUTED SYSTEM (#16/246954, Pending)
+   
 * Methods and Systems to Efficiently Process Extensions of Relational Tables in a Database (#16/228769, Pending)
